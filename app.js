@@ -14,7 +14,8 @@
     q: '',
     cat: '전체',
     pinnedOnly: false,
-    pinned: loadSet(KEY_PIN)
+    pinned: loadSet(KEY_PIN),
+    liveQuery: ''
   };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -246,7 +247,7 @@
     row.hidden = list.length === 0;
     list.forEach(function (q) {
       box.appendChild(el('button', {
-        type: 'button', class: 'recentChip', text: q, title: '쿠팡에서 ' + q + ' 다시 검색',
+        type: 'button', class: 'recentChip', text: q, title: '“' + q + '” 실시간 검색',
         on: {
           click: function () {
             input.value = q;
@@ -254,18 +255,151 @@
             renderGrid();
             renderDirect();
             addRecent(q);
-            window.open(coupangSearchUrl(q), '_blank', 'noopener,noreferrer');
+            liveSearch(q);
           }
         }
       }));
     });
   }
 
-  function openCoupangSearch() {
+  /* ---------- live search (쿠팡 실시간 검색 결과) ---------- */
+  var LIVE_API = '/api/search';
+  var LPTAG_PATTERN = 'lptag=' + LPTAG;
+  var liveAbort = null;
+
+  function liveCard(it) {
+    var img = el('img', {
+      src: it.image || '', alt: it.name || '', referrerpolicy: 'no-referrer', loading: 'lazy'
+    });
+    img.addEventListener('error', function () { img.parentNode.parentNode.classList.add('noimg'); });
+    var badge = it.isRocket
+      ? el('span', { class: 'badge rocket', text: '🚀 로켓배송' })
+      : (it.isFreeShipping ? el('span', { class: 'badge ship', text: '무료배송' }) : null);
+    var thumb = el('div', { class: 'thumbWrap' }, [
+      el('a', {
+        href: it.url, target: '_blank', rel: 'noopener noreferrer sponsored',
+        'aria-label': (it.name || '') + ' 쿠팡에서 보기'
+      }, [img]),
+      badge
+    ]);
+    var info = el('div', { class: 'info' }, [
+      el('p', { class: 'catTag', text: '실시간 검색' }),
+      el('h3', { class: 'label', text: it.name || '' }),
+      el('div', { class: 'priceRow' }, [
+        el('span', { class: 'price', text: (it.price === null || it.price === undefined) ? '가격 확인 필요' : won(it.price) + '원' })
+      ]),
+      el('a', {
+        class: 'buy', href: it.url, target: '_blank', rel: 'noopener noreferrer sponsored',
+        text: '쿠팡에서 보기 →'
+      })
+    ]);
+    return el('article', { class: 'card liveCard' }, [thumb, info]);
+  }
+
+  function clearLive() {
+    if (liveAbort) { try { liveAbort.abort(); } catch (e) {} liveAbort = null; }
+    state.liveQuery = '';
+    $('liveSection').hidden = true;
+    $('liveGrid').textContent = '';
+    $('liveGrid').hidden = true;
+    $('liveFallback').hidden = true;
+  }
+
+  function liveFallbackMsg(error) {
+    if (error === 'rate_limited' || error === 'upstream_rate_limited') {
+      return '지금 검색 요청이 잠시 몰려 있어요. 잠시 뒤 다시 시도하거나 아래 버튼으로 쿠팡에서 바로 검색해 보세요.';
+    }
+    if (error === 'http_404' || error === 'not_configured' || error === 'method_not_allowed') {
+      return '이 주소에서는 실시간 검색을 쓸 수 없어요. 아래 버튼으로 쿠팡에서 바로 검색해 보세요.';
+    }
+    if (error === 'timeout' || error === 'network' || error === 'upstream_timeout') {
+      return '실시간 검색에 연결하지 못했어요. 아래 버튼으로 쿠팡에서 바로 검색해 보세요.';
+    }
+    if (error === 'empty') {
+      return '쿠팡 실시간 검색에서 찾은 상품이 없어요. 아래 버튼으로 쿠팡에서 직접 검색해 보세요.';
+    }
+    return '실시간 검색 결과를 불러오지 못했어요. 아래 버튼으로 쿠팡에서 바로 검색해 보세요.';
+  }
+
+  function showLiveFallback(q, error) {
+    var gridEl = $('liveGrid');
+    gridEl.textContent = '';
+    gridEl.hidden = true;
+    $('liveFallbackText').textContent = liveFallbackMsg(error);
+    var link = $('liveFallbackLink');
+    link.href = coupangSearchUrl(q);
+    link.textContent = '쿠팡에서 “' + q + '” 검색하기 →';
+    link.hidden = false;
+    $('liveFallback').hidden = false;
+    $('liveAll').hidden = true;
+    $('liveStatus').textContent = error === 'empty' ? '결과 없음' : '실시간 검색을 쓸 수 없어요';
+  }
+
+  function renderLive(q, items) {
+    var gridEl = $('liveGrid');
+    gridEl.textContent = '';
+    var valid = items.filter(function (it) {
+      return it && typeof it.url === 'string' &&
+        /^https:\/\/link\.coupang\.com\//.test(it.url) && it.url.indexOf(LPTAG_PATTERN) !== -1;
+    });
+    if (!valid.length) { showLiveFallback(q, 'empty'); return; }
+    $('liveFallback').hidden = true;
+    valid.forEach(function (it) { gridEl.appendChild(liveCard(it)); });
+    gridEl.hidden = false;
+    $('liveStatus').textContent = '“' + q + '” · ' + valid.length + '건';
+    $('liveAll').hidden = false;
+    $('liveAll').href = coupangSearchUrl(q);
+  }
+
+  function liveSearch(q) {
+    q = String(q || '').trim();
+    if (!q) return;
+    state.liveQuery = q;
+    $('liveSection').hidden = false;
+    $('liveFallback').hidden = true;
+    $('liveGrid').textContent = '';
+    $('liveGrid').hidden = true;
+    $('liveStatus').textContent = '쿠팡에서 “' + q + '” 찾는 중…';
+    $('liveAll').hidden = false;
+    $('liveAll').href = coupangSearchUrl(q);
+    if (liveAbort) { try { liveAbort.abort(); } catch (e) {} }
+    liveAbort = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var myAbort = liveAbort;
+    var timer = setTimeout(function () {
+      if (myAbort && state.liveQuery === q) { try { myAbort.abort(); } catch (e) {} }
+    }, 12000);
+    fetch(LIVE_API + '?q=' + encodeURIComponent(q), {
+      signal: myAbort ? myAbort.signal : undefined,
+      headers: { 'Accept': 'application/json' },
+      cache: 'no-store'
+    }).then(function (r) {
+      return r.text().then(function (t) {
+        var j = null;
+        try { j = JSON.parse(t); } catch (e) {}
+        return { status: r.status, body: j };
+      });
+    }).then(function (res) {
+      clearTimeout(timer);
+      if (state.liveQuery !== q) return;
+      var b = res.body;
+      if (res.status === 200 && b && b.ok && Array.isArray(b.items)) renderLive(q, b.items);
+      else showLiveFallback(q, (b && b.error) ? b.error : ('http_' + res.status));
+    }).catch(function (err) {
+      clearTimeout(timer);
+      if (state.liveQuery !== q) return;
+      if (err && err.name === 'AbortError') showLiveFallback(q, 'timeout');
+      else showLiveFallback(q, 'network');
+    });
+  }
+
+  function submitSearch() {
     var q = input.value.trim();
     if (!q) { input.focus(); return; }
+    state.q = input.value;
     addRecent(q);
-    window.open(coupangSearchUrl(q), '_blank', 'noopener,noreferrer');
+    renderDirect();
+    renderGrid();
+    liveSearch(q);
   }
 
   function resetFilters() {
@@ -273,6 +407,7 @@
     state.cat = '전체';
     state.pinnedOnly = false;
     input.value = '';
+    clearLive();
     renderCatChips();
     renderPinFilter();
     renderDirect();
@@ -309,8 +444,9 @@
   function bind() {
     $('searchForm').addEventListener('submit', function (e) {
       e.preventDefault();
-      openCoupangSearch();
+      submitSearch();
     });
+    $('liveClose').addEventListener('click', clearLive);
     input.addEventListener('input', function () {
       state.q = input.value;
       renderDirect();

@@ -221,6 +221,38 @@ main{padding-bottom:36px}
   .price{font-size:19px}
 }
 
+/* live search (쿠팡 실시간 검색 결과) */
+.liveSection{
+  margin-top:12px;padding:12px;
+  background:var(--surface);border:1px solid #cfe3d3;border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.liveHead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 10px;margin-bottom:8px}
+.liveTitle{margin:0;font-size:15.5px;line-height:1.3;letter-spacing:-.02em}
+.liveMax{font-size:12px;font-weight:600;color:var(--muted)}
+.liveStatus{margin:0;font-size:12.5px;color:var(--muted)}
+.liveGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:720px){ .liveGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px} }
+@media (min-width:1040px){ .liveGrid{grid-template-columns:repeat(4,minmax(0,1fr))} }
+.liveCard .label{font-size:13.5px}
+.liveCard .price{font-size:16px}
+@media (min-width:720px){
+  .liveCard .label{font-size:14px}
+  .liveCard .price{font-size:17px}
+}
+.liveFallback{
+  display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+  padding:12px;border-radius:12px;background:#f6faf5;border:1px dashed #c9dbc9;
+}
+.liveFallbackText{margin:0;flex:1 1 220px;font-size:13.5px;color:#3a4d40;line-height:1.5}
+.liveFoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin-top:10px}
+.liveAll{
+  display:inline-flex;align-items:center;gap:3px;
+  font-size:13.5px;font-weight:700;color:var(--green-dark);
+  text-decoration:underline;text-underline-offset:2px;
+}
+.liveAll:hover{color:var(--green)}
+
 /* empty */
 .empty{
   margin-top:8px;padding:30px 18px;text-align:center;
