@@ -126,6 +126,17 @@ main{padding-bottom:36px}
   border-bottom:1px solid rgba(223,233,221,.8);
 }
 .catChips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0;flex:1 1 100%}
+/* 카테고리가 8개로 늘어 모바일에서는 한 줄 가로 스크롤로 정돈한다 */
+@media (max-width:719px){
+  .catChips{
+    flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;
+    scroll-snap-type:x proximity;
+    margin-right:-14px;padding-right:14px;padding-bottom:4px;
+  }
+  .catChips::-webkit-scrollbar{display:none}
+  .catChip{scroll-snap-align:start}
+}
 .catChip{
   flex:none;border:1.5px solid #d3e0d2;background:#fff;color:#36493b;
   padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;white-space:nowrap;
