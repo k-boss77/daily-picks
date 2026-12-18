@@ -14,6 +14,7 @@
     q: '',
     cat: '전체',
     pinnedOnly: false,
+    dropOnly: false,
     pinned: loadSet(KEY_PIN),
     liveQuery: ''
   };
@@ -82,13 +83,32 @@
     return state.all.filter(function (it) {
       if (state.cat !== '전체' && it.category !== state.cat) return false;
       if (state.pinnedOnly && !state.pinned[it.id]) return false;
+      if (state.dropOnly && !(it.priceDrop > 0)) return false;
       if (!q) return true;
       var hay = norm([it.label, it.name, it.category, it.note, it.keyword].join(' '));
       return hay.indexOf(q) !== -1;
     });
   }
   function hasActiveFilter() {
-    return !!state.q.trim() || state.cat !== '전체' || state.pinnedOnly;
+    return !!state.q.trim() || state.cat !== '전체' || state.pinnedOnly || state.dropOnly;
+  }
+  function dropCount() {
+    return state.all.filter(function (it) { return it.priceDrop > 0; }).length;
+  }
+  // 가격 하락(priceDrop > 0) 상품을 맨 앞으로 (dropPercent 내림차순), 나머지는 기존 순서 유지
+  function sortForDisplay(list) {
+    if (state.dropOnly) {
+      return list.slice().sort(function (a, b) {
+        return (b.dropPercent - a.dropPercent) || (b.priceDrop - a.priceDrop);
+      });
+    }
+    if (state.q.trim()) return list;
+    var drops = [], rest = [];
+    list.forEach(function (it) { (it.priceDrop > 0 ? drops : rest).push(it); });
+    drops.sort(function (a, b) {
+      return (b.dropPercent - a.dropPercent) || (b.priceDrop - a.priceDrop);
+    });
+    return drops.concat(rest);
   }
 
   /* ---------- render: filters ---------- */
@@ -113,6 +133,17 @@
     var n = Object.keys(state.pinned).length;
     btn.setAttribute('aria-pressed', String(state.pinnedOnly));
     $('pinFilterCount').textContent = String(n);
+  }
+
+  function renderDropFilter() {
+    var btn = $('dropFilter');
+    var n = dropCount();
+    btn.setAttribute('aria-pressed', String(state.dropOnly));
+    $('dropFilterCount').textContent = String(n);
+    $('summaryDate').textContent = state.updatedAt || '-';
+    $('summaryDrops').textContent = String(n);
+    var sd = document.querySelector('.summaryDrop');
+    if (sd) sd.classList.toggle('hasDrop', n > 0);
   }
 
   /* ---------- render: grid ---------- */
@@ -164,15 +195,31 @@
       el('p', { class: 'pname', text: it.name || '' }),
       it.note ? el('p', { class: 'note', text: it.note }) : null,
       el('div', { class: 'priceRow' }, [
-        el('span', { class: 'price', text: won(it.price) + '원' })
+        el('span', { class: 'price', text: won(it.price) + '원' }),
+        dropBadgeFor(it)
       ]),
+      (it.priceDrop > 0 && it.prevPrice > it.price)
+        ? el('p', { class: 'prevPrice', title: '이전 가격' }, ['이전 ', el('s', { text: won(it.prevPrice) + '원' })])
+        : null,
       el('a', {
         class: 'buy', href: it.url, target: '_blank', rel: 'noopener noreferrer sponsored',
         text: '쿠팡에서 보기 →'
       })
     ]);
 
-    return el('article', { class: 'card' + (isPinned ? ' isPinned' : ''), dataset: { id: it.id } }, [thumb, info]);
+    return el('article', { class: 'card' + (isPinned ? ' isPinned' : '') + (it.priceDrop > 0 ? ' isDrop' : ''), dataset: { id: it.id } }, [thumb, info]);
+  }
+
+  function dropBadgeFor(it) {
+    if (!(it.priceDrop > 0)) return null;
+    var label = (it.dropPercent >= 1)
+      ? '▼ ' + Math.round(it.dropPercent) + '%'
+      : '▼ ' + won(it.priceDrop) + '원';
+    return el('span', {
+      class: 'dropBadge',
+      text: label,
+      title: '전일 대비 ' + won(it.priceDrop) + '원 하락'
+    });
   }
 
   function cssEscape(s) {
@@ -180,15 +227,16 @@
   }
 
   function renderGrid() {
-    var list = visibleItems();
+    var list = sortForDisplay(visibleItems());
     grid.textContent = '';
     list.forEach(function (it) { grid.appendChild(buildCard(it)); });
 
     var total = state.all.length;
     var pinnedN = Object.keys(state.pinned).length;
+    var dropN = dropCount();
     var countMsg = hasActiveFilter()
       ? '조건에 맞는 상품 ' + list.length + '개 / 전체 ' + total + '종'
-      : '전체 ' + total + '종' + (pinnedN ? ' · 고정템 ' + pinnedN + '개' : '');
+      : '전체 ' + total + '종' + (dropN ? ' · 🔥 가격 하락 ' + dropN + '건' : '') + (pinnedN ? ' · 고정템 ' + pinnedN + '개' : '');
     $('resultCount').textContent = countMsg;
     $('resetAll').hidden = !hasActiveFilter();
 
@@ -201,7 +249,11 @@
     searchA.hidden = true;
     resetB.hidden = false;
     resetB.textContent = '필터 초기화';
-    if (state.pinnedOnly && pinnedN === 0) {
+    if (state.dropOnly && dropN === 0 && !state.q.trim()) {
+      title.textContent = '오늘 새로 내려간 상품이 아직 없어요';
+      text.textContent = '매일 아침 가격을 자동 비교해 드려요!';
+      resetB.textContent = '전체 상품 보기';
+    } else if (state.pinnedOnly && pinnedN === 0) {
       title.textContent = '아직 고정템이 없어요';
       text.textContent = '카드 오른쪽 위의 ☆ 고정템을 누르면 내가 매달 사는 것만 여기에 모여요.';
       resetB.textContent = '전체 상품 보기';
@@ -406,10 +458,12 @@
     state.q = '';
     state.cat = '전체';
     state.pinnedOnly = false;
+    state.dropOnly = false;
     input.value = '';
     clearLive();
     renderCatChips();
     renderPinFilter();
+    renderDropFilter();
     renderDirect();
     renderGrid();
   }
@@ -469,6 +523,11 @@
       renderPinFilter();
       renderGrid();
     });
+    $('dropFilter').addEventListener('click', function () {
+      state.dropOnly = !state.dropOnly;
+      renderDropFilter();
+      renderGrid();
+    });
     $('resetAll').addEventListener('click', resetFilters);
     $('emptyReset').addEventListener('click', resetFilters);
   }
@@ -495,6 +554,21 @@
       .then(function (data) {
         state.all = Array.isArray(data.items) ? data.items.filter(function (it) {
           return it && it.id && it.url && (/^https:\/\/(www\.)?(link\.coupang\.com|www\.coupang\.com)\//).test(it.url);
+        }).map(function (it) {
+          // 가격 하락 필드가 없는 기존 데이터도 기본값 0으로 호환
+          var price = Number(it.price) || 0;
+          var prevPrice = Number(it.prevPrice) || 0;
+          var priceDrop = Number(it.priceDrop) || 0;
+          var dropPercent = Number(it.dropPercent) || 0;
+          if (priceDrop < 0) priceDrop = 0;
+          if (dropPercent < 0) dropPercent = 0;
+          var out = {};
+          Object.keys(it).forEach(function (k) { out[k] = it[k]; });
+          out.price = price;
+          out.prevPrice = prevPrice;
+          out.priceDrop = priceDrop;
+          out.dropPercent = dropPercent;
+          return out;
         }) : [];
         state.updatedAt = data.updatedAt || '';
         var cats = [];
@@ -506,6 +580,7 @@
         $('totalCount').textContent = String(state.all.length);
         renderCatChips();
         renderPinFilter();
+        renderDropFilter();
         renderGrid();
         injectJsonLd();
       })

@@ -12,12 +12,14 @@
 
 | 경로 | 설명 |
 | --- | --- |
-| `index.html` | 페이지 뼈대, 제휴 고지, 검색바, 필터 |
+| `index.html` | 페이지 뼈대, 제휴 고지, 검색바, 필터, PWA head 태그 |
 | `styles.css` | 모바일 퍼스트 스타일 |
-| `app.js` | 목록 렌더링, 검색 필터, ⭐ 고정템, 최근 검색, 실시간 검색 호출·폴백 |
+| `app.js` | 목록 렌더링, 검색 필터, ⭐ 고정템, 🔥 가격 하락 우선 노출, 최근 검색, 실시간 검색 호출·폴백 |
 | `api/search.js` | Vercel Serverless Function — 쿠팡 파트너스 실시간 검색 (`GET /api/search?q=`) |
 | `data/items.json` | 수록 상품 데이터 (이 파일만 고치면 화면이 바뀝니다) |
-| `fetch_items.py` | 쿠팡 파트너스 Search API로 `data/items.json` 갱신 |
+| `fetch_items.py` | 쿠팡 파트너스 Search API로 `data/items.json` 갱신 + 전일 대비 가격 하락 비교 |
+| `manifest.json` | PWA 매니페스트 (`데일리픽`, 홈 화면 앱 이름·테마 `#16a34a`) |
+| `apple-touch-icon.png` / `icon-192.png` / `icon-512.png` | 홈 화면 아이콘 (180·192·512 정사각 PNG, `apple-touch-icon-raw.png` 1024 원본에서 리사이즈) |
 | `robots.txt` / `sitemap.xml` | SEO 기본 |
 
 ## data/items.json 구조
@@ -37,6 +39,9 @@
       "keyword": "삼다수 2L",
       "name": "제주삼다수 그린 무라벨",
       "price": 47500,
+      "prevPrice": 47500,
+      "priceDrop": 0,
+      "dropPercent": 0,
       "isRocket": false,
       "isFreeShipping": true,
       "image": "https://ads-partners.coupang.com/image1/...",
@@ -51,6 +56,10 @@
 - `id`: 고정템 저장에 쓰이는 고유 값(바꾸지 말 것). `category`는 `categories`에 있는 값 중 하나.
 - 카테고리별 수록: 생수·음료 2 · 휴지·물티슈 2 · 세제·생활 3 · 식품·간식 3 · 건강·기타 2 · 디지털 16 · 가전 16 · 주방 16 = **60종**.
 - `url`은 `link.coupang.com/...` 공식 제휴 링크여야 하며 `lptag=AF3372225`가 포함되어야 합니다.
+- 가격 하락 필드: `prevPrice`는 직전 조회 가격(없으면 현재 가격), `priceDrop`은 `prevPrice - price`(0보다 클 때만 양수, 아니면 0), `dropPercent`는 `prevPrice > price`일 때 `round((prevPrice - price) / prevPrice * 100)`(아니면 0).
+  - `fetch_items.py`가 새 가격을 조회하기 전에 기존 `data/items.json`의 `{id: price}` 맵을 읽어 비교해 채웁니다. 기존 데이터에 이 필드가 없어도 프론트는 0으로 처리합니다.
+  - 화면에서는 `priceDrop > 0`인 상품을 기본 목록·카테고리 필터에서 맨 앞(`dropPercent` 내림차순)에 보여주고, `dropPercent >= 1`은 `▼ n%`, 1% 미만 소액 변동은 `▼ n원` 배지 + 이전 가격 취소선으로 표시합니다. 필터 바의 `🔥 가격 하락` 칩으로 하락 상품만 볼 수 있습니다.
+  - API 조회에 실패한 키워드는 기존 항목을 그대로 유지해 목록·가격 이력이 사라지지 않게 합니다.
 - 지인 리스트 등 항목을 추가·교체할 때는 `fetch_items.py`의 `TARGETS`를 고친 뒤 실행하거나,
   `items` 배열에 같은 형식의 객체를 직접 추가한 뒤 커밋하면 됩니다.
 
@@ -77,6 +86,13 @@ COUPANG_PARTNERS_ACCESS_KEY=... COUPANG_PARTNERS_SECRET_KEY=... python3 fetch_it
 ```
 
 키는 저장소에 넣지 않습니다. 키워드별 결과에서 '핵심어 모두 포함 → 로켓배송 우선 → 상위 노출순'으로 1개를 고릅니다.
+매일 아침 가격 체크를 돌리면 첫 실행일에는 `prevPrice = price`, `priceDrop = 0`, `dropPercent = 0`으로 시작하고, 다음 날부터 직전 가격과 비교한 하락률이 쌓입니다.
+
+## 홈 화면 앱 아이콘 (PWA)
+
+- `manifest.json`: name `데일리픽 — 생필품·생활템 체크리스트`, short_name `데일리픽`, start_url `/`, display `standalone`, background `#f7faf8`, theme `#16a34a`, 아이콘 192·512(`any maskable`).
+- `index.html` `<head>`: `apple-touch-icon.png`(180×180), `apple-mobile-web-app-*` 메타 3개, `manifest.json` 링크, `theme-color #16a34a`.
+- 아이콘 원본은 `apple-touch-icon-raw.png`(1024×1024)이며 PIL LANCZOS 리사이즈로 3종 PNG를 만듭니다.
 
 ## 제휴 고지
 

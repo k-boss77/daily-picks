@@ -4,6 +4,9 @@
 - 금고의 COUPANG_PARTNERS_ACCESS_KEY / COUPANG_PARTNERS_SECRET_KEY 로 CEA HMAC-SHA256 서명.
 - GET /v2/providers/affiliate_open_api/apis/openapi/v1/products/search?keyword=..&limit=10
 - 각 키워드 결과에서 '핵심어 포함 + 로켓배송 우선 + 상위 노출순'으로 1개를 고른다.
+- 새 가격을 조회하기 전에 기존 data/items.json의 {id: price} 맵을 읽어 두고 비교한다:
+    prevPrice(이전 가격, 없으면 현재 가격), priceDrop(양수일 때만, 아니면 0),
+    dropPercent(prevPrice > price일 때 round((prevPrice-price)/prevPrice*100), 아니면 0)
 - 분당 50회 호출 제한을 피하려고 요청 사이에 1.5초씩 쉰다(60건이면 약 90초).
 - 결과: data/items.json (키·서명 헤더는 저장/출력하지 않는다)
 
@@ -260,10 +263,39 @@ def pick(products, must, exclude):
     return (rocket or cands)[0]
 
 
+def load_existing(path):
+    """기존 data/items.json에서 {id: row} 맵을 읽는다 (없거나 깨졌으면 빈 맵)."""
+    try:
+        old = json.loads(path.read_text(encoding="utf-8"))
+        return {str(it["id"]): it for it in old.get("items", []) if isinstance(it, dict) and it.get("id")}
+    except Exception:
+        return {}
+
+
+def price_fields(item_id, price, existing):
+    """전일 대비 가격 비교 필드 계산."""
+    old = existing.get(item_id) or {}
+    old_price = old.get("price")
+    if isinstance(old_price, bool) or not isinstance(old_price, (int, float)):
+        prev_price = price
+    else:
+        prev_price = old_price
+    if price is None:
+        prev_price = prev_price if prev_price is not None else price
+        return {"prevPrice": prev_price, "priceDrop": 0, "dropPercent": 0}
+    if prev_price is None:
+        prev_price = price
+    diff = prev_price - price
+    price_drop = diff if diff > 0 else 0
+    drop_percent = round(diff / prev_price * 100) if prev_price > price and prev_price > 0 else 0
+    return {"prevPrice": prev_price, "priceDrop": price_drop, "dropPercent": drop_percent}
+
+
 def main():
     access_key = os.environ["COUPANG_PARTNERS_ACCESS_KEY"]
     secret_key = os.environ["COUPANG_PARTNERS_SECRET_KEY"]
     today = datetime.now(KST).strftime("%Y-%m-%d")
+    existing = load_existing(OUT)  # 새 가격 조회 전에 기존 가격 맵을 읽어 둔다
 
     items, missing = [], []
     for i, t in enumerate(TARGETS):
@@ -278,6 +310,9 @@ def main():
         if code != 200:
             print("   ", text[:300])
             missing.append(t["id"])
+            if t["id"] in existing:
+                items.append(existing[t["id"]])
+                print("    → 실패: 기존 데이터 유지")
             continue
         data = json.loads(text)
         prods = (data.get("data") or {}).get("productData") or []
@@ -285,7 +320,12 @@ def main():
         if not p:
             print("    조건에 맞는 결과 없음")
             missing.append(t["id"])
+            if t["id"] in existing:
+                items.append(existing[t["id"]])
+                print("    → 기존 데이터 유지")
             continue
+        price = p.get("productPrice")
+        pf = price_fields(t["id"], price, existing)
         row = {
             "id": t["id"],
             "category": t["category"],
@@ -293,7 +333,10 @@ def main():
             "note": t["note"],
             "keyword": t["keyword"],
             "name": p.get("productName"),
-            "price": p.get("productPrice"),
+            "price": price,
+            "prevPrice": pf["prevPrice"],
+            "priceDrop": pf["priceDrop"],
+            "dropPercent": pf["dropPercent"],
             "isRocket": bool(p.get("isRocket")),
             "isFreeShipping": bool(p.get("isFreeShipping")),
             "image": p.get("productImage"),
@@ -302,7 +345,8 @@ def main():
             "updatedAt": today,
         }
         items.append(row)
-        print(f"   -> {row['price']:>8,}원  로켓={row['isRocket']}  {row['name'][:70]}")
+        drop_txt = f"  ▼ {row['priceDrop']:,}원 ({row['dropPercent']}%)" if row["priceDrop"] else ""
+        print(f"   -> {row['price']:>8,}원  로켓={row['isRocket']}  {row['name'][:70]}{drop_txt}")
 
     # 카테고리 순서대로 정렬 (기존 생필품 → 디지털 → 가전 → 주방)
     order = {c: n for n, c in enumerate(CATEGORIES)}
