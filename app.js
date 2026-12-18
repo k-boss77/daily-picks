@@ -1,0 +1,381 @@
+/* 생필품 한 번에 (daily-picks) — 의존성 없는 정적 앱 */
+(function () {
+  'use strict';
+
+  var LPTAG = 'AF3372225';
+  var KEY_PIN = 'daily-picks:pinned:v1';
+  var KEY_RECENT = 'daily-picks:recent:v1';
+  var RECENT_MAX = 6;
+
+  var state = {
+    all: [],
+    categories: [],
+    updatedAt: '',
+    q: '',
+    cat: '전체',
+    pinnedOnly: false,
+    pinned: loadSet(KEY_PIN)
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var grid = $('grid');
+  var input = $('q');
+  var emptyBox = $('empty');
+
+  /* ---------- storage ---------- */
+  function loadSet(key) {
+    try {
+      var raw = JSON.parse(localStorage.getItem(key) || '[]');
+      if (!Array.isArray(raw)) return {};
+      var map = {};
+      raw.forEach(function (id) { if (typeof id === 'string') map[id] = true; });
+      return map;
+    } catch (e) { return {}; }
+  }
+  function savePinned() {
+    try { localStorage.setItem(KEY_PIN, JSON.stringify(Object.keys(state.pinned))); } catch (e) {}
+  }
+  function loadRecent() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(KEY_RECENT) || '[]');
+      return Array.isArray(raw) ? raw.filter(function (x) { return typeof x === 'string' && x.trim(); }).slice(0, RECENT_MAX) : [];
+    } catch (e) { return []; }
+  }
+  function saveRecent(list) {
+    try { localStorage.setItem(KEY_RECENT, JSON.stringify(list.slice(0, RECENT_MAX))); } catch (e) {}
+  }
+
+  /* ---------- helpers ---------- */
+  function coupangSearchUrl(q) {
+    return 'https://www.coupang.com/np/search?q=' + encodeURIComponent(q) + '&lptag=' + LPTAG;
+  }
+  function won(n) {
+    var num = Number(n);
+    return isNaN(num) ? '-' : num.toLocaleString('ko-KR');
+  }
+  function norm(s) {
+    return String(s || '').toLowerCase().replace(/\s+/g, '');
+  }
+  function el(tag, attrs, children) {
+    var node = document.createElement(tag);
+    if (attrs) {
+      Object.keys(attrs).forEach(function (k) {
+        if (attrs[k] === null || attrs[k] === undefined || attrs[k] === false) return;
+        if (k === 'class') node.className = attrs[k];
+        else if (k === 'text') node.textContent = attrs[k];
+        else if (k === 'on') Object.keys(attrs.on).forEach(function (ev) { node.addEventListener(ev, attrs.on[ev]); });
+        else if (k === 'dataset') Object.keys(attrs.dataset).forEach(function (d) { node.dataset[d] = attrs.dataset[d]; });
+        else node.setAttribute(k, attrs[k] === true ? '' : attrs[k]);
+      });
+    }
+    (children || []).forEach(function (c) {
+      if (c === null || c === undefined || c === false) return;
+      node.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+    });
+    return node;
+  }
+
+  /* ---------- filter ---------- */
+  function visibleItems() {
+    var q = norm(state.q);
+    return state.all.filter(function (it) {
+      if (state.cat !== '전체' && it.category !== state.cat) return false;
+      if (state.pinnedOnly && !state.pinned[it.id]) return false;
+      if (!q) return true;
+      var hay = norm([it.label, it.name, it.category, it.note, it.keyword].join(' '));
+      return hay.indexOf(q) !== -1;
+    });
+  }
+  function hasActiveFilter() {
+    return !!state.q.trim() || state.cat !== '전체' || state.pinnedOnly;
+  }
+
+  /* ---------- render: filters ---------- */
+  function renderCatChips() {
+    var box = $('catChips');
+    box.textContent = '';
+    var cats = ['전체'].concat(state.categories);
+    cats.forEach(function (c) {
+      var b = el('button', {
+        type: 'button',
+        class: 'catChip',
+        'aria-pressed': String(state.cat === c),
+        text: c,
+        on: { click: function () { state.cat = c; renderCatChips(); renderGrid(); } }
+      });
+      box.appendChild(b);
+    });
+  }
+
+  function renderPinFilter() {
+    var btn = $('pinFilter');
+    var n = Object.keys(state.pinned).length;
+    btn.setAttribute('aria-pressed', String(state.pinnedOnly));
+    $('pinFilterCount').textContent = String(n);
+  }
+
+  /* ---------- render: grid ---------- */
+  function badgeFor(it) {
+    if (it.isRocket) return el('span', { class: 'badge rocket', text: '🚀 로켓배송' });
+    if (it.isFreeShipping) return el('span', { class: 'badge ship', text: '무료배송' });
+    return el('span', { class: 'badge ship', text: '판매자배송' });
+  }
+
+  function buildCard(it) {
+    var isPinned = !!state.pinned[it.id];
+    var img = el('img', {
+      src: it.image || '',
+      alt: it.label || it.name || '',
+      referrerpolicy: 'no-referrer'
+    });
+    img.addEventListener('error', function () { img.parentNode.parentNode.classList.add('noimg'); });
+
+    var thumbLink = el('a', {
+      href: it.url, target: '_blank', rel: 'noopener noreferrer sponsored',
+      'aria-label': (it.label || it.name || '') + ' 쿠팡에서 보기'
+    }, [img]);
+    var thumb = el('div', { class: 'thumbWrap' }, [thumbLink, badgeFor(it)]);
+
+    var pinBtn = el('button', {
+      type: 'button',
+      class: 'pinBtn',
+      'aria-pressed': String(isPinned),
+      'aria-label': (it.label || it.name || '') + (isPinned ? ' 고정템에서 빼기' : ' 고정템에 추가'),
+      text: (isPinned ? '⭐' : '☆') + ' 고정템',
+      dataset: { pin: it.id },
+      on: {
+        click: function () {
+          if (state.pinned[it.id]) delete state.pinned[it.id];
+          else state.pinned[it.id] = true;
+          savePinned();
+          renderPinFilter();
+          renderGrid();
+          var again = grid.querySelector('button[data-pin="' + cssEscape(it.id) + '"]');
+          if (again) again.focus();
+        }
+      }
+    });
+    thumb.appendChild(pinBtn);
+
+    var info = el('div', { class: 'info' }, [
+      el('p', { class: 'catTag', text: it.category || '' }),
+      el('h3', { class: 'label', text: it.label || it.name || '' }),
+      el('p', { class: 'pname', text: it.name || '' }),
+      it.note ? el('p', { class: 'note', text: it.note }) : null,
+      el('div', { class: 'priceRow' }, [
+        el('span', { class: 'price', text: won(it.price) + '원' })
+      ]),
+      el('a', {
+        class: 'buy', href: it.url, target: '_blank', rel: 'noopener noreferrer sponsored',
+        text: '쿠팡에서 보기 →'
+      })
+    ]);
+
+    return el('article', { class: 'card' + (isPinned ? ' isPinned' : ''), dataset: { id: it.id } }, [thumb, info]);
+  }
+
+  function cssEscape(s) {
+    return (window.CSS && CSS.escape) ? CSS.escape(s) : String(s).replace(/"/g, '\\"');
+  }
+
+  function renderGrid() {
+    var list = visibleItems();
+    grid.textContent = '';
+    list.forEach(function (it) { grid.appendChild(buildCard(it)); });
+
+    var total = state.all.length;
+    var pinnedN = Object.keys(state.pinned).length;
+    var countMsg = hasActiveFilter()
+      ? '조건에 맞는 상품 ' + list.length + '개 / 전체 ' + total + '종'
+      : '전체 ' + total + '종' + (pinnedN ? ' · 고정템 ' + pinnedN + '개' : '');
+    $('resultCount').textContent = countMsg;
+    $('resetAll').hidden = !hasActiveFilter();
+
+    var isEmpty = list.length === 0;
+    emptyBox.hidden = !isEmpty;
+    grid.hidden = isEmpty;
+    if (!isEmpty) return;
+
+    var title = $('emptyTitle'), text = $('emptyText'), searchA = $('emptySearch'), resetB = $('emptyReset');
+    searchA.hidden = true;
+    resetB.hidden = false;
+    resetB.textContent = '필터 초기화';
+    if (state.pinnedOnly && pinnedN === 0) {
+      title.textContent = '아직 고정템이 없어요';
+      text.textContent = '카드 오른쪽 위의 ☆ 고정템을 누르면 내가 매달 사는 것만 여기에 모여요.';
+      resetB.textContent = '전체 상품 보기';
+    } else if (state.q.trim()) {
+      title.textContent = '“' + state.q.trim() + '” 결과가 목록에 없어요';
+      text.textContent = '위 검색창에서 쿠팡으로 바로 찾아보거나, 검색어를 짧게 바꿔 보세요.';
+      searchA.href = coupangSearchUrl(state.q.trim());
+      searchA.textContent = '쿠팡에서 “' + state.q.trim() + '” 검색하기';
+      searchA.hidden = false;
+    } else {
+      title.textContent = '조건에 맞는 상품이 없어요';
+      text.textContent = '카테고리나 고정템 필터를 풀어 보세요.';
+    }
+  }
+
+  /* ---------- render: search / direct / recent ---------- */
+  function renderDirect() {
+    var q = state.q.trim();
+    var row = $('directRow'), link = $('directLink');
+    if (!q) { row.hidden = true; return; }
+    row.hidden = false;
+    link.href = coupangSearchUrl(q);
+    link.textContent = '';
+    link.appendChild(document.createTextNode('쿠팡에서 '));
+    link.appendChild(el('span', { class: 'qpart', text: '“' + q + '”' }));
+    link.appendChild(document.createTextNode(' 직접 검색 →'));
+    link.setAttribute('aria-label', '쿠팡에서 ' + q + ' 검색 (새 창)');
+  }
+
+  function addRecent(q) {
+    q = q.trim();
+    if (!q) return;
+    var list = loadRecent().filter(function (x) { return x !== q; });
+    list.unshift(q);
+    saveRecent(list);
+    renderRecent();
+  }
+
+  function renderRecent() {
+    var list = loadRecent();
+    var row = $('recentRow'), box = $('recentChips');
+    box.textContent = '';
+    row.hidden = list.length === 0;
+    list.forEach(function (q) {
+      box.appendChild(el('button', {
+        type: 'button', class: 'recentChip', text: q, title: '쿠팡에서 ' + q + ' 다시 검색',
+        on: {
+          click: function () {
+            input.value = q;
+            state.q = q;
+            renderGrid();
+            renderDirect();
+            addRecent(q);
+            window.open(coupangSearchUrl(q), '_blank', 'noopener,noreferrer');
+          }
+        }
+      }));
+    });
+  }
+
+  function openCoupangSearch() {
+    var q = input.value.trim();
+    if (!q) { input.focus(); return; }
+    addRecent(q);
+    window.open(coupangSearchUrl(q), '_blank', 'noopener,noreferrer');
+  }
+
+  function resetFilters() {
+    state.q = '';
+    state.cat = '전체';
+    state.pinnedOnly = false;
+    input.value = '';
+    renderCatChips();
+    renderPinFilter();
+    renderDirect();
+    renderGrid();
+  }
+
+  /* ---------- SEO JSON-LD ---------- */
+  function injectJsonLd() {
+    try {
+      var ld = {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: '생필품 한 번에 — 매달 사는 생필품 체크리스트',
+        numberOfItems: state.all.length,
+        itemListElement: state.all.map(function (it, i) {
+          return {
+            '@type': 'ListItem', position: i + 1,
+            item: {
+              '@type': 'Product', name: it.name || it.label,
+              image: it.image, url: it.url,
+              offers: { '@type': 'Offer', price: String(it.price), priceCurrency: 'KRW' }
+            }
+          };
+        })
+      };
+      var s = document.createElement('script');
+      s.type = 'application/ld+json';
+      s.textContent = JSON.stringify(ld);
+      document.head.appendChild(s);
+    } catch (e) {}
+  }
+
+  /* ---------- boot ---------- */
+  function bind() {
+    $('searchForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      openCoupangSearch();
+    });
+    input.addEventListener('input', function () {
+      state.q = input.value;
+      renderDirect();
+      renderGrid();
+    });
+    $('directLink').addEventListener('click', function () {
+      var q = input.value.trim();
+      if (q) addRecent(q);
+    });
+    $('emptySearch').addEventListener('click', function () {
+      var q = input.value.trim();
+      if (q) addRecent(q);
+    });
+    $('recentClear').addEventListener('click', function () {
+      saveRecent([]);
+      renderRecent();
+    });
+    $('pinFilter').addEventListener('click', function () {
+      state.pinnedOnly = !state.pinnedOnly;
+      renderPinFilter();
+      renderGrid();
+    });
+    $('resetAll').addEventListener('click', resetFilters);
+    $('emptyReset').addEventListener('click', resetFilters);
+  }
+
+  function showLoadError() {
+    emptyBox.hidden = false;
+    grid.hidden = true;
+    $('resultCount').textContent = '목록을 불러오지 못했어요';
+    $('emptyTitle').textContent = '목록을 불러오지 못했어요';
+    $('emptyText').textContent = '잠시 후 새로고침해 주세요. 계속 문제가 있으면 페이지 주소를 다시 확인해 주세요.';
+    $('emptySearch').hidden = true;
+    var rb = $('emptyReset');
+    rb.hidden = false;
+    rb.textContent = '다시 불러오기';
+    rb.onclick = function () { location.reload(); };
+  }
+
+  function start() {
+    bind();
+    renderRecent();
+
+    fetch('data/items.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (data) {
+        state.all = Array.isArray(data.items) ? data.items.filter(function (it) {
+          return it && it.id && it.url && (/^https:\/\/(www\.)?(link\.coupang\.com|www\.coupang\.com)\//).test(it.url);
+        }) : [];
+        state.updatedAt = data.updatedAt || '';
+        var cats = [];
+        (data.categories || []).forEach(function (c) { if (cats.indexOf(c) === -1) cats.push(c); });
+        state.all.forEach(function (it) { if (it.category && cats.indexOf(it.category) === -1) cats.push(it.category); });
+        state.categories = cats;
+
+        $('updatedAt').textContent = state.updatedAt || '-';
+        $('totalCount').textContent = String(state.all.length);
+        renderCatChips();
+        renderPinFilter();
+        renderGrid();
+        injectJsonLd();
+      })
+      .catch(showLoadError);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
