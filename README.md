@@ -1,9 +1,10 @@
 # 생필품 한 번에 · daily-picks
 
 매달 반복 구매하는 로켓배송 생필품 12종에 **디지털·가전·주방 16종씩**을 더해 총 **60종**을 모아 둔 [개인] 생활 체크리스트 웹앱입니다.
-라이브: https://k-boss77.github.io/daily-picks/
+- 라이브 (Vercel): https://daily-picks-seven.vercel.app/
+- 라이브 (GitHub Pages, 정적): https://k-boss77.github.io/daily-picks/
 
-- 정적 페이지(GitHub Pages)만으로 동작하고 서버비가 없습니다.
+- Vercel에서는 화면 안 **쿠팡 실시간 검색**(`/api/search`)까지 동작하고, 정적 GitHub Pages에서는 같은 검색을 누르면 쿠팡 검색으로 자동 폴백합니다.
 - 별표(⭐ 고정템)와 최근 검색어는 방문자의 브라우저 `localStorage`에만 저장됩니다.
 - 상품 데이터(`data/items.json`)는 쿠팡 파트너스 Search API로 조회한 실상품입니다.
 
@@ -13,7 +14,8 @@
 | --- | --- |
 | `index.html` | 페이지 뼈대, 제휴 고지, 검색바, 필터 |
 | `styles.css` | 모바일 퍼스트 스타일 |
-| `app.js` | 목록 렌더링, 검색 필터, ⭐ 고정템, 최근 검색 |
+| `app.js` | 목록 렌더링, 검색 필터, ⭐ 고정템, 최근 검색, 실시간 검색 호출·폴백 |
+| `api/search.js` | Vercel Serverless Function — 쿠팡 파트너스 실시간 검색 (`GET /api/search?q=`) |
 | `data/items.json` | 수록 상품 데이터 (이 파일만 고치면 화면이 바뀝니다) |
 | `fetch_items.py` | 쿠팡 파트너스 Search API로 `data/items.json` 갱신 |
 | `robots.txt` / `sitemap.xml` | SEO 기본 |
@@ -51,6 +53,22 @@
 - `url`은 `link.coupang.com/...` 공식 제휴 링크여야 하며 `lptag=AF3372225`가 포함되어야 합니다.
 - 지인 리스트 등 항목을 추가·교체할 때는 `fetch_items.py`의 `TARGETS`를 고친 뒤 실행하거나,
   `items` 배열에 같은 형식의 객체를 직접 추가한 뒤 커밋하면 됩니다.
+
+## 실시간 검색 API (`/api/search.js`)
+
+상단 검색창에서 Enter 또는 **실시간 검색**을 누르면 Vercel Serverless Function `/api/search?q=키워드`가 쿠팡 파트너스 Search API(`products/search`, `limit=10`, `subId=dailypicks`)를 서버에서 호출해 상품 사진·가격·로켓 배송 여부·공식 `link.coupang.com` 제휴 링크(`lptag=AF3372225`) 카드(최대 10건)를 화면 안에 보여줍니다.
+
+- 서버 환경변수: `COUPANG_ACCESS_KEY`, `COUPANG_SECRET_KEY` — Vercel 프로젝트 `daily-picks` → Settings → Environment Variables (Production / Preview / Development에 적용)
+- 서명: CEA `algorithm=HmacSHA256, access-key=…, signed-date=yyMMdd'T'HHmmss'Z', signature=HMAC-SHA256(secret, signedDate + method + path + query)`
+- 응답: `{ ok, q, count, items:[{productId, name, price, image, url, isRocket, isFreeShipping}], fallbackUrl }` — API 키와 서명 헤더는 응답에 담지 않습니다.
+- 보호: 5분 메모리 캐시, IP별 분당 20회·웜 인스턴스 분당 40회 제한(쿠팡 분당 50회 한도 아래), 검색어 40자 제한, CORS는 로컬(localhost/127.0.0.1)만 허용(같은 출처는 헤더 불필요).
+- 실패(429·시간 초과·키 미설정·정적 GitHub Pages의 404 등)하면 프론트가 자동으로 `https://www.coupang.com/np/search?q=…&lptag=AF3372225` 폴백 버튼을 띄웁니다.
+
+## 배포 (Vercel)
+
+- Vercel 프로젝트 `daily-picks` (팀 `k-boss77`, GitHub `k-boss77/daily-picks` `main` 연결) — `main`에 커밋·푸시하면 자동 재배포
+- 라이브: https://daily-picks-seven.vercel.app/
+- GitHub Pages(정적)는 그대로 유지 — `/api/search`가 없는 정적 호스팅에서는 검색 시 쿠팡 검색 폴백으로 동작합니다.
 
 ## 데이터 갱신
 
