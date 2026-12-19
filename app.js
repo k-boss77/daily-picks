@@ -3,7 +3,7 @@
   'use strict';
 
   var LPTAG = 'AF3372225';
-  var APP_VERSION = '5';   // index.html ?v=·version.json 과 같이 올린다
+  var APP_VERSION = '6';   // index.html ?v=·version.json 과 같이 올린다
   var KEY_PIN = 'daily-picks:pinned:v1';
   var KEY_RECENT = 'daily-picks:recent:v1';
   var RECENT_MAX = 6;
@@ -175,6 +175,19 @@
     return el('span', { class: 'badge ship', text: '판매자배송' });
   }
 
+  // 프록시 이미지가 실패하면(정적 미러 등 /api/img 가 없는 곳) 원본 주소로 한 번 더 시도한다.
+  function bindImageFallback(img, rawUrl) {
+    var triedDirect = false;
+    img.addEventListener('error', function () {
+      if (!triedDirect && rawUrl && img.getAttribute('src') !== rawUrl) {
+        triedDirect = true;
+        img.setAttribute('src', rawUrl);
+        return;
+      }
+      img.parentNode.parentNode.classList.add('noimg');
+    });
+  }
+
   function buildCard(it) {
     var isPinned = !!state.pinned[it.id];
     var img = el('img', {
@@ -182,7 +195,7 @@
       alt: it.label || it.name || '',
       referrerpolicy: 'no-referrer'
     });
-    img.addEventListener('error', function () { img.parentNode.parentNode.classList.add('noimg'); });
+    bindImageFallback(img, it.image || '');
 
     var thumbLink = el('a', {
       href: it.url, target: '_blank', rel: 'noopener noreferrer sponsored',
@@ -345,7 +358,7 @@
     var img = el('img', {
       src: proxiedImage(it.image) || '', alt: it.name || '', referrerpolicy: 'no-referrer'
     });
-    img.addEventListener('error', function () { img.parentNode.parentNode.classList.add('noimg'); });
+    bindImageFallback(img, it.image || '');
     var badge = it.isRocket
       ? el('span', { class: 'badge rocket', text: '🚀 로켓배송' })
       : (it.isFreeShipping ? el('span', { class: 'badge ship', text: '무료배송' }) : null);

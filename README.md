@@ -18,7 +18,7 @@
 | `api/search.js` | Vercel Serverless Function — 쿠팡 파트너스 실시간 검색 (`GET /api/search?q=`) |
 | `api/img.js` | Vercel Serverless Function — 상품 이미지 프록시 (`GET /api/img?k=base64url`) |
 | `vercel.json` | 정적 파일 `Cache-Control` (index·app.js·styles.css·items.json·version.json 재검증) |
-| `version.json` | 현재 화면 버전(`{"version":"5"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
+| `version.json` | 현재 화면 버전(`{"version":"6"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
 | `data/items.json` | 수록 상품 데이터 (이 파일만 고치면 화면이 바뀝니다) |
 | `fetch_items.py` | 쿠팡 파트너스 Search API로 `data/items.json` 갱신 + 전일 대비 가격 하락 비교 |
 | `manifest.json` | PWA 매니페스트 (`데일리픽`, 홈 화면 앱 이름·테마 `#16a34a`) |
@@ -84,7 +84,7 @@
 - 리다이렉트는 최대 4회, 화이트리스트 호스트로만 따라갑니다. 응답 Content-Type 이 `image/*` 인 것만 최대 4MB 까지 전달합니다.
 - 4MB 를 넘는 초대형 원본(예: 캡슐 커피머신 5000×5000 PNG 11MB)은 `thumbnail.coupangcdn.com/thumbnails/remote/{1000x1000|492x492}ex/{원본경로}` 로 같은 이미지를 작게 받아 옵니다. 그것도 안 되면 원본 `coupangcdn.com` 주소로 302 안내합니다.
 - 응답 캐시: `public, max-age=86400, s-maxage=604800` (Vercel 엣지에 7일).
-- 프론트(`app.js`)는 쿠팡 이미지 주소를 base64url 로 감싼 `/api/img?k=…` 를 `src` 로 쓰고, `<img referrerpolicy="no-referrer">` 를 유지합니다.
+- 프론트(`app.js`)는 쿠팡 이미지 주소를 base64url 로 감싼 `/api/img?k=…` 를 `src` 로 쓰고, `<img referrerpolicy="no-referrer">` 를 유지합니다. 프록시가 없는 정적 미러(GitHub Pages)에서는 이미지 오류 시 원본 주소로 한 번 더 시도합니다.
 
 ## 업데이트·새로고침
 
