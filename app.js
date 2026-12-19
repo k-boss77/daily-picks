@@ -3,7 +3,7 @@
   'use strict';
 
   var LPTAG = 'AF3372225';
-  var APP_VERSION = '7';   // index.html ?v=·version.json 과 같이 올린다
+  var APP_VERSION = '8';   // index.html ?v=·version.json 과 같이 올린다
   var KEY_PIN = 'daily-picks:pinned:v1';
   var KEY_RECENT = 'daily-picks:recent:v1';
   var RECENT_MAX = 6;
@@ -511,7 +511,7 @@
       var ld = {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        name: '생필품 한 번에 — 매달 사는 생필품 체크리스트',
+        name: '필요한 생필품 쿠팡으로 편하게! — 매달 사는 생필품 체크리스트',
         numberOfItems: state.all.length,
         itemListElement: state.all.map(function (it, i) {
           return {

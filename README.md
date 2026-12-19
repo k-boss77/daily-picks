@@ -18,7 +18,7 @@
 | `api/search.js` | Vercel Serverless Function — 쿠팡 파트너스 실시간 검색 (`GET /api/search?q=`) |
 | `api/img.js` | Vercel Serverless Function — 상품 이미지 프록시 (`GET /api/img?k=base64url`) |
 | `vercel.json` | 정적 파일 `Cache-Control` (index·app.js·styles.css·items.json·version.json 재검증) |
-| `version.json` | 현재 화면 버전(`{"version":"7"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
+| `version.json` | 현재 화면 버전(`{"version":"8"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
 | `data/items.json` | 수록 상품 데이터 (이 파일만 고치면 화면이 바뀝니다) |
 | `fetch_items.py` | 쿠팡 파트너스 Search API로 `data/items.json` 갱신 + 전일 대비 가격 하락 비교 |
 | `manifest.json` | PWA 매니페스트 (`데일리픽`, 홈 화면 앱 이름·테마 `#16a34a`) |
