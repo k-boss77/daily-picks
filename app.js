@@ -3,7 +3,7 @@
   'use strict';
 
   var LPTAG = 'AF3372225';
-  var APP_VERSION = '6';   // index.html ?v=·version.json 과 같이 올린다
+  var APP_VERSION = '7';   // index.html ?v=·version.json 과 같이 올린다
   var KEY_PIN = 'daily-picks:pinned:v1';
   var KEY_RECENT = 'daily-picks:recent:v1';
   var RECENT_MAX = 6;
@@ -650,7 +650,7 @@
       .then(function (v) {
         var latest = (v && v.version !== undefined && v.version !== null) ? String(v.version) : '';
         if (latest && latest !== APP_VERSION) {
-          finish('새 화면 여는 중…', false);
+          finish('여는 중…', false);
           location.replace(location.pathname + '?r=' + Date.now());
           return null;
         }

@@ -20,7 +20,7 @@
 }
 *{box-sizing:border-box}
 [hidden]{display:none !important}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;background:#e4f2e6}
 body{
   margin:0;
   background:var(--bg);
@@ -40,14 +40,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* hero */
 .hero{background:linear-gradient(180deg,#e4f2e6 0%,#f3f7f1 100%);border-bottom:1px solid #e2ece0}
-.heroIn{padding-top:16px;padding-bottom:14px}
-.brand{display:flex;align-items:center;gap:11px}
+.heroIn{display:flex;align-items:center;gap:10px;padding-top:calc(16px + env(safe-area-inset-top));padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:11px;flex:1;min-width:0}
+.brandText{min-width:0}
 .logo{width:46px;height:46px;flex:none;display:grid;place-items:center;font-size:25px;background:var(--green);border-radius:14px;box-shadow:0 3px 8px rgba(47,143,91,.28)}
 .brand h1{margin:0;font-size:21px;line-height:1.25;letter-spacing:-.02em}
 .brand .tag{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
 
 /* main spacing */
-main{padding-bottom:36px}
+main{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
 .disclosure{
   margin:14px 0 10px;
   padding:10px 12px;
@@ -125,7 +126,7 @@ main{padding-bottom:36px}
 .filterBar{
   position:sticky;top:0;z-index:6;
   display:flex;flex-wrap:wrap;align-items:center;gap:8px;
-  margin:12px -14px 0;padding:10px 14px;
+  margin:12px -14px 0;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;
   background:rgba(243,247,241,.94);
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
   border-bottom:1px solid rgba(223,233,221,.8);
@@ -183,18 +184,20 @@ main{padding-bottom:36px}
 .summaryItem b{color:var(--ink);font-weight:800}
 .summaryDrop.hasDrop{color:var(--drop-dark);font-weight:700}
 .summaryDrop.hasDrop b{color:var(--drop)}
-/* 홈 화면 웹앱(standalone)에서도 한 번 눌러 최신 데이터·화면을 다시 불러오기 */
+/* 헤더 오른쪽 위 — 홈 화면 웹앱(standalone)에서도 첫 화면에서 바로 눌러 최신 데이터·화면을 다시 불러오기 */
 .refreshBtn{
-  margin-left:auto;display:inline-flex;align-items:center;gap:4px;
-  height:30px;padding:0 10px 0 8px;
+  flex:none;display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  height:36px;padding:0 12px 0 10px;
   border:1.5px solid #cfe0d0;border-radius:999px;
   background:#fff;color:var(--green-dark);
-  font-size:12.5px;font-weight:700;line-height:1;white-space:nowrap;
+  font-size:13px;font-weight:700;line-height:1;white-space:nowrap;
+  box-shadow:0 1px 2px rgba(23,35,28,.06);
   -webkit-tap-highlight-color:transparent;
 }
 .refreshBtn:hover{border-color:var(--green);background:var(--green-soft)}
 .refreshBtn:disabled{opacity:.65;cursor:default}
-.refreshBtn .refreshIcon{display:inline-block;font-size:15px;line-height:1;transition:transform .4s}
+.refreshBtn .refreshIcon{display:inline-grid;place-items:center;width:16px;height:16px;flex:none;transition:transform .4s}
+.refreshBtn .refreshIcon svg{display:block;width:16px;height:16px}
 .refreshBtn.isBusy .refreshIcon{animation:dailyPicksSpin .8s linear infinite}
 .refreshBtn.isDone{border-color:var(--green);background:var(--green-soft)}
 @keyframes dailyPicksSpin{from{transform:rotate(0)}to{transform:rotate(360deg)}}

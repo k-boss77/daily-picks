@@ -18,7 +18,7 @@
 | `api/search.js` | Vercel Serverless Function — 쿠팡 파트너스 실시간 검색 (`GET /api/search?q=`) |
 | `api/img.js` | Vercel Serverless Function — 상품 이미지 프록시 (`GET /api/img?k=base64url`) |
 | `vercel.json` | 정적 파일 `Cache-Control` (index·app.js·styles.css·items.json·version.json 재검증) |
-| `version.json` | 현재 화면 버전(`{"version":"6"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
+| `version.json` | 현재 화면 버전(`{"version":"7"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
 | `data/items.json` | 수록 상품 데이터 (이 파일만 고치면 화면이 바뀝니다) |
 | `fetch_items.py` | 쿠팡 파트너스 Search API로 `data/items.json` 갱신 + 전일 대비 가격 하락 비교 |
 | `manifest.json` | PWA 매니페스트 (`데일리픽`, 홈 화면 앱 이름·테마 `#16a34a`) |
@@ -88,7 +88,8 @@
 
 ## 업데이트·새로고침
 
-- 아이폰 홈 화면 웹앱에는 주소창·새로고침 버튼이 없어서, 요약 줄(기준일 옆)의 **↻ 새로고침** 버튼이 `data/items.json` 을 `?t=타임스탬프&no-store` 로 다시 받아 그리고, 진행 중인 실시간 검색 결과도 다시 띄웁니다.
+- 아이폰 홈 화면 웹앱에는 주소창·새로고침 버튼이 없어서, **헤더 오른쪽 위의 새로고침 버튼**(인라인 SVG 아이콘 + `새로고침` 글자)이 `data/items.json` 을 `?t=타임스탬프&no-store` 로 다시 받아 그리고, 진행 중인 실시간 검색 결과도 다시 띄웁니다. v7부터 첫 화면 바로 위쪽에 보이도록 요약 줄에서 헤더로 옮겼고, `↻` 글자 대신 글꼴에 상관없는 인라인 SVG를 씁니다.
+- 홈 화면 웹앱(standalone)에서 제목이 iOS 상태바에 가리지 않도록 헤더 위쪽 여백에 `padding-top: calc(16px + env(safe-area-inset-top))` 을 둡니다(safe-area-inset-top이 0인 일반 브라우저에서는 16px 그대로). 붙어 있는 필터 바와 아래쪽 여백에도 같은 safe-area 여백을 넣었습니다.
 - 버튼을 누를 때 `version.json` 도 새로 받아 앱 버전(`app.js` 의 `APP_VERSION`)과 다르면 캐시를 우회해 새 화면으로 이동(`/?r=…`)합니다.
 - **화면 코드를 올릴 때는** `app.js` 의 `APP_VERSION`, `index.html` 의 `styles.css?v=`·`app.js?v=`, `version.json` 의 `version` 을 같이 한 숫자 올립니다. (데이터만 바뀌는 가격 갱신 때는 올리지 않아도 됩니다.)
 
