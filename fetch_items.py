@@ -4,9 +4,11 @@
 - 금고의 COUPANG_PARTNERS_ACCESS_KEY / COUPANG_PARTNERS_SECRET_KEY 로 CEA HMAC-SHA256 서명.
 - GET /v2/providers/affiliate_open_api/apis/openapi/v1/products/search?keyword=..&limit=10
 - 각 키워드 결과에서 '핵심어 포함 + 로켓배송 우선 + 상위 노출순'으로 1개를 고른다.
-- 새 가격을 조회하기 전에 기존 data/items.json의 {id: price} 맵을 읽어 두고 비교한다:
+- 새 가격을 조회하기 전에 기존 data/items.json의 {id: row} 맵을 읽어 두고 비교한다:
     prevPrice(이전 가격, 없으면 현재 가격), priceDrop(양수일 때만, 아니면 0),
     dropPercent(prevPrice > price일 때 round((prevPrice-price)/prevPrice*100), 아니면 0)
+- 단, productId가 이전과 다르면 다른 상품으로 교체된 것이므로 비교하지 않는다
+    (prevPrice = price, priceDrop = 0, dropPercent = 0).
 - 분당 50회 호출 제한을 피하려고 요청 사이에 1.5초씩 쉰다(60건이면 약 90초).
 - 결과: data/items.json (키·서명 헤더는 저장/출력하지 않는다)
 
@@ -272,9 +274,13 @@ def load_existing(path):
         return {}
 
 
-def price_fields(item_id, price, existing):
+def price_fields(item_id, price, existing, product_id=None):
     """전일 대비 가격 비교 필드 계산."""
     old = existing.get(item_id) or {}
+    old_pid = old.get("productId")
+    if product_id is not None and old_pid is not None and str(old_pid) != str(product_id):
+        # 다른 상품으로 교체됨 → 전일 대비 비교하지 않는다
+        return {"prevPrice": price, "priceDrop": 0, "dropPercent": 0}
     old_price = old.get("price")
     if isinstance(old_price, bool) or not isinstance(old_price, (int, float)):
         prev_price = price
@@ -325,7 +331,7 @@ def main():
                 print("    → 기존 데이터 유지")
             continue
         price = p.get("productPrice")
-        pf = price_fields(t["id"], price, existing)
+        pf = price_fields(t["id"], price, existing, p.get("productId"))
         row = {
             "id": t["id"],
             "category": t["category"],
