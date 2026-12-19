@@ -1,8 +1,8 @@
 # 생필품 한 번에 · daily-picks
 
 매달 반복 구매하는 로켓배송 생필품 12종에 **디지털·가전·주방 16종씩**을 더해 총 **60종**을 모아 둔 [개인] 생활 체크리스트 웹앱입니다.
-- 라이브 (Vercel): https://daily-picks-seven.vercel.app/
-- 라이브 (GitHub Pages, 정적): https://k-boss77.github.io/daily-picks/
+- 라이브 (Vercel, 정본): https://daily-picks-seven.vercel.app/
+- GitHub Pages 미러(정적)는 같은 파일을 서빙하며, canonical·og:url·sitemap·robots 주소는 모두 Vercel 정본을 가리킵니다.
 
 - Vercel에서는 화면 안 **쿠팡 실시간 검색**(`/api/search`)까지 동작하고, 정적 GitHub Pages에서는 같은 검색을 누르면 쿠팡 검색으로 자동 폴백합니다.
 - 별표(⭐ 고정템)와 최근 검색어는 방문자의 브라우저 `localStorage`에만 저장됩니다.

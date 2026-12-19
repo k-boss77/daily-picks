@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://k-boss77.github.io/daily-picks/sitemap.xml
+Sitemap: https://daily-picks-seven.vercel.app/sitemap.xml
