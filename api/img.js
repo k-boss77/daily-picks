@@ -13,8 +13,11 @@
  *
  * 안전 장치
  *  - 대상 호스트는 `ads-partners.coupang.com` 과 `*.coupangcdn.com` 만 허용(화이트리스트).
- *  - https 전용, 리다이렉트는 최대 4회까지 화이트리스트 호스트로만 따라간다.
- *  - 응답 Content-Type 이 image/* 인 것만 내보낸다(최대 4MB).
+ *  - 리다이렉트는 최대 4회까지 화이트리스트 호스트로만 따라간다.
+ *  - 응답 Content-Type 이 image/* 인 것만 내보낸다(최대 4MB — Vercel 함수 응답 한도 4.5MB).
+ *  - 4MB 를 넘는 초대형 원본(예: 5000×5000 PNG 11MB)은 쿠팡 썸네일 서버
+ *    `thumbnail.coupangcdn.com/thumbnails/remote/{1000x1000|492x492}ex/{원본경로}` 로
+ *    같은 이미지를 작게 받아 온다. 썸네일도 실패하면 원본 coupangcdn 주소로 302 안내.
  *  - 우리 도메인 밖의 임의 주소를 대신 받아 주는 오픈 프록시가 되지 않는다.
  */
 
@@ -24,6 +27,13 @@ const FETCH_TIMEOUT_MS = 8000;
 const ALLOWED_EXACT = ['ads-partners.coupang.com'];
 const ALLOWED_SUFFIX = '.coupangcdn.com';
 const ALLOWED_TYPE = /^image\/(jpeg|jpg|png|webp|gif|avif|bmp)(\s*;|$)/i;
+const THUMB_HOST = 'thumbnail.coupangcdn.com';
+const THUMB_SIZES = ['1000x1000', '492x492'];
+const FETCH_HEADERS = {
+  'Accept': 'image/avif,image/webp,image/apng,image/jpeg,image/png,image/*,*/*;q=0.8',
+  'Accept-Language': 'ko-KR,ko;q=0.9',
+  'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1'
+};
 
 function allowedHost(hostname) {
   const h = String(hostname || '').toLowerCase();
@@ -61,6 +71,41 @@ function fail(res, status, error) {
   res.end(JSON.stringify({ ok: false, error: error }));
 }
 
+function cancelBody(up) {
+  if (up && up.body && typeof up.body.cancel === 'function') {
+    try { up.body.cancel().catch(function () {}); } catch (e) {}
+  }
+}
+
+// 4MB 를 넘는 원본은 쿠팡 썸네일 서버에서 같은 이미지를 작은 크기로 받아 온다.
+async function fetchThumbnail(finalUrl) {
+  if (!/\.coupangcdn\.com$/i.test(finalUrl.hostname)) return null;
+  if (finalUrl.pathname.indexOf('/image/') !== 0) return null;
+  for (let i = 0; i < THUMB_SIZES.length; i++) {
+    const href = 'https://' + THUMB_HOST + '/thumbnails/remote/' + THUMB_SIZES[i] + 'ex' + finalUrl.pathname;
+    try {
+      const r = await fetch(href, { method: 'GET', redirect: 'manual', headers: FETCH_HEADERS, signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
+      if (r.status !== 200) { cancelBody(r); continue; }
+      const type = String(r.headers.get('content-type') || '').split(',')[0].trim();
+      if (!ALLOWED_TYPE.test(type)) { cancelBody(r); continue; }
+      const len = Number(r.headers.get('content-length'));
+      if (isFinite(len) && len > MAX_BYTES) { cancelBody(r); continue; }
+      const buf = Buffer.from(await r.arrayBuffer());
+      if (buf.length > 0 && buf.length <= MAX_BYTES) return { type: type, buf: buf };
+    } catch (e) { /* 다음 크기 시도 */ }
+  }
+  return null;
+}
+
+function sendImage(res, req, type, buf) {
+  res.statusCode = 200;
+  res.setHeader('Content-Type', type);
+  res.setHeader('Content-Length', String(buf.length));
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400');
+  res.end(req.method === 'HEAD' ? undefined : buf);
+}
+
 module.exports = async function handler(req, res) {
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.setHeader('Allow', 'GET, HEAD');
@@ -84,11 +129,7 @@ module.exports = async function handler(req, res) {
       upstream = await fetch(current.href, {
         method: 'GET',
         redirect: 'manual',
-        headers: {
-          'Accept': 'image/avif,image/webp,image/apng,image/jpeg,image/png,image/*,*/*;q=0.8',
-          'Accept-Language': 'ko-KR,ko;q=0.9',
-          'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1'
-        },
+        headers: FETCH_HEADERS,
         signal: AbortSignal.timeout(FETCH_TIMEOUT_MS)
       });
     } catch (e) {
@@ -97,9 +138,7 @@ module.exports = async function handler(req, res) {
 
     if (upstream.status >= 300 && upstream.status < 400) {
       const loc = upstream.headers.get('location');
-      if (upstream.body && typeof upstream.body.cancel === 'function') {
-        try { await upstream.body.cancel(); } catch (e) {}
-      }
+      cancelBody(upstream);
       if (!loc) return fail(res, 502, 'redirect_without_location');
       let next;
       try { next = new URL(loc, current); } catch (e) { return fail(res, 502, 'bad_redirect'); }
@@ -114,14 +153,21 @@ module.exports = async function handler(req, res) {
 
     const type = String(upstream.headers.get('content-type') || '').split(',')[0].trim();
     if (!ALLOWED_TYPE.test(type)) {
-      if (upstream.body && typeof upstream.body.cancel === 'function') {
-        try { await upstream.body.cancel(); } catch (e) {}
-      }
+      cancelBody(upstream);
       return fail(res, 502, 'not_image');
     }
 
     const lenHeader = Number(upstream.headers.get('content-length'));
-    if (isFinite(lenHeader) && lenHeader > MAX_BYTES) return fail(res, 502, 'too_large');
+    if (isFinite(lenHeader) && lenHeader > MAX_BYTES) {
+      cancelBody(upstream);
+      const thumb = await fetchThumbnail(current);
+      if (thumb) return sendImage(res, req, thumb.type, thumb.buf);
+      res.statusCode = 302;
+      res.setHeader('Location', current.href);
+      res.setHeader('Cache-Control', 'public, max-age=3600');
+      res.end();
+      return;
+    }
 
     let buf;
     try {
@@ -130,15 +176,17 @@ module.exports = async function handler(req, res) {
       return fail(res, 502, 'read_failed');
     }
     if (!buf.length) return fail(res, 502, 'empty_body');
-    if (buf.length > MAX_BYTES) return fail(res, 502, 'too_large');
+    if (buf.length > MAX_BYTES) {
+      const thumb = await fetchThumbnail(current);
+      if (thumb) return sendImage(res, req, thumb.type, thumb.buf);
+      res.statusCode = 302;
+      res.setHeader('Location', current.href);
+      res.setHeader('Cache-Control', 'public, max-age=3600');
+      res.end();
+      return;
+    }
 
-    res.statusCode = 200;
-    res.setHeader('Content-Type', type);
-    res.setHeader('Content-Length', String(buf.length));
-    res.setHeader('X-Content-Type-Options', 'nosniff');
-    res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400');
-    res.end(req.method === 'HEAD' ? undefined : buf);
-    return;
+    return sendImage(res, req, type, buf);
   }
 
   return fail(res, 502, 'too_many_redirects');

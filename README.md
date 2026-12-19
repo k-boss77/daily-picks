@@ -82,6 +82,7 @@
 
 - 대상은 `https://ads-partners.coupang.com/...` 또는 `https://*.coupangcdn.com/...` 만 허용(그 밖의 주소·`http`·port·userinfo 는 403).
 - 리다이렉트는 최대 4회, 화이트리스트 호스트로만 따라갑니다. 응답 Content-Type 이 `image/*` 인 것만 최대 4MB 까지 전달합니다.
+- 4MB 를 넘는 초대형 원본(예: 캡슐 커피머신 5000×5000 PNG 11MB)은 `thumbnail.coupangcdn.com/thumbnails/remote/{1000x1000|492x492}ex/{원본경로}` 로 같은 이미지를 작게 받아 옵니다. 그것도 안 되면 원본 `coupangcdn.com` 주소로 302 안내합니다.
 - 응답 캐시: `public, max-age=86400, s-maxage=604800` (Vercel 엣지에 7일).
 - 프론트(`app.js`)는 쿠팡 이미지 주소를 base64url 로 감싼 `/api/img?k=…` 를 `src` 로 쓰고, `<img referrerpolicy="no-referrer">` 를 유지합니다.
 
