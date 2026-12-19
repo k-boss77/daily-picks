@@ -16,6 +16,9 @@
 | `styles.css` | 모바일 퍼스트 스타일 |
 | `app.js` | 목록 렌더링, 검색 필터, ⭐ 고정템, 🔥 가격 하락 우선 노출, 최근 검색, 실시간 검색 호출·폴백 |
 | `api/search.js` | Vercel Serverless Function — 쿠팡 파트너스 실시간 검색 (`GET /api/search?q=`) |
+| `api/img.js` | Vercel Serverless Function — 상품 이미지 프록시 (`GET /api/img?k=base64url`) |
+| `vercel.json` | 정적 파일 `Cache-Control` (index·app.js·styles.css·items.json·version.json 재검증) |
+| `version.json` | 현재 화면 버전(`{"version":"5"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
 | `data/items.json` | 수록 상품 데이터 (이 파일만 고치면 화면이 바뀝니다) |
 | `fetch_items.py` | 쿠팡 파트너스 Search API로 `data/items.json` 갱신 + 전일 대비 가격 하락 비교 |
 | `manifest.json` | PWA 매니페스트 (`데일리픽`, 홈 화면 앱 이름·테마 `#16a34a`) |
@@ -72,6 +75,21 @@
 - 응답: `{ ok, q, count, items:[{productId, name, price, image, url, isRocket, isFreeShipping}], fallbackUrl }` — API 키와 서명 헤더는 응답에 담지 않습니다.
 - 보호: 5분 메모리 캐시, IP별 분당 20회·웜 인스턴스 분당 40회 제한(쿠팡 분당 50회 한도 아래), 검색어 40자 제한, CORS는 로컬(localhost/127.0.0.1)만 허용(같은 출처는 헤더 불필요).
 - 실패(429·시간 초과·키 미설정·정적 GitHub Pages의 404 등)하면 프론트가 자동으로 `https://www.coupang.com/np/search?q=…&lptag=AF3372225` 폴백 버튼을 띄웁니다.
+
+## 이미지 프록시 (`/api/img.js`)
+
+쿠팡 파트너스 API 상품 사진은 `https://ads-partners.coupang.com/imageN/...` 이고, 이 주소는 302 로 `img*.coupangcdn.com` / `image*.coupangcdn.com` 로 넘어갑니다. 아이폰 홈 화면 웹앱(standalone)에서는 이 제3자 광고 도메인 요청이 광고 차단·추적 방지 필터나 리다이렉트 체인에 막혀 상품 사진이 전부 🛒 폴백으로 보이는 일이 있어, 서버가 대신 받아 와 같은 출처(`/api/img?k=…`)로 돌려줍니다.
+
+- 대상은 `https://ads-partners.coupang.com/...` 또는 `https://*.coupangcdn.com/...` 만 허용(그 밖의 주소·`http`·port·userinfo 는 403).
+- 리다이렉트는 최대 4회, 화이트리스트 호스트로만 따라갑니다. 응답 Content-Type 이 `image/*` 인 것만 최대 4MB 까지 전달합니다.
+- 응답 캐시: `public, max-age=86400, s-maxage=604800` (Vercel 엣지에 7일).
+- 프론트(`app.js`)는 쿠팡 이미지 주소를 base64url 로 감싼 `/api/img?k=…` 를 `src` 로 쓰고, `<img referrerpolicy="no-referrer">` 를 유지합니다.
+
+## 업데이트·새로고침
+
+- 아이폰 홈 화면 웹앱에는 주소창·새로고침 버튼이 없어서, 요약 줄(기준일 옆)의 **↻ 새로고침** 버튼이 `data/items.json` 을 `?t=타임스탬프&no-store` 로 다시 받아 그리고, 진행 중인 실시간 검색 결과도 다시 띄웁니다.
+- 버튼을 누를 때 `version.json` 도 새로 받아 앱 버전(`app.js` 의 `APP_VERSION`)과 다르면 캐시를 우회해 새 화면으로 이동(`/?r=…`)합니다.
+- **화면 코드를 올릴 때는** `app.js` 의 `APP_VERSION`, `index.html` 의 `styles.css?v=`·`app.js?v=`, `version.json` 의 `version` 을 같이 한 숫자 올립니다. (데이터만 바뀌는 가격 갱신 때는 올리지 않아도 됩니다.)
 
 ## 배포 (Vercel)
 

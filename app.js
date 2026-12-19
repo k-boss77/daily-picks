@@ -3,6 +3,7 @@
   'use strict';
 
   var LPTAG = 'AF3372225';
+  var APP_VERSION = '5';   // index.html ?v=·version.json 과 같이 올린다
   var KEY_PIN = 'daily-picks:pinned:v1';
   var KEY_RECENT = 'daily-picks:recent:v1';
   var RECENT_MAX = 6;
@@ -57,6 +58,27 @@
   }
   function norm(s) {
     return String(s || '').toLowerCase().replace(/\s+/g, '');
+  }
+  // 쿠팡 파트너스 이미지(ads-partners.coupang.com → *.coupangcdn.com 302)는
+  // 서버 프록시 /api/img 로 받아 같은 출처에서 그린다(아이폰 홈 화면 웹앱에서도 누락 없이 표시).
+  function isProxyableImage(url) {
+    try {
+      var u = new URL(url, location.href);
+      if (u.protocol !== 'https:') return false;
+      var h = u.hostname.toLowerCase();
+      return h === 'ads-partners.coupang.com' || h === 'coupangcdn.com' || /\.coupangcdn\.com$/.test(h);
+    } catch (e) { return false; }
+  }
+  function proxiedImage(url) {
+    if (!url) return '';
+    if (!isProxyableImage(url)) return url;
+    try {
+      var bytes = new TextEncoder().encode(url);
+      var bin = '';
+      for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      var b64 = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+      return '/api/img?k=' + b64;
+    } catch (e) { return url; }
   }
   function el(tag, attrs, children) {
     var node = document.createElement(tag);
@@ -156,7 +178,7 @@
   function buildCard(it) {
     var isPinned = !!state.pinned[it.id];
     var img = el('img', {
-      src: it.image || '',
+      src: proxiedImage(it.image) || '',
       alt: it.label || it.name || '',
       referrerpolicy: 'no-referrer'
     });
@@ -321,7 +343,7 @@
 
   function liveCard(it) {
     var img = el('img', {
-      src: it.image || '', alt: it.name || '', referrerpolicy: 'no-referrer', loading: 'lazy'
+      src: proxiedImage(it.image) || '', alt: it.name || '', referrerpolicy: 'no-referrer'
     });
     img.addEventListener('error', function () { img.parentNode.parentNode.classList.add('noimg'); });
     var badge = it.isRocket
@@ -471,6 +493,8 @@
   /* ---------- SEO JSON-LD ---------- */
   function injectJsonLd() {
     try {
+      var prev = document.getElementById('dailyPicksJsonLd');
+      if (prev) prev.parentNode.removeChild(prev);
       var ld = {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
@@ -489,6 +513,7 @@
       };
       var s = document.createElement('script');
       s.type = 'application/ld+json';
+      s.id = 'dailyPicksJsonLd';
       s.textContent = JSON.stringify(ld);
       document.head.appendChild(s);
     } catch (e) {}
@@ -530,6 +555,7 @@
     });
     $('resetAll').addEventListener('click', resetFilters);
     $('emptyReset').addEventListener('click', resetFilters);
+    if ($('refreshBtn')) $('refreshBtn').addEventListener('click', refreshAll);
   }
 
   function showLoadError() {
@@ -542,49 +568,96 @@
     var rb = $('emptyReset');
     rb.hidden = false;
     rb.textContent = '다시 불러오기';
-    rb.onclick = function () { location.reload(); };
+    rb.onclick = function () { location.replace(location.pathname + '?r=' + Date.now()); };
+  }
+
+  function applyItemsData(data) {
+    state.all = Array.isArray(data.items) ? data.items.filter(function (it) {
+      return it && it.id && it.url && (/^https:\/\/(www\.)?(link\.coupang\.com|www\.coupang\.com)\//).test(it.url);
+    }).map(function (it) {
+      // 가격 하락 필드가 없는 기존 데이터도 기본값 0으로 호환
+      var price = Number(it.price) || 0;
+      var prevPrice = Number(it.prevPrice) || 0;
+      var priceDrop = Number(it.priceDrop) || 0;
+      var dropPercent = Number(it.dropPercent) || 0;
+      if (priceDrop < 0) priceDrop = 0;
+      if (dropPercent < 0) dropPercent = 0;
+      var out = {};
+      Object.keys(it).forEach(function (k) { out[k] = it[k]; });
+      out.price = price;
+      out.prevPrice = prevPrice;
+      out.priceDrop = priceDrop;
+      out.dropPercent = dropPercent;
+      return out;
+    }) : [];
+    state.updatedAt = data.updatedAt || '';
+    var cats = [];
+    (data.categories || []).forEach(function (c) { if (cats.indexOf(c) === -1) cats.push(c); });
+    state.all.forEach(function (it) { if (it.category && cats.indexOf(it.category) === -1) cats.push(it.category); });
+    state.categories = cats;
+
+    $('updatedAt').textContent = state.updatedAt || '-';
+    $('totalCount').textContent = String(state.all.length);
+    renderCatChips();
+    renderPinFilter();
+    renderDropFilter();
+    renderGrid();
+    injectJsonLd();
+  }
+
+  // data/items.json 을 항상 네트워크에서 새로 받아 온다(아이폰 홈 화면 웹앱 캐시 우회)
+  function loadItems() {
+    return fetch('data/items.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(applyItemsData);
+  }
+
+  /* ---------- 새로고침 버튼 ---------- */
+  var refreshing = false;
+  function setRefreshLabel(text) { var l = $('refreshLabel'); if (l) l.textContent = text; }
+
+  function refreshAll() {
+    if (refreshing) return;
+    refreshing = true;
+    var btn = $('refreshBtn');
+    if (btn) { btn.disabled = true; btn.classList.add('isBusy'); btn.classList.remove('isDone'); }
+    if ($('refreshStatus')) $('refreshStatus').textContent = '';
+    var finish = function (msg, ok) {
+      refreshing = false;
+      if (btn) { btn.disabled = false; btn.classList.remove('isBusy'); if (ok) btn.classList.add('isDone'); }
+      if (msg) setRefreshLabel(msg);
+      setTimeout(function () {
+        if (!refreshing) { setRefreshLabel('새로고침'); if (btn) btn.classList.remove('isDone'); }
+      }, 1800);
+    };
+    // 1) 새 코드가 올라왔으면 캐시를 우회해 새 화면을 연다
+    fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (v) {
+        var latest = (v && v.version !== undefined && v.version !== null) ? String(v.version) : '';
+        if (latest && latest !== APP_VERSION) {
+          finish('새 화면 여는 중…', false);
+          location.replace(location.pathname + '?r=' + Date.now());
+          return null;
+        }
+        // 2) 최신 가격·상품 데이터 다시 받아서 그리기
+        return loadItems().then(function () {
+          if (state.liveQuery) liveSearch(state.liveQuery);
+          finish('갱신됨 ✓', true);
+          if ($('refreshStatus')) $('refreshStatus').textContent = '최신 정보로 갱신했어요.';
+        });
+      })
+      .catch(function () {
+        finish('다시 시도', false);
+        if ($('refreshStatus')) $('refreshStatus').textContent = '새로고침에 실패했어요. 잠시 뒤 다시 눌러 주세요.';
+      });
   }
 
   function start() {
     bind();
     renderRecent();
-
-    fetch('data/items.json', { cache: 'no-cache' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(function (data) {
-        state.all = Array.isArray(data.items) ? data.items.filter(function (it) {
-          return it && it.id && it.url && (/^https:\/\/(www\.)?(link\.coupang\.com|www\.coupang\.com)\//).test(it.url);
-        }).map(function (it) {
-          // 가격 하락 필드가 없는 기존 데이터도 기본값 0으로 호환
-          var price = Number(it.price) || 0;
-          var prevPrice = Number(it.prevPrice) || 0;
-          var priceDrop = Number(it.priceDrop) || 0;
-          var dropPercent = Number(it.dropPercent) || 0;
-          if (priceDrop < 0) priceDrop = 0;
-          if (dropPercent < 0) dropPercent = 0;
-          var out = {};
-          Object.keys(it).forEach(function (k) { out[k] = it[k]; });
-          out.price = price;
-          out.prevPrice = prevPrice;
-          out.priceDrop = priceDrop;
-          out.dropPercent = dropPercent;
-          return out;
-        }) : [];
-        state.updatedAt = data.updatedAt || '';
-        var cats = [];
-        (data.categories || []).forEach(function (c) { if (cats.indexOf(c) === -1) cats.push(c); });
-        state.all.forEach(function (it) { if (it.category && cats.indexOf(it.category) === -1) cats.push(it.category); });
-        state.categories = cats;
-
-        $('updatedAt').textContent = state.updatedAt || '-';
-        $('totalCount').textContent = String(state.all.length);
-        renderCatChips();
-        renderPinFilter();
-        renderDropFilter();
-        renderGrid();
-        injectJsonLd();
-      })
-      .catch(showLoadError);
+    loadItems().catch(function () { showLoadError(); });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
