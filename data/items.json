@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "source": "coupang partners open api (products/search)",
   "lptag": "AF3372225",
   "categories": [
@@ -20,16 +20,16 @@
       "note": "국민 생수 대용량",
       "keyword": "삼다수 2L",
       "name": "제주삼다수 그린 무라벨",
-      "price": 47500,
+      "price": 11660,
       "prevPrice": 47500,
-      "priceDrop": 0,
-      "dropPercent": 0,
-      "isRocket": false,
-      "isFreeShipping": true,
-      "image": "https://ads-partners.coupang.com/image1/Ln9MASsZISAiz9KVLrwTDFVLo5ievozC2z0ff2jfecuQR4-OufS5SEAQWFp3UBIhUZFePXm0FTJ9ej7idYDpL7MeD48Zut56P1pr-BA8FaDovciCIssAP3aOJ-pxlBT_EdvKdFVj6BKhIWuXRS7O0e_jnUj9n0RpBYzMDp8B3BagV_pz1JB-d_ZceMu0d3c7iEdj6Ao7lHjXLI7AS-7fTFqZwXE243SV1pXH6CK5-cRTPZ5cTcRGRgPLfKIbX2sPx8KfNWYrrPHoFbAlzzGylLfwmotNCVGqSNk9EEnnMRiDkAk2IKJUSD6a6uZ0GRRbbsT7aN8ImRFN_4ECZqLIgZ2Lt0Kv8mes3CA85Q7p0-x5NUrJg5oTvHXZM054A9woojGQTNsBRJW61smYQsY0px_vtwvDNDJdjIb8T2loE_8PF4s2Tv4kCbyMiHO6X1--tlR2NhMFRmUMIbRvWD1odNxK_98JRO8FRcDpf7PzZiNgBUpR27PvQ5kbQ0RoPgcb-jE6-U3PahgGayUy0RCcsbpkPCxMIVd24qNtos4SM0-A9BI2V7M5gY-C50oXYAQYqhO-LkCeTuIDfJa_PgX783OhSRH4VS8=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9725928327&itemId=29105043299&vendorItemId=95839618874&traceid=V0-153-586f4f926c107687&requestid=20261220081350797164739956&token=31850C%7CMIXED&pt=0&slot=1",
+      "priceDrop": 35840,
+      "dropPercent": 75,
+      "isRocket": true,
+      "isFreeShipping": false,
+      "image": "https://ads-partners.coupang.com/image1/9VxQN8pInlZg9v5s9bQNwgsE3OQkO6JAy1bIhWsI7BVr3RnrfkoFbfm56yPsb_hqvJlktkRU-Iw3lVex36m9nxZXtPS1CXMDts98EgJQdty8xWG4RWH_aOJxAbeMwFiWDCblZMPqNs7aQ3BH8H2dTCU8xEc-yoDYdMjzjxkpB1uiLzUDDvYsiF490IEhaixprJsJ7aTOibsrYL5unInWhLR1AK9iij64YGOf1eWwmk7TJx9jkLqfl0W2A_xL4hH-2XcYdo_4deP5npaTn5En0cX55-uX8SCsQ8MC-Ng6ff2g3idYTO1wgOWj8418LCD5PHZuRnkp3wtS2Brjnpq-hrHVRihoi1UiEwgLnUjtyM4cWItXernYL4g9EO9KS64N0Adm6aOckSqozZtLvpIzfvdXKIWAU5n425YwKEF_Zsb3UnLdwrfulbCtUSUHz_yKtG2N9_8Dmhed17JGfZ1U3pIVuhSssBUd00aSU4snDc1HPI7We2Ne3Mae3YMGno9WRpQzfhc5Tf_X1WxUrnq51mE0iwbPpcYo575bhyCKXIWA9-RXI8JoPQ3HeV0=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9725928327&itemId=29105043010&vendorItemId=86478559145&traceid=V0-153-586f4f926c107687&requestid=20261221081454738140584544&token=31850C%7CMIXED&pt=0&slot=1",
       "productId": "9725928327",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "coke-zero",
@@ -37,17 +37,17 @@
       "label": "코카콜라 제로",
       "note": "제로 탄산 반복템",
       "keyword": "코카콜라 제로",
-      "name": "코카콜라 제로 무라벨",
-      "price": 22030,
-      "prevPrice": 22030,
+      "name": "코카콜라 제로제로, 190ml, 30개",
+      "price": 16660,
+      "prevPrice": 16660,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/j9CflEU_Q1Ox86U6j7Benf_V1vesmSkRzZeUeR1htikB89opivy4IPCTZ3b1Uj3QnjV3UP8aA3Z-zy3tzubncKauC3mURGitKkxh1AD0vOt8rgmFllgPhi3_ZMXac0WD0sJpTakpo2dp8y26c7FbZmiGwT4MKfd_XTjZ59pf1IINM3-noURgBRnGQp3cbtiYz3NPghNmQ70ZNxceCno1NjVBh4R_k6ZlqnQfH770ENufYvun65b2lXeqW9A9dfnIFdW3iqr7EuJUOz30Ffn-99yuvvdMeEJ5MW0_8BnT5WcYat3zF3s8c1eLazGZfNnKlUrsqZ8b4qfOcWck9pYrlkGPC6Jl4enIcCoW5J1j88WsGIxQ9SOymWklYn6K1Ob6guEJxsypuuvDfsNMdGrrbwuzxGUy7TXzFTVEcoLhX5Sx8ue4ZT05hH93Qt8RJO2OulpZBFN0th9xrvn-_W7jcx2ZYJ1amUOGNIa7fXPIx74h6QxjEJDj7CxCze_1VLoVnytyvRJ8BhzITCSsPRGrZZ1w7TrpJBxQgD-Gk9v_",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6955197525&itemId=17771296119&vendorItemId=88377301303&traceid=V0-153-ca7e0c48531f0d73&requestid=20261220081352688161263187&token=31850C%7CMIXED&pt=0&slot=1",
-      "productId": "6955197525",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/CNOq6Uile2XltGvMCJYVgX45AielnNWDn9nNXyEdid4HMwfMBCXXe3tD9-gvDcoWIaMK1ikLa6IJ7w0YSfy5bZynSHvQ5NztjW-8HHto9xrGo68P-zKCoF2ega3qoNd_cZd6EopouKDGYL09rpokUcnM37g6bbskBCQU6TBePKN7soMbH6tD1qBJ_xEOCF26vVygyErjlH0bk1bKtUHcx45C2D4URmVdTUBB4WCibUS3Xww1H6dGY0dTvg7Ortrdb-M0yOG52T9Ih8-7IFbaBXNxyiXyjzjGxP332Af67318WgmpfDZgYpf2Rsz8u6NB0NyDutFR4cvL71Eo_4p4udV1mDcU-u0PVpfgJ_n3mkNO2hnCm-5gcI3kf5RI40LmNESjZsav1tPe-0GBueslBYFfn6TYXCX7CIA3phcBbTVsUYb1lX2kTLdw5OMXrMvtgx_N8IoJXwuyc0GcFJZUhslDXqK6kewXRHU7btrNmcteXcP6Q8R_he2_FE_ExFT21Kg0gWDsM_f2eunXgSuqOK8=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7566747125&itemId=21753389642&vendorItemId=96102112149&traceid=V0-153-7111f6c19cb3cf07&clickBeacon=2bb6ffd0-fccb-11f1-aec6-4f46360059a5%7E3&requestid=20261221081456612041685418&token=31850C%7CMIXED&pt=1&slot=1",
+      "productId": "7566747125",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "kleenex-roll",
@@ -62,10 +62,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/nCU0eqazwEK3RraEnClz9h3LVsujJtJuKVvX3TI35_IiDDQedYPnAt4PlbQoy9QlrBSj4ooDwYf31Kgl_DB-gHFEHl4_nW5eBOIHrNal_igq9dbd9Bf8tDXFpQyuVHx0m24f7oc7N8ZELUK2C05CXK5YSch8XRMV4RmcsoxsqPiMg0JmbHvT-hUp7s3uYGw_ga4IWu_8YwZdO2Gfyl8txB6BT__ncgsHPL87GmBZs0UEIoIu7e82BfwJaih6kFZzuUkNNZqDKMkHop1BaG8w7Y19xw14n_fmzk3sgz2ktSk9yffFGZLORTlmsdM7EXILLB94a6DznIRLPAa-5_rpUqzIDsGNK8yYE-np7V6taoSv2P5p74u2kclTDX0KpsbBGJUgY7hxJD0gTLub6PXfKx-I_MjJ4GTf6LmnCW61wusJ81XKf32hXtWu42UzAZFPUDUouhnh8V8JTCSY783UALgRZV3N7MAYqyeM4trW1EiwATyBhdxaL5zyWQsUPeZdNNZkn8FypBJWVNj7Eeyey-8JT9iWngWOdE-1daxOgwwmihqsbogJI4RD6Zu-3VGWwnr42vuY2fXb7qw1q8tlVE1LN25rhcReAQjkgOhS",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9743058827&itemId=29163753762&vendorItemId=96085746024&traceid=V0-153-bb7bd3b614fe9379&clickBeacon=dc58a5c0-fc01-11f1-80a3-99de546a6fe6%7E3&requestid=20261220081354653041689549&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/QzLfdmBetWpDZFfuQ8iVznkQZlbQK5qeANTtYd4tdIok8EN4FiBvGIvK8mUm5h-DcipUsmmxXFLEZzPBkt1MNYOBxxmPlLcz9KsdIzFk6rXzBAbjsIIaqvFRoNROEwg0bS3DJdi67JiqDiBrBofKRalWYndRxvSPmvXnWacINnPgKTawJ1-fP_35m-zGkTtw_PwRfXoZvYLSLrHq_EJLPZHU1PagWLKZo9uvW2KY05GmkCfDs2nzjwTW3dGXTWuyheS1eAdwOMhpM58m4pkF3SAzrPswU-5MTB38M9dM4IPLUG_-JWvxO6n-JDlDVqWgcg6ifbYgbQ3dn32uPRPkwcNHI2ILgH73vdVtmTwpu-C6EylgUDpPAUuTFQ5WeKo869SrbGJo-a9U3FXaTptqUZ-1n8oZrYRODyeDaQ4k7bEvYelVUei31uFfmrrpbqDLhoUn0dyDF5T59bOY3B76THw78H5lKBEGCcqDQVQHSWUsDEpkYb_zDoIyz_PwIl_EnQaN3tNK7UI9905uILJekJgkcJb5tcvEyEBXJLBHF02JXuYoHmbLSj-6nXvYYhDDRts68zVXUd6Ih3EO0U6WIYGzbR0TNSMmETYxK3s=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9743058827&itemId=29163753762&vendorItemId=96085746024&traceid=V0-153-bb7bd3b614fe9379&clickBeacon=2cf96ae0-fccb-11f1-8219-dacfac5fdca7%7E3&requestid=20261221081458766018780949&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "9743058827",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "vevesoop-wipes",
@@ -80,10 +80,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/g3mZW7cUxVKZvVbIg0wOloGIHE5l0On4QegYuKyWxA8vFdSTIB_wlvw2rWEAMRL4_SBYYDehAdu-MRgEY0lPiGDf5-jB1-QO2gtOiDQIHY3aAb3zwLNgXPHN-v0uu8eHbmdP-PGyu-0NCsQc0nXf-cKVEdIIVMzecLiXEcnc5EjANNPLVQukmiSvJw98pDn6oUhgb6me4LZrrBlu4gyjb_qr4UGRTjxckp-hOiUfVirHhp9vgMcxWKMpxt-XD7nNQIX1hJyOj-SF4pfjCRPVAOWF0inBRNfRi0g1R4L0Ul5UpUUwqF_wJYu-3UY1ArQYOROIyJVhfJsx9WBccC2FzAtH5HjSNYcCsQLm0hpO9cMB8fF73kxehE9w9eK0t1KCREEl3C2eWH0XV_Cy6jwrecARFJFF9_VsyVphUiYGAG1ShyAYQARzswAvycTsx-UV_PpP56DrYfTEEIBRCTAYBdUPTJcFJvdv3bxDZfM-34o8aZjkmNACI266BHMldoqfycJ82ztqYNDxasBQ1IIsKqKlWET3IiHZh0MYr8WN0tS8un8ysJbgE2fiHZmPyTpiyxP-Yq5I",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7455919074&itemId=24108242235&vendorItemId=85984112985&traceid=V0-153-31420e7ffc684935&requestid=20261220081356612002011805&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/0nerVYReQy1RY7uv0j78jlzhZSsCZkwvmaAqMM4JXZgyoVvQs_frZRUKyNQv5WykF9OulduMx9vuj6ZxW8iIJ7sbSZgQhQqSaCVMNf_JEt79OH1wrd7Nsz3P1-01IU5A4lS2_0wjMRHEI2mqeukJA7_nI0Yr29VV6vWWnE6xTG_dN8lWiPi5hKuRfZruNWU5rYBXTFNZXfeBc2XjkQStEe4-teQvlDfLZJ-706Cqa7koAykuypm8gnLsssfqMsmD3mur7YErznQVHzSbLRoqjGXvUEXJKNWWMLXvo_lUHovguiBOsceQO5cbau5gmmP3yGUHCAKh3rlxGKKusSD8Kto9qHnpHjaratFWp5WKiGKaeIJGDP4eaTui_3eJCzOEh5PEcg2rfjKBVsmutRHuUFT1myLzv8Ey390KJ3NHz3CCewFaYG6ZfPhOYKbUcx_fK0Nr_jXUbFlV9d2MlSTwRTrEDpKhfAaroaOgeK9TEkBDxC2OlJln810xr8MZw3tPYCQqR9p6dmdSANJDsfsJwmCFPBP-VOA0pk9XN55axLMasUzmnMxUhhIjVVo5m3fU4HqY5a8=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7455919074&itemId=24108242235&vendorItemId=85984112985&traceid=V0-153-31420e7ffc684935&requestid=20261221081500845179184125&token=31850C%7CMIXED&pt=0&slot=1",
       "productId": "7455919074",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "downy-softener",
@@ -98,10 +98,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/WcoM_BTWR7kaTfd8WZrRmIp1BkgFqFlyHdwRVqNk2C-nwk_TdfmB9taOuk7N1VkMvw9jHNkq9xGw5s7HjJVq9TctMuukP0_x1ey1zbOPEr6qh7RFyeQVTd5p2Aa99cp1glz0EFh8xWb-e-DWhKLI0rTELva6mmY6gajQkJwYNBHaxhIk8DLX8i8p5rjsUZZbvXrWSyRyU4o15XY0Xn9FRby70ITmbrOOis1ippxwKQX4X9X38wp7IJyCeqUydgkmSQNqLu6l1a8Y6ppiZ4eB6kvb0fqKwihra1fZrLCOQgN4ie0_yWzZvvDWKpul04Mq6QgPaMUWOPWfqgO7vXYK5kQK1sn4SONMDQ608RaC-WOGsURmRsuWrRU5n6BQXIXQr9yew3KJDTp54N7wnWsZjCTiJg7Ajc1U3MbJkJCETW-ARjOiX7PkJJG9u-FHXBv0gDiZfKHySvGxVpuiIHoyZ_IqAQBoPZNOtwcVef-sz1UN-4DkjpGj9HcRBV7jDfW6q9QXpX7mATg2TUPxi5LmEwePYcl5QQPIJy9g5xNqzabwICeHpDJ2rCwCw-jBmUf50mxkyi7S_E3yWMT4mkkKod3mbitgAeLM",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6851224056&itemId=21438482092&vendorItemId=89342054119&traceid=V0-153-1d5d35055943ce5e&requestid=20261220081358435084339752&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/9_39KbaWBIn4A-UX98CLmHQ9t7RGBszZVhCQluM3u7iPWrif6dM-mT4RPYrPpaYEZ_zB7kacjQM6GI7t_qjRvp69DvgywxvngRyfnzHNW_rjx993vpL472kd3Ew1ZWjDwZq6qkheluLbuKxcLuSC_Lz51PBINrYTd1hp3pmCYfPnT8tE--A24hJLR9CYbWT5q8ubI6J0idop7pBhZRchXnipj70v2q9b6SI4KhVE3LTf_gZ_c0XqxBhz60Pt_zBEQ8NbFpVC2jILF6KP7pttKxeap1KYKcWPumW41zEfqcoVdq_67dRRH3ZHhOmRqpuYbrsIzT3-5Mr7FnHqtmh1BCNX6fhh7Ov6mN-9MraOZP1_3nZjKcjdBuB0joRC8pPbEb_98Cz5tud9n6matlNelHG6Da5MAZWZS8s_t61tE-E_Qmc02KX4xtG98CBGlhP57vX9iuRDWI4LWSiCwgLcqITZyomGmnhIJ0WPQeeiF2HbC-h8r69PQx90CE-mzxjAXIq9R46gU-PZCHH8ducHoXsiUZxnrH9v8UvpTw==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6851224056&itemId=21438482092&vendorItemId=89342054119&traceid=V0-153-1d5d35055943ce5e&requestid=20261221081502809309030284&token=31850C%7CMIXED&pt=0&slot=6",
       "productId": "6851224056",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "persil-detergent",
@@ -116,10 +116,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/2VjIoHSTy6gonLOH2TfaXoJ8daW3kj61ZdmPQRSCh0VrwrDfS2NBTvEjQ0YXl3sO1E4v3gz8am8IGcOJYTc0esQndW4KhVO7HQg6zzluhQLZeE9RU98VQFEhco8v_g98ENcq7wO7h-niNXC2dvNciwXpuzMWZjENlsNfBnrzkvaSOBZ8dz5zriDNrm38UXJjy0_zMEWN13MXDzjQeAUnv4KHI0oadg3SCvSqr41d855gHbPB7ejpi8GBHDuLfPwKaIWXFfAYvUpqvRRfUGGrDzxLcTPLpvR56SzIv1xqg5z1O6zKXAG2onLw3J8WKG9sHtHWBerQLvkdK-sIOqB55ez8gSju3xfGjUuXbqqyQQmIb9TryXLrk7raj19MMOzsWElT7EpGjYDlkQPg262_C_k1P1fxZcBiEn2U_CKLNvrWp9xN7pi3jTxLobEQmxVIgUJAIDXUueGPHXs5z6eUhWlT_C5XhUjzcySCDxxvDpVpsbMFXEK88y4MI2mPJ_qFm13Xh2A-JkrljMn0r03Tkqwd9wMJfXwZ9htcGOJWZBQ=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7767038461&itemId=29288760440&vendorItemId=95232052608&traceid=V0-153-341e0b6b515bb7b1&requestid=20261220081400349282011466&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/xp9eolMGM4JukljPxospWFZi5H7aTF7GdvX-lRYOyNrV82WceHKohp7qfrmmwhCGXjii8n38UWYe9GQLgoUe65KyY0V8089pXt0V8UjM6-4j9cR2yKJvZEKaTD2jW0k0cj9NnvcvBoAMumaCBgpOsZSiLN42LQZWTSMaN_dewbFpfHzmW3QvUnEtte2u-DEQI5yyHq2Jyro1exeN66GN_jLi5s8JaIhM5ofd2EWYayZXDNLZb1mgAQY59vqGbSHO6acTYR9d0XJtycEmPp52qXm7BvoiudtOGFIA071QFuC7q6NS0oV8CL9AboGcVuvAgdFUvInQ1DT7LruoUFojvrRD8CSIey_RhSs4-17I2N4zGQtja6hnEUTOrZwCEDrczNZ-MC4KQAb8X2RIk0ZMgF7S_DFfgoRVHQzb-FxPYAR2R5TfJ-z_2q3xhNXSbfn4KUCR7_t7OzPqpWqp4XEo8f3p_WB_tSQxY4Ejh4onQXiSJM3FEYLTyErUYaZOzttU5K9p5dm79MOs0rzQ0gME8fWYniojlGEwAxm586YSCYbjJD9wrGln89KODpcBNkoLDeZJ6S7ItIbkTVc3BU5kgCS0OinG80-a9mP5Iuw=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7767038461&itemId=29288760440&vendorItemId=95232052608&traceid=V0-153-341e0b6b515bb7b1&requestid=20261221081504975309031186&token=31850C%7CMIXED&pt=0&slot=1",
       "productId": "7767038461",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "pongpong-dish",
@@ -128,16 +128,16 @@
       "note": "주방세제 스테디",
       "keyword": "퐁퐁 주방세제",
       "name": "퐁퐁 뉴 주방세제",
-      "price": 11440,
+      "price": 19390,
       "prevPrice": 11440,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/bRpqIPhzWuK7vldTbclzw1E0ICkS_s0fBTRjA8N7QW8F05To4bYxSoboNpBcITVtZOOwEG__oanNdKRQ4Y7ZJkJHDz5CfiT0ZFm7LSbNgAN42yHz-UWwCbj6MDLb-T_hrOOhgzKlfkQpVq5706XFuX2bkTSPH1ceQuzrzqJwik7mA2t7vhvkgTu1vy0pEYT-h-IFQmOw3d1xzwQyarcKh3T0oDLULReSjZVknTpXyNNahSke-ojxTq1nK0NMwty4SSGJBgVOunxuyJNwLfKEd3W2SQ31WtkP7yWtQJsDg6ibhO-lfJG5ZOSgUM9G6hg69JnsXQb19YKXqJLnL4O9f7uc69sHv0dMVqDzEqRLGYxrj78OS49kEJd51RKiKmFSNFw48oR_kK8P19iSzqWhcxlXHQMST7W1oUkPwxmWhsL2Od7XGPY8Z-IyFN1QFKsD5n733hK84gJWxvk8NtRkvky6cz2l-EJzHGL1k8yEh6SW5p8vXw42h3dUjANXq61s58gvUWKa6m_KJzwo03xC-ezm5HFBRdk8Cm2Azq7Huw==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=5274657185&itemId=21293587794&vendorItemId=88353437698&traceid=V0-153-71496da59cfddd09&requestid=20261220081402183164733848&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/BzW0J-XjlaQqYoMTB5V2grFGuZjU6o5NZpypTnjZuFW8HzKLidD-T9LJnzHYLCkILsinxhAzuCI5s0-LYqkJ5apc-mpy_6uW5pE6wwgyUPqMNQYqquX7ybrgoq5ccYPTM-nxc-AfVyl-1wtjXVZjcaImKcogKk7qN876FxTCJ1Faam_Bq4S_ls-HgFI49vm50kiZljvPikenhb2tA6bDXzizgOH_yec2UNTylM4eq0Ts2hQ4J3L95ftWwLHVp0bf5PcmUtRIxb78oaCaDQFoT7jM4_qsfE8_zSJmV9DEtkNW1Nobf0n1E8Ze7gDpTuPlVOEKGmM6N3hJUiMQpWcq_m6cSLltGvS70Qo8OkycWMV6O6Hjdx2BimC5cUpmzHbMN5PbamYK5UrdZ12TlKZhvikAq96MlgNyBsNaXZpgihHf-QUMFLqRIrwaydvmysws-9ovzeHU4n86UNfq5SBS2t_KlnoBFXIXAVAnuplazE057u-cVlzfDF_-W0M3g4s2EHu1VxJPnUaK6LDd7h7xVobQP5fImCxglIbN8w7h0_gl8DanwzHgAPB3lxKJ",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=5274657185&itemId=7526544397&vendorItemId=88353423731&traceid=V0-153-71496da59cfddd09&requestid=20261221081507033044460519&token=31850C%7CMIXED&pt=0&slot=2",
       "productId": "5274657185",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "hetbahn-white",
@@ -146,16 +146,16 @@
       "note": "즉석밥 백미",
       "keyword": "햇반 백미 210g",
       "name": "햇반 백미밥",
-      "price": 36680,
-      "prevPrice": 37750,
-      "priceDrop": 1070,
-      "dropPercent": 3,
+      "price": 13700,
+      "prevPrice": 13700,
+      "priceDrop": 0,
+      "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/DESk_NSlu7AcYCPiDJrq_7UbnhR2uXONeMxxAi9UMxxHNZ0wIBTY7mFiDZBYZXx8VstIyTHP8zgPT_k37sUTxwKNIdlr19nkMa27wflo2XR6gL5VDkhAHKspYM4DgAhCxWg6I687dZz9H-S-Bkzkj7Di93fCXY__1EajKDDl6LghGFlw9hCIGO54sFNDY8gYTyXjDPGJJqt48qQK665atb_cCDzIYcZhOZAUUHAPSQ35nN4A4sK9X6U5vwLTAkXjn34vx28gAhnJtfsDReZZXXRoTbwNUeDXojLDcCWCulBlw8cLKq9lCi2UpO8SyXRy31YtEK5_FFhjT8xVjugUMwJVsZ9WH-_pGeYVhNRjghbDesZp6nnq2d5AwulSglpnpp5xWw04ktQfdq7BM2Vi7b0NHx_5eQzYwoefJnWI7XJhXo9y-ExHxQKaGGHND5adanfqRkkAFx1LYKiXsJl2N-3LhdCcj9gbwBZr3WPeNHuS1ACD4Td3oyz0gSn-3wTNZGkzDQ0DbecjiIP9iOvksYjRJ-GG8XRdzwTqYOik1I6yinNDX01YIa44tg==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9509930958&itemId=18690487095&vendorItemId=5344581727&traceid=V0-153-8c083752b54f2e4d&requestid=20261220081404075274821072&token=31850C%7CMIXED&pt=0&slot=1",
-      "productId": "9509930958",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/mYal4nsv8gbhWqrimXi9okeDYIV312psbVsnI7MpWn0O0Wb8A4ggu_Q0dFbBNXAJ247JBPCsKb1K51yp2OXmwir6zMtWCUGQs-FFwqk5ClMkLxCDsAi1yDyLkhWutNOc4DQgvicdmZGJippY3kBdDkiHJuauW0RRTpNaI0PW328EZN_dCsEb7Bg-jqtOojDNrsyLua-Zg3CUbsxOWLEqvapw3oiKVC3u1ZxCxYtH7eApiV-iruyrlJwz93cAeksuGyOzB9SMF1oYz3aVjXmMisglUVZRzt3zIC0vokmWEmUuPpRr4KrcA9pnN3jp2tFRkLzjk5KwUgmmsPe3TGZr65P-Ba1iGbNfIyehW7AuxuM3vExSMfEasW3oWgRfj6j9mlMH-qElmyzLWkkYYSQHwEtrPctRDbZYxCFC1HNyA4Ur71JhdRpYCizIbZ7GCiSv1iHJwm0wpnNEa6iMqCtc9mjt7DbjsgIs3X8gV45v7YIoY5HijGtctHu0vsBYLzXUprwd6b6e5Iavqc-lnOwFhv1S-1x_ujMhTVCMpEI=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=4549409721&itemId=24240451490&vendorItemId=91257490400&traceid=V0-153-aec697ebe25acadd&requestid=20261221081509053041689703&token=31850C%7CMIXED&pt=0&slot=6",
+      "productId": "4549409721",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "shinramyun-multi",
@@ -164,16 +164,16 @@
       "note": "봉지라면",
       "keyword": "신라면 멀티팩",
       "name": "신라면 120g",
-      "price": 29300,
+      "price": 29470,
       "prevPrice": 29300,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/b4xpF88P5FqM_CA_bxuzq-C9iNlL7-ZiaUa5Bcsj5P1luk1tziZay1AgnqfIgyehd3oclto6jW0kD7GtLILxl7Ym82SM5Z67ULgVHBaRmOtJVDYzw2h1YnoO9P1nZPz6OjDy3RANshShD3-M5TIk9M-HXgtExuq73WbCZe94Df6Yn-e_njqeKBnZ9ijIgizT7d1-VX9C7G2IYMLwwtcDQWrLLsgTJhmTbXDHkxGH_yC0ulKPlu5yulxkQMLstybCetxYItKZ5o3_vUsKR1MelN-BbB1vG9b26hiKrCsQIvPFu_s7QZrmjms8lLLJPAJ7tBRRtMY3VjejvI33GsyWXv3fJj-BuGmt3e5dKe77czXQCspU17ZX2576RB0MrC0ytggjwJBvXDWbZAh1xoCIZpIqQe_zOQKPajAwdayJpL4KXO704ojYNv4okvJl77BsLY8ANjbj-fcM8xsePKpAtr8uO6eM8zPwHGAuAGPjRtv3EDJZxpqxlacoQVpBSzDwHYxnCTKTTDJiBW3aKcTKQHucRPapLWz3Qtc=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7958974&itemId=19421766393&vendorItemId=3058658009&traceid=V0-153-2d25f09476b2dcfc&requestid=20261220081405991221569004&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/YtWLGMYb8-NRn5UAYqfo9K1yIY6-UkBm5HpkXrJhfyoLgFEk4krzx7NGqsisOZhLkvoPjglYFVHzQj9T8od_2Fpiqj7Ygu83j1xLClEjcAvOjwkethWy6KM4fkkzJZHs9cowH486ELFa_CMa8LWokPfxupD9tXk8vS0qPvT3JsganZ4HFFJMETEOov551xCFxPa1OlKAm5xFckqX_C20b3cxUowLjPErpUX2imp7AKZ7Bd3El89kkWNy9MmlJjy1jGINWDEw8SyVka3g5qjBWzoelm0F9XJQJoESH1A9sZgYb2GG0sh5lnut9-XiAqZjqze-V0kcbWWQX14nFsNOibccaQWwxI9iEy6IUXzRuiMTXRE1nZSevQxMFkzUlsNuE4nGgpVZ3KAgpaMz96IOjplnLZXKWRGaxnJVOtI5iCeOEPZHORpwEwhbItIBuxI0p0n6LANdOcYkyLHKzWy16KBzhJ8QQa0pQBCEh8wWFYa8RP7V0lZry7PcrudqQRWQDPzQQzaZITSCzdG7wK7gSt9ALiWyUskwIE8=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7958974&itemId=19421766393&vendorItemId=3058658009&traceid=V0-153-2d25f09476b2dcfc&requestid=20261221081510941104600180&token=31850C%7CMIXED&pt=0&slot=1",
       "productId": "7958974",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "seoul-milk",
@@ -182,16 +182,16 @@
       "note": "실온 보관 멸균우유",
       "keyword": "서울우유 1L",
       "name": "서울우유 멸균 흰우유",
-      "price": 20420,
-      "prevPrice": 20870,
-      "priceDrop": 450,
-      "dropPercent": 2,
+      "price": 20490,
+      "prevPrice": 20420,
+      "priceDrop": 0,
+      "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/BWkeniNYWZ-aOCP1BXnuf5SUWsMaietuGggKu9sJI4Ap8y2JReKoIcaHpXqfgR5nhQs1d7LSyVibf8yHRav22T0maXL09wO5wNTz48_c3oBgLmu1UbdIDxo9nih927M0Uq0rifW4zFP8WaK3-n2rTWmTZ0HjfbFxKmAMSDu5h8MTRJMefsuCrvhPbE1A0CPXZ1QtJ8ZgYNy_bSB2ROr6Ki3CjsejuOzPmELVUv76uvluJDeVS_YNF41mzAmaLrSAtPrNZS6Wl-wfvdNS-cv6T0ut-v9p5lggeIhBARTHFmYGo8zezsGnLRnBtF4fJvD1Aa_xDMwwnDbRz_PhpL6r-CRss57-IM60L4IoUU8sxgThQDCro3XiM0Rrwq5ua2HS9Z3A7ze-ZGZ1PuM4TvzhWWXD525g5DJa_X7JnLsRfHZCvAe2mVgc24jwkkj1SExFKDzbaNeRmCcchhMpHLjq5tXjY9ukQXidwNWWQAcHmlXjpD2D72buGhvdIzSDr4t5raETT5150w7Fngzi5MJwDNTdPxJwNvg-hdugWSY=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=4975075206&itemId=18639195957&vendorItemId=3001406678&traceid=V0-153-7148c9fba7475e9f&requestid=20261220081407833161268275&token=31850C%7CMIXED&pt=0&slot=8",
+      "image": "https://ads-partners.coupang.com/image1/dJUIpTuMUihwLMjndJ9Fu9KwRGGoQtAnaLhgAHURHpEugQvvWtVtHo3ILyHh0g5xXmO9lixvDbBxaj8ALXZ4ivIrRRMUYk8KUNXpChsITZFzvgofEZjSZv4Hp5Qo03_xaL-9AzC41KEqoJ4nj9L65WWLB5_wDMvRg60w7l12vEELKIiglRKM9O2GOQO-NqeTIuBUBRCIRw2RfdCJMfafUxk0g5xkhe9d8MBbDjBiYJJpoBlPG6XfSSmEjdk40v4PqsaKmTgNnPoNz0iKXSbd-xJOHhvgQ3PG3wD9LAW_D-gvqHADYST-NN2WGj0Ym4cwNpW-VV0WpbJTFUJRCze6_8Fa6SljtTsB4k1rTpZPcHPuOb_QoE-aMNx-CN5f3AxNus5w4y-3kdkgTilroPo9oJCjTxxDfXcv_2IZJ4dEDT0gxPCAHz_5lxByllw3pjHg9DL5eM-CUNf6ftQYAVYvbOS0GD00jaTibp1BDMazBYORSR3UZMryfsb0Q6121Yz3UJPl8otUJL2osfwsrFtcut9HVolb0EsWKc6R",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=4975075206&itemId=18639195957&vendorItemId=3001406678&traceid=V0-153-7148c9fba7475e9f&requestid=20261221081512894084333523&token=31850C%7CMIXED&pt=0&slot=8",
       "productId": "4975075206",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "lactofit-gold",
@@ -206,10 +206,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/EI-bzSHHf5mCsMXHECbhFPUnjt3RSQOH87JFmcOxd7zAxlJ60odyw1rcHCCLdeVrFgYvogvKvDMqYO_XHmzCmLdggZLFDcaJZ-CqSh7heNzoBosf6ODgFh6WZHn0K3h96DH4qAZWLXBQ3ktPB8KhijpGYkbase0HBvlshQFt9V_mquSkyQ0CUEFMm5eHilQKMEa7rdlnjgoV0YwR4sEQpR262D7hOZd-LBPardSkHhTjxUr4vfCkhLZad2onUjvc4zsBnvo4fFA9PWGEh7U1mBP25Y_2oG8c_r262rEAVGqBNZo6osNEntO-WKOKH5486tAAGX4shpXL8pqyRN8PcDTuvTeRzsoo1BtiVMbcDrtoP4J7ih_MmCaYEqNKn7uXfy1SBGGskqdl5cGYPzUye8Z4cMLlyH78BTlSD-i26AX1r_j0oVLZNitE-vIPKMwKAUT3ArUysJtLvck8qKaviejIIvr3Wo1R10b5-G_XST0CQwoKGd8cRDXI1b_qcQAdg08zn9CjTa1sVQB4qNltGAjiy9LGTn-eT6tjIs57hKRNdert84juVV7n6GDIl8FWkitY4bFP7jBB04ZFCDfPYVmkJ2BsQkROcA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6842788003&itemId=17471737739&vendorItemId=84639395356&traceid=V0-153-50e82c3f79626627&requestid=20261220081409724161268841&token=31850C%7CMIXED&pt=0&slot=5",
+      "image": "https://ads-partners.coupang.com/image1/cesT9BOTViDflPdEcczhvsCUZzYHPCH046fMQqbo_vo9ZrF6gv9Ud6iHV1WBVu7ab-ROrbbh_QNw_grsYpsnzR9edAJbgRQAlc0eYbBjRpdd8lSvV0w5Tcr4TSNi-ksd6GssX-hdGdtxCOSjUWJyyOMkJQxaVWNPa8DYnGhdkpcloHWUb6gbVJLXhFc3rx3GHXdwA-jsaJyzEePmioIcvaiPXekNZCiIATb2aQJpUgBr5Up2ZXICp1rMVZukbDzFX5ew_i2LFwmxD_J-rhj2CuRSy2WVxFakf4oId1uQb5w-lgtypifdLk-hSsoJKhL2pWzFl6dgCk7zcb3NAGxfGNhxyeklIAADaq0XIh1c8aPJaADt2u7nx9_gHDu_Wv-MOfyLDTics3SXHQJ5TQ0rxf3y65B33YFl7Y7omVIOnGzOCSrFN1V0qJ6YqpAGYaVBZ6eTpEAG1-cIBNAjTadzXXAlyAFkqELZYQ10LQHvGmvKJhiBxwVos9OvZfDJxda5FSPCasdGQsKsWW8DNI7btYmC_hY9Eb-U4oG4mHLYu86i_VAgCfKwfPMjkyl8kyLAtv2OOYlWy3vhGL_9d2gPH7dVWFqd6zTP_RU=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6842788003&itemId=17471737739&vendorItemId=84639395356&traceid=V0-153-50e82c3f79626627&requestid=20261221081514886041681666&token=31850C%7CMIXED&pt=0&slot=5",
       "productId": "6842788003",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "kitchen-towel",
@@ -224,10 +224,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/lx8aGsY2u84BaPZylyJUrffUK5Nkfk8VDuF1dIDWAzcw9TsuxXs8dQWxGn71-fib7IRwZSp54vu1NqtdBPLaimDuzp1fToi1GyavKuMSezfqOl2FANQouPu4Zhe56ilj5_a9kiBG0VgQECGHBcwSMT7XseDDE3ipaCWTxzUTEnNnouJz-2nl0LWl9LWLERpUdLTb-tKKe3JNpxauDSdrMBkloyKQvQVD_ed7nGFaNEkLQfS1Rwek5FtnFAiuEQoFraEARYz6zvAt7KipVTMK1dPPQ3h5aR82UV1oar84j-WTE93Adjj4486sg8g0KAk4e23-yFz2vP0xv5a0uMyNBJC0DraM5Jghi0sExYuy_ANmBVHw8HxuGV4-JFVy8DXfpTMHIniZsmkkBx_gLBWykWpg5DYN6MQ8_A1wXbs9T8ABp-xfPylJWfsX5p4JudWQiuiEsQtCEdbbafOIYZ3NCt22J2pG1q8K2FyUo99_u0Bp6ldjYECZs0JhtRWl8X40qolI3wnae7gbXzsdyOq1eIU64cP59f8zB7AfkFluOKbgRCjf5Cz2LUrcZ3oQujuSzVk5kzsLnhrV-jkEphLeRKzUi8X79MU=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=277970218&itemId=880886263&vendorItemId=5221179823&traceid=V0-153-120fbe23462a7807&requestid=20261220081412059274823455&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/AmM0fAPOpimL6T4DAogEDZlkPDnkXN1yZGsddLN64Lta0VOBlLnbxFy_7z1v-YLUi6mfDdf7LPE6ZlK1X5O02n3fgWvIzDwKeERh76HrC8ynL5GaKKtpxrWk4SK0JXXYCSCRthxCaQ2u0CnLKBFSGBR60z4ETAAJrC4CfzitFlZepDtR-Gb22klvqcMAUcsVV4GQ8r8NdOHN35g6SpmUWo8WKi1BG0FDgLYTTHGEmibJqfCr_qZwZkTWm7RV1fIzwSMsn7RAkLRI0Cf1TLH0zsXm-0zwVvmmDN5JOFnIdUSLwuBG5q1atXlSEMoy2YiQ8OmYGN_eg3Yk1lCwN0MagxUH4yRFu9VeeaoOsSf5bcyufQ5iN4PnGJSDbnXpCUC-mCrjS2UAU-FBKl9WKeSvBLFjul5V7wrwn8LCO6K_2ZEvBOCvPNjPEYWhvK-Dsz4tPVLd-HQ45UfsUxbTplHUZrICebLRKSuLXjSpIrieKQZ794hXL0_kdA1wukx93aYPlOsEgT6YTQQwLfTnuVLbPCyiR8o2KVa5nkY=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=277970218&itemId=880886263&vendorItemId=5221179823&traceid=V0-153-120fbe23462a7807&requestid=20261221081516834018788064&token=31850C%7CMIXED&pt=0&slot=1",
       "productId": "277970218",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "usbc-cable",
@@ -242,10 +242,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/2Mq6-LIvwMKiQ9Ea2PUdemUdfkMsD0vDkE5U2fcexUH9Mmkd8Gc1FhJddU1FyJg6HFM_AmH9dFuRhzhenUnS45aZjK_r1ok1N9V54x4F7b9vzbFHIiEnba8svV_eME5lqbLpLR2JRU9AhJBpKq8TSt_IAullfVZ5Ei9cjOQfTbxp76yLB79BM3D-hEYq7gkbldbUU9H6rTFfhY_bYLleDrz_JXzJmPlQjB_QJvH_EL3S3VIaIV3m_YCdgdsq_5WJnmfEolRZES0M_U9D3FRKNEttfVjjJcrqY4Rb9RPlgASoceWYLd_3FMjTwTKvvigKaHnY-vTL6gD53GCBQwMilfqIyNyB8PGOa8dkMmC6yVKqRSikWy99pLTy_Rv77_xPAHh0oFue21GjsXncR3pBBRN9vXVK-WtskvAReBrzZYxfGF2E9LdoMiulcQ8psuA23Ajo4UK3HVbgBSaxnOguo7FP0wuNastnXSIoSYvpBgWS5csURHsJxNFb2O9nuexpAzjOWe2IRR5zuc6OEXJdN4VtxmyjhYsYSns=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=1628632801&itemId=2778300334&vendorItemId=70768075171&traceid=V0-153-adc708e342945285&requestid=20261220081413923044464540&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/n2J2Li54RLJn1Rtmn1A5hfVvSE2pAEO8Lpr7bRp_TPUJptfgJAHH28lMV9AoXQ210wUNDjUt-F1JTjuu1jMWBQkzYPrvz02oY9a29HkKqdRbxB-AWuc-1fKDfru1o0Pf4OqDPASQgLusRKN7eo0cgqjoWDAbpoSU5dhIVJ5kW1DJUJSKePXSUvZymRgaDnfObl-ysVLN5v1BlLRJV4KEfKoslEpK1PlIBGDoPOBYcKR3_4FI_p4gSrAC5lNcoZFICDsahpKcNsGzwcqc8XlcoWJJJnW48G10gT-ByakKVMPqVh3oXDvcKBK961m0pVhhn_g15_oNC8gRhHp4XcYk1UHJAq783u-VD4kTbplWZWWEVUsGNbwRIcrJPnpj_jFwKREwX5klqn5OnY8WB7eVqLR0j50MPjgQshN-ly_t0ZxDJsGR_SER--kH0LiBbmPQ_tPaRutaF7VHJKj6nuFoLg60CZdW-fBgORzEkH0kiE07PCsFh-6LWjlhztt8QPnrPsy3EfuQacAz6nsxw5v55pep5mPqWP4hdA==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=1628632801&itemId=2778300334&vendorItemId=70768075171&traceid=V0-153-adc708e342945285&requestid=20261221081518761011792397&token=31850C%7CGM&pt=0&slot=1",
       "productId": "1628632801",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "pd-charger-65w",
@@ -253,17 +253,17 @@
       "label": "PD 65W 충전기",
       "note": "노트북·폰 겸용",
       "keyword": "PD 65W 충전기",
-      "name": "루츠 65W Gan PD PPS C타입 국내생산 초고속 충전기 + C to C 100W 5A E Marker 1.5M 케이블포함, 화이트, 1개",
-      "price": 29900,
-      "prevPrice": 59300,
-      "priceDrop": 29400,
-      "dropPercent": 50,
+      "name": "신지모루 O PD 65W GaN 3포트 초고속 접지 충전기",
+      "price": 22900,
+      "prevPrice": 22900,
+      "priceDrop": 0,
+      "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/wP9jCkMzgbflclFIwG6eHjAGX0U5JsM4Sm3_mI44bugFuN3GMOFfxZYftWl-qN0pH3fQz5Uga-BfYRa9HlP1jPxiDH63Mcst7iDHfjcMvrZ_RrugOZSy0odl16OJfC3Qer02xeQn6KSMYrKq_fLqwyvseblRiF6xue6rstoX2bPTeR_0AhZ5xu73D5V6diaup4cCzM8YKu6vovvXVXaUtlnFO3P3wexZN014KjSGKsdXxZ2riMF2EgvSGPtYRdKPjJUOwsrj2iBilyx14dxNmb_bBEQjnoS-Jg9x9BtBWKV248lJXWqqGY3VISXdChTGq0DgxY42DxXUKQYVU9crNKr68lULnkVGsIN_oiHmj7-Se50tZDiWsbEa-5-uwgJsQIjfXe_ubnivZL8dTgfpYY4TbZy9UuBx70Q22VdbVi4vNsaiI6r8s6BwxmkOF0G9aJUzAA4QBU2FsCadtwdYigDun0kLdOKSBeS8O1zIkjxChJYJ5tQmLckotl7HivfXTjanSAjX4iN7-i2AMbSgZ4vX2j17ZcaQdulAOYNSHhjeaw==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7537259502&itemId=19804961451&vendorItemId=92654058065&traceid=V0-153-e9d6eb0a4e9840aa&clickBeacon=e90c4ba0-fc01-11f1-8659-6ff7b64cf5d4%7E3&requestid=20261220081415909161260837&token=31850C%7CMIXED&pt=1&slot=1",
-      "productId": "7537259502",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/amHJJn22CDUut0FJas7TxBPrElbkJzqhv1WkAE-JmCKAUFuDQqMzCj35rmJNrJWptwF_gXPgxb_lmBq8IJdg6g2fVCXRZNW5DxbDabUVTDfgSqNQcqNTbnDAupgHdhWlKqyAOj6jZ8v2w_9l_KK4HzUaioOPr0GI_GhqmEz5dij2v-8_Fz23MLcHnSOaqgRtnyEMjtEQb7RsJwlUNFY_7vWJHU_Hk3urjd0i7WIiIx4FeH812rNv889ZWioVbX4aRB9SteFFiQfOseKaaTI3dZG78NWkCM6FPNK6gruQzqLCXr8TDBm161eX03T6OJpzoxwFc71CaQ8ZsgGL4NVoZnsPhl98tHN3fwHgk3GcEr0vYH-3KAXvpAislXefffKn7KaExe9dSpIPqn9e05FCeZqjOymoiZlSD2qEqjnXJ2DzoWYDFTctT718O9pepSicyk0S_fe1975OQ_E45DEYF003jLPhvRNQOyT1l2wZHUhWdutGmNIPxgE6gbrSIkfaddPMmtDaEaS4lqGwv1Dpvm2xco4410qC4w==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7772316248&itemId=20986227057&vendorItemId=88050694887&traceid=V0-153-0de31ba3c3679234&requestid=20261221081520951280167012&token=31850C%7CGM&pt=0&slot=3",
+      "productId": "7772316248",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "powerbank-10000",
@@ -278,10 +278,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/biHhSfPsuV5AZBh9brDgD0JQW6L6PPb-clmSm86Xm5NDRkV89yji7GeZaScjgzqc-oabvuD31NGrgltv1lY_iYBbRr2s1XoPNotgUzgqgbHHclwsW8bJaP8urK_-wPjMpgxtRTvyPyz1WQLl6YN-PiCY58BxysD0cx2wYEW-4XZiV-SOXeKNXjJoejxdu-V4u1Ccp8Xihvuo_vHaXy4Zz8NaNNxRvOrjtr_ObPNrSbKggHC5C_qqRMO3bKndqtuh9QXFGfcZ8lReah5jZOwPnpHF3YH1x8Ly9rQ8F-xI_gYp18GmUmtVuckUOhvXqK8FNBoYGMCRu52JNLwru98191QWbEtcC9jrsRWvGXPVv7gwU5zUm_v1Nu6nK8hLoTzgi0v9fh3CAAQOJj4w7evWIpt1vZwb6KamVSCsFcolUtNpKuY1LYaaSu6gsIwoRzutMWgH5F2MoCYWETHw5yBkfql7I_jsxYWF7xGBCdETTvLXHp5pABxPAkmvMB_9U_7YoZbxdYvKDNsup0CNvqGfMssr",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9806293513&itemId=25505214320&vendorItemId=93245097001&traceid=V0-153-3ffacbbffd9d3f8b&clickBeacon=ea26bc50-fc01-11f1-b1da-6b3b75381a90%7E3&requestid=20261220081417848069527105&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/ue1PFc5NU7TXIDi_uV5hqQn5doypyKTLHpg3lM3sP84kQGHk-OfcvDE_m7qjWNJuMAN_C8f_QlauUPtxzzN1XNo1S509KhDkj06CSZfIMUUvkSxBK4bLtrh1An9HjeKWVQi8zINFQKQasmKoKS2Ci9GKLYNTgX6FUtxzmZ1wZPkozVdIaAd-wxVXWG81NG7uB5XkrZHB-0N3w5fxgHujk1FgmUCMiiKicWy3sdem1X72n8koqlVl-RDFgyU8e1m0vGnBC_NWNAC4mleYWS5YfQa2ma7BUh7EvbMBedtKDrp-O0tz4DPpmTxQjzrSWtEiMjgAF6X5arDROs-2ogij2ZEGGVpfgPH4vui4bMMyUXeaybLVkoJSbZDaSZB-RzbINu9JWXcrGuZUQnEKGU5eaM0QtDEkil6kN8JWLiQmbo9ayucNTI657vFa7nbMweYtqjJWkKYNpp4Pe9elDptKgMjIdC4TgzxjmyvbO_M1O2QwWXK1iNgfgVykSMIYeLDBv57FGdZkmcYMnsD8QGh-QOKT",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9806293513&itemId=25505214320&vendorItemId=93245097001&traceid=V0-153-3ffacbbffd9d3f8b&clickBeacon=3b5d31c0-fccb-11f1-9d7c-43c0c6847428%7E3&requestid=20261221081522945119982297&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "9806293513",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "multi-tap-switch",
@@ -289,17 +289,17 @@
       "label": "개별스위치 멀티탭",
       "note": "콘센트 5구 안팎",
       "keyword": "개별스위치 멀티탭",
-      "name": "에코파워탭 순동 고용량 16A 개별스위치 멀티탭 4구 CSG-40415 + 안전커버",
-      "price": 14200,
-      "prevPrice": 14200,
+      "name": "써지오 개별스위치 멀티탭 6구 DH-1668-MT + 안전커버 2p 랜덤 발송, 1.5m, 단일 색상, 10개",
+      "price": 132400,
+      "prevPrice": 132400,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/RBTh1yLofNJFlDzuRFhk8rQ3xQElw6u_BDe6vgVEOOO6fTDTCvIXWUx5JYlPyF1R97WWqx8C9uzxuU1duLJ7x4YBC-4gPCetO4o1XX663M0NDdPyND8G2vEciOoJsdNSfY4TIVMBrIpbiJO2DSX1SX4CZWxsT_A-NgtKfgVcIyiouFp16eF9gITLpLzvLIhhly5qoIql8iyqwfZJtX9o1lc5Blon1eLkurqB2KVfnalUDBsRkWA9iyb6y1dEucsMtFqCv-vGcMXQDb1Rf9XJ8uOEG-cMp5PlDjMsJN5geL9abk67k-NPVoSjxI9rkjGgMpFGRDO2F8_--b1p7OlNFXEhLy5dXrkYZ53ovNWYPLs44kEBQdLhNxGAW8uuxtrOApz3vPDx6myrJ9WZUKaT6sIXd7U9CKv5GiXz6s3j5A9K-wEL_fkVEPnGw4xGsbkXzSK7ulu4hCZuLsEmchpWop42ofvLlzj3T3LhhVOluB0eSkk6UbQVq8NzHZt9HwqH6pr6kf2SZ-3qUReWzagQyBmvLPoYUutBg9OtApyZRsos1SZ-rIsXViOZFZ_Abl-NVdjkryFNtrKKrS72w1BajHLdTX9uBmh2",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=5732864713&itemId=23626836611&vendorItemId=90652355481&traceid=V0-153-47c37fb8f7ceb8af&requestid=20261220081419953175910268&token=31850C%7CMIXED&pt=0&slot=1",
-      "productId": "5732864713",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/u8D_lwSo10gsXuebu_Es2T-dSTn7rCKUzDhtdkIRNhRU4WYG28AGZejDqdDY9ANyYFFLN4jsD29vxoizqrRxfSz6LmkEaW_o7D0SQZRrldDBV0yqrAtxl1wLTcdLhUKkObfc5BgIwH5mrTOyoNBEZ0S0aR-3XJYIyMnTGKO8bPXvPUP--9C2UT02dTz-YpSlfbd3vuspJcr8QOS64pIIq8wW9lUYYYgmRRNOZYeKISKk1np4iiBkTiD8bw0yAHRbBEVkiGizxYqGWrceBaW2p51ljdegYPR2y2iizYL1a3scMMnoCPFc-h2yYdNFsK5_TsIUtXHX2R_ia_PW5Pw6mEQhWPBYpx_e7rs8XHQ8kS4w4G8H3O_5s2R7D7w5OMjRZnDEFNGus-JtmM7Ccmr9t2wCUVIsAwcsPygKpJUvVxcx9k2a1bGwSi8ryCX941S3Obh62GCUfIxsieRzfHt5cJ5ZsvSaXLTb4MmPJeQcPZbvGhZ_xo8x9NVI4DLm0cJtRFaaIGeWVdnadKAsmLeL06PD-OlvLAaxEcC4CzSBlSXaBeMn1H834TpgWRyhNUfsi3dsxdm0LQcEzRZvtTR8mPE=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7046278942&itemId=29197461535&vendorItemId=96117986944&traceid=V0-153-de76539a29a873c4&clickBeacon=3c853700-fccb-11f1-9924-ab0c1078186f%7E3&requestid=20261221081524799133305020&token=31850C%7CMIXED&pt=1&slot=1",
+      "productId": "7046278942",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "battery-aa",
@@ -314,10 +314,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/ThSzLoax8KlyDrLgTocH70Pp11kMgFCzFA017WMLyTQivoRlbqro3gMqo1kr9yggOhaDod-F_54RMq_wrcU6MeQ3d8pFKnCWtj7Xw4HAsd--hBp_VwnaZarWx6f3IDh1r4MMGsrVBPm6pfQwslQQSIRtoqISK5WucKHtdz2PEq4xPK4UAYMqbVxD4-Hq_6Q11aiYYtTtHwHpHrmkrxSZPu1SebDtkQkrAMYJQFgTj7x0bkf7o8VpKMNtWoWF9j3btgynu1tgn7Aefs1i8sBFRYj5JwdEL73J9tfVJBLjSG7oS-H-x2yo9hThZtBwvVCR9-XIySMLXfgXwqzs_WwU4bSUV0vUFq_Id2svfwVTXd0rKVK3f_eMXo3LJDREbU_59AH2murkN2qoi7Jei5iHJRbnoOAjnmL__aSvrxAniiVfUhcTDKkW5Xe8_TkmKRv7sAko38YDaj1oOSm82e1a-w6e0ZwMF6eT4fB2kHYOxcTvwc7d3WPv_lQQZjryaEU2xqzpgLrwOmAA43dvDrXWAxzyDyjc9sO-N3oYaoYnenAnkSuH-CyLwLPw80E4Sx8Q4zfBq-MXFETs_qLrmA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9594074850&itemId=28640336556&vendorItemId=95583080789&traceid=V0-153-33fbe4aa45ecf783&clickBeacon=ec9ff9b0-fc01-11f1-b884-9557078e37d6%7E3&requestid=20261220081421871228251079&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/o-YtabZFz3DZjWq_oxIvQYA9qjZRmIyMUWXC2K8ry7GYpmGCLiejFIh4pWV8VJvi5sBQfD0RMVC3iEj8salJ9J1uO20IpZ1ro_ZJ8gxhL-9Plhyw2H89_5zzp0vQVG-alWnrM8GrLzvI4U1CwAKKSJhK72KaOlfFIPavNMSz_nPTkspGd0yaxB_IDpJrd9n7j48M2c0-ig6uGkyf5_4Jmr8PHvdlCo-Teg6bW_4-baqpZCPbS4JkCgPIlSS6T7uZKYc-tVfXAHFSE_CvqcnH06FRkXETbFe8OD7cqRABIe8VTloLZmRWZ6yNIy2w-qUWPbk-Vd8c24sVKn8-J1uD8LScRKWjXkqwGuZHJV1vQXHD8juAfWG2wPkjjn9rajqOnmjXrlVM9RmQa-764grCFLSH1xgVI_In6wSIJk4RwkrfRzo2mxspP2xTZkzESsHMsfjQN61fBLQk5UXTaBwxWtWD-yRY0pSf0E6xxDETwXFtVwhMY8YS2KEyStjfhfS17nOubirx-ZIz7WsR0oX21GuOJHHBB2Ezajj6tePr9IK8IPdoS5jZLQw-DpVukVe-JNunjAW3MJOha-_ruw==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9594074850&itemId=28640336556&vendorItemId=95583080789&traceid=V0-153-33fbe4aa45ecf783&clickBeacon=3da462a0-fccb-11f1-8215-a4d1f2db005f%7E3&requestid=20261221081526730108260001&token=31850C%7CMIXED&pt=1&slot=2",
       "productId": "9594074850",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "battery-aaa",
@@ -332,10 +332,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/asMI03oicSbcBdeCatVeFej-6lOBPe7v8Pt5C45IhxjQdWuiJEc2VPQH2oNZPJ8chRgEVCxYeq_hjpBqjsIsxDhb3t30cm-jQnsWXMhn9DIKHv9dNu_Q421r9fOjRbkz00sOx0lUkWLcPnw6k8oVkBlktOk4avU0v5PilPvFHfmKbZE6INciZ6CPggiKf1xG-9oeYMXI40Dq80jtHdXyRh86J1znaJSxFBbRPYfS2mIir2C4vmdnI0UtS9cLnaM_9M6eT5-gpVJXodPl7ED3siNLHQIKkQOsRTxPSSFcYlc67wcX5TebWs8S_MRb9zIhulSZEkww8hswMLWB7j9P35rAb7j9-gM-cbeiSLXZ30cVWLk39tq86pwjB2nkZA2Z6mcLDs849R_eOjAYAG-jSNjEsQPP7kzTh5I-lbLQRewNbSJY1yNZV_4oIza5iFLGe4uCTU1J8p2qwlqBu-vu281cI3_nJl1F_fCx_5GIYU04hUyLt03poZ79NTUl-icSy65YiBzJ5ONOPNDcRnquJrABY7GpaocV1Vs1ilF-EwqOScEd8ZpkYR5cdylSx3BpAmNdNoiDGJTaZll9NLci8_D1QTIqT-BEyA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7853914231&itemId=21414465274&vendorItemId=71627762827&traceid=V0-153-d76eb4ce10d9c786&requestid=20261220081424161108267428&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/NBcgPwDN-tFX79urNN298-hXuKBtWC_FW2dlfhLnV7U1utsYnvnuwx0CgppQpmMSNj9LIbef7gOGqs5rfx_jZGEsIQzUoqOhYS6tzpimJLVQiiZDOTKblJy5QMcGjrbYzb0kpHr_ZWtkiws-6RaHwGTJBOmdJc3gnBzohC3bznG1C-0-t10tm-I-LFJrWw4QHDINjaBZH9pJGxrwEbXWzEqPb6MhWWHm98JCGjdbuH2aSeLCekxzh3rApm99lWa2FoAg7g7vdRDdCdxv04qsA-QtfKHJqPsS_LxuAzROGwCMBgKyyfLM6pXw7jjYTF6fDmDWAt-ViWT-yyXQ9qQ_eINkuDZvTwxtTE_qeG_3vXGucr67wT3Q7BdVqBT7yYQPiA6iiGe8FzLs8N91MLSCRRGBDkbKCvdcznWWhWkW1OLPSE1L5n1G8JosSa88fB65XMX0_YPdIj2jwSIwWQFzeeG2OslEN2tAr7bWZ5dflOF6scWqLeWCgFPCY8frw01r9uygy2Gb1KdOCVqLUXW58U-ecP6z0FXyTEEhhVxj3jhtZPeCqxrLt-DaVRdGq-JCRqElHTlgecQ90FXaJdC0XOsTwDvELNP98A==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7853914231&itemId=21414465274&vendorItemId=71627762827&traceid=V0-153-d76eb4ce10d9c786&requestid=20261221081528609274822877&token=31850C%7CMIXED&pt=0&slot=1",
       "productId": "7853914231",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "logitech-mouse",
@@ -343,17 +343,17 @@
       "label": "로지텍 무선마우스",
       "note": "사무실 스테디",
       "keyword": "로지텍 무선마우스",
-      "name": "로지텍 리프트 버티컬 인체공학 무선 블루투스 마우스 LIFT VERTICAL, MR0094, 그래파이트",
-      "price": 64300,
-      "prevPrice": 64300,
+      "name": "로지텍 무소음 무선 마우스",
+      "price": 24870,
+      "prevPrice": 24870,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/wR2spmCzo82J5NNswQq21Oknm2gG6zQ9Bvr5p-YpuOuLh1FicUy9Td_BZJkVsjBQ-kpjutp4doFtqM0Cq6GgdFdg34G5ZP5nPpNcKoo72qfe1GOnbd1hyy87_gMJmaoe_8ksVfrd84VUzC8L_a1UkLQ3qDFGp3Ysfuy5Lgw37X9Jtj9ImQjGcXQYq-GcyuizkoQF0Svi4huCMqs5N0SCQACTXZmvTbLIcaAV_SumS7wjM114ODgNHehnusQwVzb9dxu8hEqEsVw1CewDX1EanaffwqE6wlxXm9kNVNer-qegTASprbqqkxxvzzdeZL3U2RJJ6j_jctKXm8Zvnw1Zv-I27Sdh33-N3GrQK0VCgBnKzZEm0SnES5764-1bkujbYm5QyhSa7PiuM7fbqcHoJaalyr8IpXF64AQqVUsg-Jd5TBlOy8K1xJ3G4n7tRbv7I5dUfW6ck6eySm73kX90_0xun6iM7oMHJF45BImvTJxTNi-39TdSgR636gBn-kN1MVwxJpIB4U55MOsYFGdbdT0a",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7295558262&itemId=20340965740&vendorItemId=94880728421&traceid=V0-153-d77ec1f97d1ba8c1&clickBeacon=ef108480-fc01-11f1-b6db-406e675c74f0%7E3&requestid=20261220081426086002012110&token=31850C%7CMIXED&pt=1&slot=1",
-      "productId": "7295558262",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/StVKlUMe886pYpLYShRYm3ye7wpcOgQelmmEUuDUcMd7CVUhDMkYVFysaGgUgH3YkRAT9i-fThT7MSH6Xmyk3gW9VtdJrmmEo_8eZ3qKY-l4bi6s5Dp7c6VaV230ptCLeHO7yh7mLRmn08H8nBTbFYFoPSZ3770g6n0k4AIQe_NV8CyvlYDFPlQ-6Fkj0XsogUJVhT0zao5XuwQVH8r9K8CAqoPMDWc7Ug75S__oSuXJ8q1mnQQH1nhIt9MJrUIWZJ4a61ugl0px-7CnwBzf_DgP8bgB5xTRxZe52wXZS24gi5DvXKncUYPzfFtUMBvCYHYYCKjgi4BERHCLbzEx9QwryNRTgYjLo_djOts4xQh8GpnHDrseccYluH9FFN1J_9-THa-JlnwONFZftZNRdy-eW6sxz5cIUyAH5DTfEn48CB_N0cjK9AkkxNuBzcb5EFr0FcTH6khdRKDM75C9actsj17VZoIVEFZbFnjkn1vdfZw6czi2z2YudbrMLV5QC-gvX31yLhFPWJX0WiMJf9LYiW8FGzEs3kR-xsGFgWI8CIgaQRAQcz7DbwIu3-Y4bjQLGdsv0amdHyrk4tL2b3GBROsza_Uw5CJHOzgUrWPQdypoxI-5",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6159950381&itemId=11948008563&vendorItemId=3299873959&traceid=V0-153-a5be5e5f7b0a2d69&requestid=20261221081530622185609529&token=31850C%7CMIXED&pt=0&slot=6",
+      "productId": "6159950381",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "phone-stand",
@@ -368,10 +368,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/bkr5lh97bLj4RDtSbix9lIwTp03ylmOuPlruz2WRmQNUrtBLYqYQPk9o07x35ejjkgw0oRUVU_YNHo1KFmNEhTEGe99J8xr7NjbgOtL5TJNKqhByGmlWzDAKHjjNUM4rIy3umV9Q354TtxcOIDV9pfC1rUijxj1-Ceuo63Ita43fbX0lfmytoG7H6VPv5XCFVL2u9B_M-itFY7zR2HJiDH_ZwzGidxWj3sTGbK65n03CZlaPRhx_C-st9f80SofGTng03KBoFmM5I89Sr-rk9cHx6F7nXnDo1sEE8FTDQkFusMmyljReF2V54smCraR3ICfoeroGE3hcsrfMNDj4J3_t5CiXILxqdE6xVxf0LhOLhyfzHyffHhYdT9_C3HUgcNLzxDCty9PyUNJA3znX9m-HtfDRDK2YngaVRAxhlgQCx4T0wzGKUwgAUXn7oCwaLTIIK53bE8Iu-5sEGY2nVNjPJBE9qfd0Mp2LlIofVG2wQ6paVLpZXtqGe_vJnEg1uc4lnUaJXygowMDur9_9A_gx9VjB49BklygDZFf29OCHMA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8960756506&itemId=27660742831&vendorItemId=94623042684&traceid=V0-153-0a0e09210e05c81f&clickBeacon=f02cc9f0-fc01-11f1-8842-d852eb450026%7E3&requestid=20261220081427952044469203&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/46TsJdRbLndDjLMT4xE_mrR2o5-cIVhaKrKp34CODSH0u1uVM2zDLn0Ht4wJV635t3x217MQZFK4D_LbnxQiVhYrbxKpUNHfQdw5K0AZbg8kW39WCbKiynZiL1bjTn_iAhpnyeYGuwyGN1a5robDme0wz3enbHb45QvJ-BIUK7TPMpB8LWKWa_pUvHLQFXJBC8s10mJEDwpKSnEzN3QM70EeQvjSfd0kyBMwcOzK0lFZdUvzHLucOaO5UKDHNfGcXFJYwRi69vwTBaCNdedrvEvZCXr2jq5NJyIV_nnk4rCHfXUjzcaKzPwqFe61bf1WE5k2684If7-d-DbuTxJGToVdBVwzPRuWjsiygbhHlEyaaerMxKcV9nZRQ4IVrznsFAPXqGanKE3l4NUO5bcPvXI0q-Bb6ltJ6FOCMhsV3bolcwYXOttEOKfMiE7SWSmDYgYfwA_T9XRvUTdAbuOSiSafws5sWOlabWa9fVyzX3LFUbuKBFTunDRr9olbyKF6vlMDRsv_29P9PKl25sa3xvFVYosg8F7pYsl9qmgFELSp",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8960756506&itemId=27660742831&vendorItemId=94623042684&traceid=V0-153-0a0e09210e05c81f&clickBeacon=41082710-fccb-11f1-8dea-c231dbf07b78%7E3&requestid=20261221081532451164737253&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "8960756506",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "usbc-hub",
@@ -386,10 +386,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/P1lH2RlnlXoIsOIePzT9hok0izvJ5bEozsSUGF101BYU809DIfB-SWQJu0CUGkxICONhYmQmhOKUuV7-AssNT5u8b3tPKX7-FNrQiqIdPmcT4_gL5IXfLOHMQrPuw5ZbMvyZkDhAqPWJP-Giihjh4hwHl6z5E3tXZOssR2xYS96EHjatGKM8634CFDSB6-fEbiKa55Sdf05yiMIiNsb2AUZyZiupDR11UYKM5S0D2ie4rqiAQiopcKj40BmK-E0LkTJtB0RFFLsmHgNnHL-u-EibgmT3QSrzCWL5-Vj8ticuunX8THt6zyPft1HD0_AUki3ADCThYTBMCuQU-HUAB8N0UqSKYhFZ4ARjdt2hVwphLzSEfl-JzhO2MVyV9RYy2phCCUSSGRAqvdO0WjIUSvaaDuT3LeHEY2gKe2spDKnUpeLm0RUuyVQZ3h8wGeD_O05G5Gme79JGVCMuDw9i3z13Tt9SrI3eOimh0uxeBtBAN0IrfUz0Ncy0IfgkcdkBjZ6qiGA5b7D3sXtiHqBupQU7_pYign9bi_BmUKM3EPvBJe5AnZKjGEiWmi0omzTW17Jyoyat-KfxvIg5Hps_WzT57yg=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8444359626&itemId=24427597487&vendorItemId=91441886177&traceid=V0-153-ad12d143a1e8bbd3&clickBeacon=f16d1220-fc01-11f1-a138-8730ca89c133%7E3&requestid=20261220081430020010860204&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/81wtay-cG7ZBOSIH84xrbyCdaG382uLiLL-qbXsMz5aPrUo6OEgeSnXAGRjD204LQnOd0q3Do_bqTjI9UzrC7P8xqdkJ4Gr78GgxNPicyv3RT348xWSLddlkdlXtLCNJdR0upvwaFd_ZzG-emM0IeLCuSIVWg99qkaQTotj57pJ6ykHTd5VtPKxobzptYS-iVkwxR6S9EbuCWu62hzyQEYvjK16ENSGcYZ31zRAzPcm97uBm2zECst3FWcduKZyI3pt2Qp4gYcP8xmNIFDN-oIV44xMmUmooRPKF2d6T72IcTdWGmqI1kYTgjfIOB9d9KRz5B5mjgxfmVUVuE2qFTDKAb-gIxiTCj_hMJ6swVIEJ8xNq6uQMmTIvDj6VMCGf5_azAsJIwqJUyZuw_VYToRt-MbYh4Jj43sLQk4P1kb8Mx4aSElRUMf_VEn9ey8WPejoE8J2S-WM1mU5v5XkDm0VjqU5PuZft-bTPiTbKKbv4_MLaE3NHGsCfSYdWUMbIXDCdNSGD4Dd5xIErUShUSrsk-pKI6un8InigXmQV5U1bEszA582kvoZaQYcOx3dfS5MIQ8XWgyZpB10DFmbqKsNXuQ==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8444359626&itemId=24427597487&vendorItemId=91441886177&traceid=V0-153-ad12d143a1e8bbd3&clickBeacon=42350e50-fccb-11f1-8581-dd0e7304265a%7E3&requestid=20261221081534389309031697&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "8444359626",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "microsd-128",
@@ -404,10 +404,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/SSq0u7sDdalXbHTuSceWPjs5MXzUIG8QHZivG8K2wXo4VGVgD-6l8wfKaK4m5iKzBiIRVK2gdjlBwZuTaUI2MDt1n_EnPXYEMEobpD-oNbgoumuzmFFG-1euGCln52h1QYpuWPloTeYAQp2sHBhoH5o01dLcLZ-jMfAuNwRYWSwbCQtMVLU1OuNCJHRtElTyYSbrgl01TMpxBSSfJ71SAAsl7qLtE5TQQtaqU4ZKqkXnsX_qrJsp1QL_1RkqMktc6TPEZaUP_PgYsmDDyErvnmp_-bzBm2kmRgjFzBfWMUXj3eL6mz522NVKrVuIkokYgH7j1XyN35KSM0beeGO0jmwS7MRCN2jpXFZQA-vqnTUsVcHHCbEpRa4d1xmnOY29TOpxIkdj3vIAOrlPtU93_ElffwbUNJwQ9-8W5n1nxoohg98EG0Zhl_uVrOVIbGrPHu96JlovalTFnCLgLWAxnN4V1bWc_cIRSN6uXxYdemvmqKUrG26d-oyom2YsFUVdATI45xt6WimoHtqd5ySc2yVq2N5qePnlJDIif_9oAX1pzM-lMzsnVwpfNRjF2E7VzX9D1sJc4-StF9O4",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8549272685&itemId=29273904927&vendorItemId=92402071052&traceid=V0-153-2fa0668b9b90edb2&clickBeacon=f28cb2f0-fc01-11f1-9e8e-945322e99b3d%7E3&requestid=20261220081431900228254618&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/z62sG7W57U50X5lyz17SSV7nnHrSmwVo4TXqYteYJDej5uQFmW3n-gLJC3OJbuae65fSgSjukLBKWGxwaqDhjg2OkkAGo9FumJK3Q_JVCxnexiujphdp004zMkBuIgLc45O3Iy88abANaP4V765FluswKJozOKn37XKuu4yzFot6nm6y-KdYk8nmSVtI-i8b9m02ugqGP3OAcjPtJEg7iX7gOZH0DlLwHGPt-MuAX5MA818WTPIz4rzgRkjx8l8W5zqVFSdkzpAO0tXs0e9KfG-KYjS25NVg7gK4nuHx5fzUXbnX6nc8J3dsKs7PZ2ecqnwZzMRBinwMKJ0ddKlrlbJDHMlBnqxedHyFGF9VkawGZKBBFMQLE3jHz9W6zx1QHlh0ZcCPO1RQRKksyqq_yWMnNqOKckxNge88RpZQhF-pSQPYDIEEWxFx0nVaWzrS54ddMutYmcAFa3PQm7lQJ7tEy1OMSDYdKJOjPBz-sobibj-STQ8ciVuNBDLULl7FzY9gXMohilbvwhTyG1a0XWpe_8W4QCwRDT4SEaVO1loC-Pji325_hFPt12q-7-3yyDvDKgJIn_cId76p",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8549272685&itemId=29273904927&vendorItemId=92402071052&traceid=V0-153-2fa0668b9b90edb2&clickBeacon=438f4720-fccb-11f1-99b5-2d2078e0a7d8%7E3&requestid=20261221081536575256869624&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "8549272685",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "hdmi-cable",
@@ -422,10 +422,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/JGKvYI7n0DKpW36eJM6s9qLsmyapaUmWvn4MZIxGn5dykkSLQ62DfF-VfF7M1YOWhYeGmk7uWj9JpkOsOTgl-DKyW48StzmuNxLtPDCXeYfN12vhS9IhC2loE6loKfamyJyheMfU0h0-Tfs37hVJ52ZYtAxHl4xDzuwVJxIiV_ht6bELJngoqQo9iYkphXG6C8T0ajbtpUoESQkG0198EMR9SmcOp89ewQC2HQFOwp8RCn1ZHQLqB1iVOSUFuvqMOQzV_-pxzUdslHbh5rFaVvC76OMKhBYK5PjfpP7A4ksyjFVRbKLVHzVxRQrh5rl7ECjgl2bBINED55lwXK6uNX7zX38vZjS9jkL0myjDXcaamMxP39SGjvPRpBQ5WMMFbnHjXc-DUNNAzPzN52ZrOmSBCcSKKpQdCB1w6VO7b4-r_Z2bfn2U2wGwMfFC9vayRlN4Y8OIet6cnvML-VyPM6N9aUqctBSkzeBQNmwbrC4MX0mysTo-KoSIKnEZH6mpdprJ3RV_oxS7j26k96ouUV-yu3MwaQMFfDnw8gp1HJ0F",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9586979630&itemId=28618091224&vendorItemId=95561377653&traceid=V0-153-043edb45db8b6116&clickBeacon=f3c7cb00-fc01-11f1-ac2b-d180f2ca2fb3%7E3&requestid=20261220081433859179182874&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/VR9z-LsNhYp7XvB-VVfqnQFkILoGVI9zS-Syv7WJDEFdLUxIZxNNfCGgDBN5JQfycngOnV07Ck1sRxb3oD_wwkM0DLxuAZtKsI7tguZHR5mmVdc85tmWTEQtOWDq-4j4dSzFh9gMARmxdU9gPgtizKjDZncXP-eQsoUzvJTly5egBTRK_lP7qbyvVlu2c5LrOPqADj6bCly10SskVi70thfqEAN0BEGJdFyGJ0XxMUAChP3gdzxkhzTskTkPSNhdFINtauzN5iHG1_M16U7MQY71TOEq8BCu_LbI5JKTymEBKugZsw035ymdbP-rFOMIIH7-qleJgIAVZ8Ji-U1QrJvZnkSZSBj2vNEiMZYgPpsT0vnPfs1JslKJiUx2onVmDqaBmkQHR0rYp7sRG5Auptl1JHtoMTHkulrCMKrpYNESAD4DS9nzrbHG3vZ7YSQaGbLdwoT1-9Ge5pw8z0SeaNoY7uciSR3TmtIMrAjQP1NkyhXr_qT7h2rmA3tfc6riFOIQsDAcEMogSM1kZWXipT3bDKEXAAK9_JvZSZbNYYv2nQ==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9586979630&itemId=28618091224&vendorItemId=95561377653&traceid=V0-153-043edb45db8b6116&clickBeacon=44c0e950-fccb-11f1-8a8f-90fe42b6cf99%7E3&requestid=20261221081538586198307134&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "9586979630",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "usbc-earphone",
@@ -433,17 +433,17 @@
       "label": "C타입 이어폰",
       "note": "유선 이어폰",
       "keyword": "C타입 이어폰",
-      "name": "아이리버 C타입 커널형 유선 줄 이어폰 줄꼬임 방지 컴퓨터 노트북 애플 삼성 호환, BVC-170, 화이트, BVC-170, 화이트",
-      "price": 8400,
-      "prevPrice": 8400,
+      "name": "아이리버 C타입 커널형 줄꼬임 방지 컴퓨터 노트북 애플 삼성 호환 유선 이어폰, BVC-180, 블랙",
+      "price": 5900,
+      "prevPrice": 5900,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/RlQYWyrVQLnbp67JRokOco2ZSFOqE5gRJ_4W7GBI9lpZTqJ95PM3ltncaDgRvRRgrccorVm2Z6tKdMCbUIPFngmZoIuVPuaAknO7WMm-w1-6GAifBsPSdRnP197O-rGFOTsknbBPodO6Yz8aKC-mXdwkGIFCJ0UNJ9Ys74nIEBVNNC-WDjirCkzw1onDlYkGGQbQOdmBOeGnF1ped-OYVvq6LdsXXXwXUYf_MOv_oApi4fJa4q3uf1F9N89k99OSxSaHR5yYhWKC4CrP-ltXD1pFO-Siw70Mp8JMqJ9R4bkExgO_OqwB91W6FzJMglA4O-0Ri9yeusItsydL7A0jLF7ds806XurYiqxPUDBXJJIdHzEEX_C1GSXlMR1a5z2llzY5Zs88yBgqxizaaQtomW-G7J0rIUioWNuO29ZMC6qQWBY5C-qwvF2iByo6r5U0k3WPluxH0bsplAv_v8wPdurLwxFI9ZbFzWPXFw3Gw6RThhjPJSa_QinfPAmi1-R_-XqUXoN8RRK7fQ_nRTbpOOw=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8968368956&itemId=26247116949&vendorItemId=93385868156&traceid=V0-153-0f80212d1bae839d&clickBeacon=f4e8f270-fc01-11f1-a7d3-33a702aac0cc%7E3&requestid=20261220081435902005141861&token=31850C%7CMIXED&pt=1&slot=2",
-      "productId": "8968368956",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/mosMAretsesRwF3Emi-5t3I5QeHQ0cMD67VQqf9yps20g1BxTe-NufT0b34wDdJcqSiFOcUn397CBLZyxL6600EoNtSNL_oAlul_-PRdCeSqvLSPos6HEzM2dqxOyU2iZH8QS4p1CgCXrHxMZb5M2SKXmC2ZFDzS_kttbsPGISxcAXH0QtRWwdg9PNh7Akqn5rCtcgHjqcgNyo5iRcdTK0sWSxrTh_2T3sDLdRDdQA4tVdNco7_9EwSNg2z3wEH4TJbDhqpbRDbuV1su26k_vJM-EOksnvh38hyeNkLqUmRDJQR1hrq4zF2tLzrVRr1cSRKSqf0ODolzjyqE4UxICIPGtL5JnfFA-IGLOozLm_EArlycaVhEHyIB1OCAuSaV5qg09bBdsGJxLRYp72ps5Y9AxDcvlwjdRdcq85MRZwCw15A7Eh6ugl9CdYAWEZ9soGeEtB8ka5vF-pZtb1TeFhm88fXXvOe0KJFYkN5Vur4rGGZ6IObnQ6Rsg_mHxLtXH15hzK5YKYB7A1Ld4lYobWXO",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9005674466&itemId=26393665022&vendorItemId=93478675316&traceid=V0-153-01d1e7e97174b031&clickBeacon=45e51e00-fccb-11f1-adfc-3dd1c1262468%7E3&requestid=20261221081540609119988825&token=31850C%7CMIXED&pt=1&slot=2",
+      "productId": "9005674466",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "airpods-case",
@@ -451,17 +451,17 @@
       "label": "에어팟 케이스",
       "note": "케이스·키링",
       "keyword": "에어팟 케이스",
-      "name": "굿밸류 클린핏 에어팟 TPU 케이스, 투명, 1개, 에어팟 4 / 5 세대",
-      "price": 5100,
-      "prevPrice": 5100,
+      "name": "투에이비 오토락 게임기 에어팟 호환 분실방지 케이스, 1개, 블랙, 에어팟 프로2세대",
+      "price": 9800,
+      "prevPrice": 9800,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/0Hhta4qTDQ-fdgR70LsGtFL13xppu7wThlv8X5VxWA8FExYAviYFuwE8ruc949i41VTokXVkaVa5ElgO4j6-_7GMitVn1tn5trcDQ88DPm9xWNP2u7Ktafuj2VF7PTvWMUXvLgqL0-McZqgO48hWmFN9u3UntFJE0vokpLgS6w_VVJ1pOAwfzE6i_zwWJcY8tscRM3xIQ8EvIpS7fxEu3HO_wyGZMz2f9u__t6SlMXP7ehjtmRiPPw8deBXzK_p7ERCVf4h7PGTK9KQgpFjPBFgiowT8qYicNIH1kbfjavEGQhtx4BTtoNS-3NJD_GF95cwW0YxLRt9yR3SvEKlUm2URDdeS6CpSXftj1m5cX-oNUDc-15Rl_ezWMt92HkyHeVsFqEZqgTwXqdspUoDj7GVkIYVGTswW0G2YlSTvKRY25vB14fEsGztJ_v_mCxE2uXBcdGzu3mT__8ueyf-umcuchor4-5XlTe-dai-vHSCcbzjCT3KqtFlwXDUfPYkPZI9vwDft2Nv5r08iTpw28tY=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8423051159&itemId=24365141834&vendorItemId=91380431679&traceid=V0-153-1dc1bc896def2324&clickBeacon=f610a990-fc01-11f1-b758-27925aa15259%7E3&requestid=20261220081437841161267934&token=31850C%7CMIXED&pt=1&slot=2",
-      "productId": "8423051159",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/-bNiKeQAg0IE55CU-fbs7YjznOBFjtJb36bh7Y1IdTz6uHS-mQthZYJLEBvSkgwh7jz0CnnaWYDXJxHg4Bovbtl9OAOTzlU9c0NBfTzfUfn2XMLo2TAwLPCaaeoFmUevHhcgr41dSBipEFovZCyo5wcjHU5qfhSnLfdEVtC43ExmVhjyURFmvGUgyOq_6Zx0932XQqlz_CLyeCc9N41wmGEQZOCAeHtJurzoyOY8xe1MAXL1h3eoeTpbiGuDVRl7SiDOYiZTRDLScsaf-Pxs5gZuvTVmNN3FHh8IfTyYw12XC7VSWtXV5uDH2QBn02jYYcmdwCLKg0Y_XCcI1baKADy6XqJ8n9VSt1G-X7OeakI3vYmkOGiAHK0o8VLJ7Z6r1VUnOHaVLu2SHDEZw-I6FIvgEvQa4NMkAh0ixj7Z4qdfbHDxfF_XNmDjJJ7AHw8evKD44iCLeUnqSeVT2-OSHSqef3qq_KT_hVF2RQLQ7KgWyPBXpFqENIN-VjvqXCGluXa51DjxbY-narI9PBmkW6cuePsF28LYRYPheujLpodvoJ0=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9218866638&itemId=27240111506&vendorItemId=94207126368&traceid=V0-153-2cce7874d2ed2333&clickBeacon=47016370-fccb-11f1-99fa-f776bbdd4b96%7E3&requestid=20261221081542478175911151&token=31850C%7CMIXED&pt=1&slot=2",
+      "productId": "9218866638",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "laptop-stand",
@@ -476,10 +476,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/XfinAwnVbxtPXvL2XVHekbuko1gzOq9t-BG-nbLiv6N-p5diCJ0RPdOYorwtPHPl1p8HAaxvN7u0wyCMdrkpIQJN8tGeZyfwBfws3HRfQBZ1mQtaEA7SxKG6_0FIIok2IWPoTRK3bcWFTrAUc0zlix-7rTnaFMwDUml95FyvqrDKYGD-GmgY56s6FFbPc6JBDJv6xbjCPSFsTTb-_abwKwabzCQRpvbiJDgiL32WIUEVrZH4Ac1Gcz2eGzvQKxUuOY7feLhwKKCVT6i18M62n3b1aPFTf7bjolsmdUgSuZR4kNenex0r5BQgMdTN8W7_47TphxaMM_BBKUMbMRo1bxlllYbRM1kBILPPPWfkaEylO1tg3pLfczhH3lJ0YX-l9GOguR363VAYZJ94V2QMZunENHamXb-IXzZ-S41UIWwB-bPlc9FzfsCWF3heGWog1lR49FH8dFN1rFFBzwT5pbDgXy8P-6V3zCxsusri76Y7Xbcfrm1y_FB0zJWrhFDo600a3_TiPG5NAZ8OUloq5WFn-9DFQn4zsQphyL_XUeZlT33VrdhV3Nmr8xZF2zaMeIRrViv-_OPzxz5rYp_fS24AtL8kVbTu7A8a",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=4971807620&itemId=6602194612&vendorItemId=73896221901&traceid=V0-153-ca0b4523740fa542&requestid=20261220081440091002016939&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/zhCOVbI0cZNAE3dtzkJ3f9SOOfOgZmiL5pmpILtAR_5L7gz2fn03HBxguh-oe-mSY27pT6KbStjTA-PCnRZXZXg43BUkrOtrSgCze_JdyWObb-y6mV1fEeeA1T2WVHwuwT7XnkrLFPNO3h-mHN_mdFVd8IjfsoKFxQ2zqksUr-vg_O6FIaP_ph_GV42jVKI8WMb8ctMTtatCafiwLvGat4fTzZeNFQBkmLoIfyImvM4H274coFVBt8z8PfcJxJnQPL4Yj5kmPAvZX5FyaDDB_22OQAFYD0mmQFWu1FZuBFqEVP1QRhj0V7ACoZaA3e87Ryzobu1SvC-LT15gQqdrXq03ZpGbIeFH-ueK_tWyt-fFyOCPkwMfE_9gy-V3izr8TkwUVJYz4pK0vW8iiKdrP7yKxnOT1OyRM5vMWpZPvSOBdAj6tCkkDNHyMsPQCINhWmX2g2H6sUt0_kxZ88twHgDagdJA5v5TmgzUzroDCPSvkAHLwBSo03l82S4r7TeMibhw9RJk0k-tAElOpbMMiWwzjucYh7H9-PRdheyRxofAT8wDv1On0cXqE5cC0e5LxDoKNhpsNwGXgnm4lUUR5TOXNcjOV-w=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=4971807620&itemId=6602194612&vendorItemId=73896221901&traceid=V0-153-ca0b4523740fa542&requestid=20261221081544329256862249&token=31850C%7CGM&pt=0&slot=1",
       "productId": "4971807620",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "wifi-extender",
@@ -494,10 +494,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/-ZrNvN-oxF2moVDp-cAyeIxeTIYFYu9G8KNsN0x7AIoqNcfci44DgzjQO1SqwaJepjssIDy2ammr0l-MsHYvLUvyZ47oKanvyQRp9eIiBh0ZZvg4YPdsxmQUrLVoOCzCFJMU4ab8J1eOf-P--T8H2p7ovSVh6qgnq5KK9pUQrwnWOgTdeIKrD3boHYguS2U-NPhfYjmv56gvTJl_bI4ujwv292A1GE1U8IxnmtDBPAXwIYxOHyCpjGPBP03kup43fUQiNW2A16jl-_M3nskrVBYQl67l7aGgf5KyPUxzHVy9GRyin4ERL2rO1SHGSRQ07bPYNHvy5PMtVjyZa-GivCcI-ZYtmZTn5Sa3w-Fb_TAw5SOJ0TMUWCDEySUwKNqCCosM-WB7JZTkiS-A7FFeBUiUn_KF0l0oucmKV3JKMPKXgDhg2y1a89M6aWj1DB9hFP6-T0owNTDVYYypsG0oqLLwExQzj3vz4nigg-bri0A3e06J0uX7eSV3Hxusv1i4KG2RXXmovukUV5gOygYxav_NRA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9421001571&itemId=28038669486&vendorItemId=94995633364&traceid=V0-153-f924cd3065dba6e1&clickBeacon=f89bc140-fc01-11f1-a825-a593269c2f74%7E3&requestid=20261220081442103219953924&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/Ut6pM_Z8tiYUNe4dUjT75rS4LXIWtTG5a8bJ_Xk5DOdVlMZidJdBv_F8V6DogowSMvAHMCq8gYbpoqHRApBKPMzs4ugzJCFDZWyTPSUatPngXFbjFECXBEuKz5Xh5hHah9l5edN2SCHMj4ufP8u9YklVArD7ZA0xOLYbpCenHzSHopy_kwMabA79D5fwlOmpsFAZNfZurvS8htxgPGK56ImZLHQiSC-dqaKN3WI9QIzokobRyCz1mliQJlnRfYKYZ6nKZ4rXvgFD-S8YJjY1x5aX6k9G6rmAElTUF13K5dQUQ2YJm2x71nKlWQuG6GCa4Kz96PSB0omvLoF5ZwLipyqBnqV1x8dAJBn9BRtEVOJLAABDdxCV6rhB8ywre8fQKoReEOtC10bzPk5awBg1HEJX6GA_avCLG0_mzQgyNDac9uxBmqP5flvbRminoRE0lhTRAEDKaKcXVoObLv52EZLfU04F68V6sO178EnjjTKpXB9aX8HWMHJvHZSf56NJGvK8m9w3M7hIUeuoYOoqSPKD",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9421001571&itemId=28038669486&vendorItemId=94995633364&traceid=V0-153-f924cd3065dba6e1&clickBeacon=4932c260-fccb-11f1-99de-57df7c4a5d95%7E3&requestid=20261221081546156147743559&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "9421001571",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "usb-memory-64",
@@ -512,10 +512,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/G68pKpct7HpLK3rCGyHqxQ620gF5xdiLp0fCxd4Bp18q_dd9a1SqOMQ3VRC3WaMC45TSWVI87pIuFhmrRNFl0PYZN6e6z1CPjsHJFLqo3FCUyVSq2cRTwe1sqvPHN03vNTzJzEvQI00D5xMfSGhEmFX4Tr3yaDfZ-Rv0Digy9mlShyP9BlShhaof73UK6qF_OdomzpqrPz1JA8ut-Itzw5ir_J-RzbdYaZKrcmIktgxqFsX2CD-Ih6RbdrXrEArwlEB1ecfRWrTLr_YcNi81Br-UA1rIkNJmu74EBDgL5hMhoW3MmsfIq3jt7PJZaeXdNFpA6EgHfjnmu_VvbcXF8Q1dDyLF03kgWmFeWnDvx7jOuVZhcDwkKPA0j0Be_acBCQKh4JkVocDoYj1bgIqu9zUUgiflb7SAwmFCI90FmcajeEGnmqCc9Y-0h8Pn-3GMDC5v2wGUVESg-kaJBkvn-G5lvpYIJJ2spzPfpxyNkruBIr7dh_5ywd4lqQwfsAFUlraBWFk4Bm7YTkzQ9K03zCY-MU-XZec7a3K0riYOKMrVkRYlvzuROxkfOiCqyTQ7dygJdNeoHzKTxWJT8fo=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7804265558&itemId=21144379953&vendorItemId=88205974683&traceid=V0-153-49a098aaab93d76c&clickBeacon=f9bbfe50-fc01-11f1-8f7a-a6e5e440cbb8%7E3&requestid=20261220081443945051480400&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/wVS3hCvt1ZafYTIXwW0BGExGvIwCOII3rCVo7W-aR792ZZpVskCUcitIUmhdsGL059Vq85J5FSFbSSGM6MbdPlVR7g7jZ8o20CIBqQcn5kd8hHIu6tMn5-76PE5Ep8zKi8uctQXoveoYKSHRYF0h34y9diGU43bwkIVevpPawIp5ZNzlTbjrXwat4ZaJrWjgeCkOJ05ZFJ0RAt_FX6gSXgoBEhQS0rSyuUXKrfp3gzi_OULhXkptgu9nUv8I7bJ5eIGIVzfvem06BsnW7Kwb0Z7HuI39XenAWzLpmiaRLGWXX0EGRWbKcnY9XJFkuBSxe_yQjp-tn522UalbCnASmtj4P094m-fqQ-YZAvAFzb51-am6DruUkiwaDV8QRI5ZDyyOhCf9wyzFW662RD98i_F0noPfSIlWxHmsnavlw-hxIP29-hyiayoatSaYR6rVofwaUSNGCK--2ie7KAcgQX70Wqjuvc9iKmV9vdSQKHs2RfjW-Jquxk6m7sZUUtd4VwqKQFzDJ7u0GxuKS7oNZbM44MwV9Nwc1UuDCAg5AVcd4Cy9EPu9MSZvq6cV9zMlQ3RpAi2g1GwiEGgu",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7804265558&itemId=21144379953&vendorItemId=88205974683&traceid=V0-153-49a098aaab93d76c&clickBeacon=4a6b6970-fccb-11f1-8459-bbffda394534%7E3&requestid=20261221081548147194702404&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "7804265558",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "electric-kettle",
@@ -523,17 +523,17 @@
       "label": "전기포트",
       "note": "무선 1.7L 안팎",
       "keyword": "전기포트",
-      "name": "다룸 온도조절 멜로우 보온 전기포트 퓨어 바닐라 1L, (ZT-10DW95)",
-      "price": 44920,
-      "prevPrice": 44920,
+      "name": "5세대 FULL스텐 더블레이어 전기포트 전기 주전자, 독일 프리미엄 전기포트",
+      "price": 46900,
+      "prevPrice": 46900,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/eIpgWB8KL5CgdbKFeHvkpKeZSnK_8lF-ALRg85-aVctymrIEx8mJ5yeFIX_LgAW0e8ZvS1smSw-iMG0Y-moyQbgZ6qjgWd03TmaG6UlIlCCejYQDE401n-B1c7Y8ZEuMfGs8FCbndsK1bHwrDYo2ymM7Kjq3dyYEoHFHjNCgBTUlamaf9xopjPEso4dnLChnVlpEoacWVL2zEbOvV2pJ-XEQOOM8Yn7nhMR8bNAeiSafKKDAj-BvsaMiEtktrV84gTCvXS0rE5mJPwDd32oVW9BD8EmeLJ6wXPcJBRaRo2hqERUYj9V0F93nSkb4N43RdIOK-5AHyfU_tUK9RTd0_9sJiluaiyPzqImvLeiPm4eX3luPHJ9M1zNTNAwlG1UO4Be-StDmRWsBqu2cQxXtkOuycS9cDFOnFOS-bT5eF4jIYAsrUMdy0Z0ptDBpANkeKCLNT4Ahh86WLM1FCI26ZZx1TH2IU2jhaqIwmdJRCJOc9-7DomsNfw7-FY5uaDm1ROBFVNbuFy2QBSxAaQ2rRChw",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8248083200&itemId=23741920672&vendorItemId=95032659204&traceid=V0-153-eb009dbf7d48bf9b&clickBeacon=fad7a780-fc01-11f1-811f-502e3fdf03f5%7E3&requestid=20261220081445842041687406&token=31850C%7CMIXED&pt=1&slot=1",
-      "productId": "8248083200",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/HILq95obj_TCpmv0HHAdQO5Mf4qTM3nglKLVQiwncQmUVJv9nQXA-fCTwSKgCSJK7mBu8eZzvXmshKIBG6Y6xaqNlE-dlRbyjfvOYNhNGKY_E0iRhh7EGdETwiSs4Yj308GiCm0wnsdgp3qX7aTp-geXur7yHb2Er380JxRqRBGneDNEcZSMMnhaK9_QNoH20SoXioT6hpsnZMQlIGm1PqpMXi6pUDDwmSlH7820SZJMhfpNUNPO1WPACWjMrhI68x1owZMjzHyI0qNYdUDKVQKhew6oja72PXvfZ5tz_GCuVyKlfutPWzaTCRYUV73LYa84lrO9UYCfuLKV3R2VFVQtyPnDXIvnUa-LpB5M4_L1chhMJm3LyBXxe5ksTCQsdNUN9bB3E-mu61cEj5X9sgVQRxQlgazvpS2kz6HrEPVWLYJzlnWkueAyJZzFrpHmoS__NmXEk8lyJGZTlWEouxiu8LPpfQVYtD1b4sCWLsq7JxfDI1qLJ0XG3lIr1MQhe4_iaEpTzCnZ0xmNNDfpDYJd-jLTxAQu16LrmMCsiLd8xg==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8684587053&itemId=25211264441&vendorItemId=96305985603&traceid=V0-153-a9eff5cc62cfa36e&clickBeacon=4b8bf4a0-fccb-11f1-ab1b-0eb1295f25b8%7E3&requestid=20261221081550085133304734&token=31850C%7CMIXED&pt=1&slot=1",
+      "productId": "8684587053",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "toaster",
@@ -541,17 +541,17 @@
       "label": "토스터기",
       "note": "식빵 2장",
       "keyword": "토스터기",
-      "name": "필립스 토스터기 데일리 컬렉션 시리즈 화이트",
-      "price": 25110,
-      "prevPrice": 25110,
+      "name": "드롱기 아이코나 캐피탈 토스터기 CTOC2003, CTOC2003.W_시드니화이트",
+      "price": 118900,
+      "prevPrice": 118900,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/CapKKXiTc3uMywYECWBQWMP9JvzlLl0lVnqKBNiPydPZES77aH6IxxGmQaGpmwTuTQQIRi0iZ9kDuEEtorF9LcjUucZZ4__d2i6ugpmnc2Od40iHEKjw03mV4-ZgUwurDcv9s82hlStXEZQ5gPsjqbQVEcg0wfJNSwStxYF43qKqoNhCVrOabN8wzKS4suCRzrXqB4M4rCfRFUx-VkMWmfQEi9mZ7OFy8JJoP11FInHW86cO9gBrAJ5Nvgbcglqa4NUlcOfPlJNVy_USTOXnoBQFq4U_IdFiNPX_kMgVrp4BpkCGatdESF7yn6j3CQmBeOIIpYhaXuXE1j_J50ru2_2TBEZj9QJPv4XELWdKnD7kI4VHS4dr3SyCrlkVSQoLTClpDiEAEiYGJK8Yx9DMrm0pXB904Ru1YPXDnthRweS--tvBywTfyJHDFx-xpf1iyZmSFF6DMjCOrv7AxmBs9d9AE4B-FHCvg-D6nldSbjBQ-XySgjNbmRZupYkFqkvuOl2aeZX0MfuQAIPvjfHJG73eRap3f2A9XwjrqA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=286139632&itemId=907371568&vendorItemId=3191354432&traceid=V0-153-48d6843202dc1df8&requestid=20261220081447694069527182&token=31850C%7CMIXED&pt=0&slot=1",
-      "productId": "286139632",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/uv044YNIVbqDUHJluhQa1GdBbp_d13fQtNS3dfRJidR6V97Zb8FwXecsgXjzb0ahl5hDe2OX8EiMaj15CU7uTqwCpwFq6ZWDybzmvZk6Ez-DLZYoN5bqPVvuYHmGmTjQN34iIf8aq56WXNdIv6OY3c2jL5lFkV9uUXxUIA2jQCpV0Swgw7uTxIjy_vJujaKEuncAxYoFUIx7SeYZ8Ck9cVikcqdigM09BSKikUejNYuZPgzmqy3hxXd4pJl1VeKmKWk3PMiHm7Kw3W3MjaJK5UAeC0vagfPRppYBJDdeod49r-AbbTwVwzBG6KhSRvL0tc0aR3UPsMlCmPAzlRM-wXzpBvZ5n-lGHuNPkXZWFZqCDUwc6tpNyCR1hfYvB2eenEOy6kvK8GWN2w2iJzgEDKgT_sxamLLRyPJujiQGS1Hkt-sVz01Qj4Ob7SfzxS9pmsTfVHyqt6lK4Ccxka1A2Tmlk6a3wJhD35hrES1u6ZezGfsy3nglCeAZ57K7XUL7tEMmybjeb4XU_Yt59A_iOOhLqZZoAmfnF5Pra7aVHrlXfQ==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=1639016576&itemId=2795107559&vendorItemId=91273268823&traceid=V0-153-06cd8ec5564f4a7e&clickBeacon=4ca7ebf0-fccb-11f1-a160-cbbf04c44716%7E3&requestid=20261221081551948256865228&token=31850C%7CMIXED&pt=1&slot=2",
+      "productId": "1639016576",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "hand-steamer",
@@ -566,10 +566,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/8wAdWGFVBfYRT7j28y4ZAO5oRXw-tAD8QLRqQXrweE1AGy3YJsyJR9Q7Crw1brcjvtP9s-AY7ep4I9tUre8wJpNZON6mdtvmEzTOSFq2aPUK3BNTjPlQlg1voqP7U4DkNdZzQWNvr9XvEYMq-Nlf5VrmhmYSd0xclZKO-MEh75EoQ7_TUlPfL4Xp9t-tkD-qgiVidQdD1EIdCJeHnRV2LgKn6ZFcGZsMAQvEGcIX4YbLLnJsuskQ14y7WJGWaZ4n6eSfxkVOqD2w-2idOknBXid04UekH9NEpT8gXluFzY7hu0Fxm9EN3Y2trrBeQc63dcQtN6uyvWkym9rwABAZpDU4gg9MQcUqxnRY_Jy5RT2XHhUdfemSBiWGKimZbLAvAbYFCNyOzbf-xs9BSWCtAkA5n-m6ZPcrKU-IIq4lDTni0NIaLe3MsZlFm-2ywTwI_4y-EkR3SCngCv80G6zRcc14qzRJ9QJnvoTgm1vzP7RCt40ZGdQwkI3-9VO7MR7StZx4lZa5WVVBVLj5wD3Xtr53FA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6528195665&itemId=14488952276&vendorItemId=81732138540&traceid=V0-153-15bf423e83573530&clickBeacon=fd1e8a40-fc01-11f1-87b7-7cc866ed831c%7E3&requestid=20261220081449635108266199&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/AOnmTWiWbewnmJ7-AFOaxosOv8lOegcpX4XF4khwT7D4rahTz6I-q6hBL6zaJJQN3Rm2L5WpuOZobjnueZnXfR7yvoaYmuQN4rcuxlVimuS0esJsEiOls0WzQr2TJxzsZ6z8aA_n3aH2pU3e8C-T8SvM88-qihZSFJ3uCVzbF5gnf5sdRJS9YN_nPF3sm_SroxIH1vkx5YMJuS9ia4j8Q9nwJonokGV3La86ZqEs_fu8CRKaQpBHZ3hOA7ExJ7mJWzi6eSMEkaXUTXsQULAnQlETRyrxse7PEVZ3IcstanqbpLJ92mDyC83xTz9AVOW4WBP4C90GJG8A4QDomtUlwnYdr7U8X9nL8lseph5jX5mSCb_pDQUuM_ZUGNAuwE9-P5q7LrAvQ47F0M3SRaw-Rd0i7INPPD3OxB-H_dJgizARr4A8hp-nE-r6c6xAlpbuVYmteGOzmfRRlDQQq0rLhcbEe6BhjHuRn_ZmwxdPo9FgFABnLUcahWvvLBuNgF452P663k_6hlKi2KsoKrIbeshttQ==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6528195665&itemId=14488952276&vendorItemId=81732138540&traceid=V0-153-15bf423e83573530&clickBeacon=4dcb3640-fccb-11f1-9e3d-87cc080088ad%7E3&requestid=20261221081553800011795636&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "6528195665",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "hair-dryer",
@@ -584,10 +584,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/AVZQ9GGzwJnxD1wfATKsp67MNuTCzNZ2rDTSpPtzH1mQ1hLMcGT9Xi4krwmDl1jFTorgsAuOlXXDfSiQ-ly0sCj40Dp-thLlOXBKkO9tvwWcW1wSe5FSIGFA6SaRYwuU6YdFACrmk4eacIcwD94pW878xAv-1mzWcfrgkigT3SOairBM4Cd4f7drESpY-CmpJGEEwTAZwn-2oI7U313UY5PYYn09JIKvFvxiblY39vWkBlkBPdc5t6JJsnqZggySFc8lMmWgteeS6qrjHffihX-fZ9HXWXzxcF7iEvjroe1O4TL1EXDW9CdcXdVkzQ4fqwSppBTeK4qWt7-c2g9eb82oTuotaISg5QWBvcGHCNXDo0E7seFt4flGHysbCtK6FeOssju0Ph-ahMLJi2uUo_ermeE69NlrdbQ7DHtGsE1KlGVxkG2-C-3-QZ18bX7l3bQLY8P3hUoAWUXmrodvry1sE8euZyZ2FVJgH8pd1MuN6cFXKllmjOO_-FnLIWYdymuoS5HANlpVkX2sf8gRFrOWIa8qxMlK1JRkTFE4Is8IAA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9171495621&itemId=27635152589&vendorItemId=94598061475&traceid=V0-153-a08636b5ec769783&clickBeacon=fe39be40-fc01-11f1-a17c-fb64c2cd80d5%7E3&requestid=20261220081451530084336754&token=31850C%7CMIXED&pt=1&slot=4",
+      "image": "https://ads-partners.coupang.com/image1/ct310bc91xTjcehXcrM7ObNfzEpw3KFw07T_AkKmGCNvEAZM6_mqUwgft0G5C4l3aRwuiOw-pEMrlhGgNUDs44uxkFS9-K3DjKfoWJLxirsr-XSxFV3o99RD7qQuTAtul43x9VsKtTsSY98gGSvaqJuLoks___Vk_hEJHdeDYvMCvpjIs-sEQ5nEayIEfG_wzRxecgPLttScO6dDK7Z3XJWHAc7T72x5iNyVfRl0PqOO6B70FQTWpK-P6g4ofKXMnyIdpRQrVmohQaj7u62RLQF6Jh2Yhk9pUZWZp0cR3CQDGL6zVc_Zai4uoWH_a4sb2syXjJRb_Jji4jABiPXyAHhwm516KDQ3QdcEkWHiID6Pe3C-YzoGeheTY0XzKSJClVGIVxsoxTaE9Wx2XNdzfLmFFBwkeD7UO3SHtvmziGkv6zcNLpsiOy6y6H81UXbuJIXHRPxe61pf16CkGMR9swslpisLo-uLSkBrQaKgMpPR-SbWOb6oChZVvBJLA0Q5pyK-JrWECegnd6tEX2n-ZjbAsXFJSqQ21u5XWbYB_rWx",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9171495621&itemId=27635152589&vendorItemId=94598061475&traceid=V0-153-a08636b5ec769783&clickBeacon=4ef49b10-fccb-11f1-bc29-e28b0d8c26ce%7E3&requestid=20261221081555788242285869&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "9171495621",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "humidifier",
@@ -602,10 +602,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/AQ8FXhsLEzBZok8aAbgXk7oAaNMr74UhvbFO440wTQ-kpHMf0MmljtnpnJ_i14Br2P8wOuosR0PRWW3yYlFUJHiOBhUsGmCmlNzqNJv1pBiqFxYDOFswT_N2wc6WG12fgzKW7V02Hv4xXWjUcxQ0lBJIRjm0-1pVzTsjMPmDVhI_P-Obv7L9W7oh77gtaFjNUI63i01cZbYRw5iqCZ5WVkRT-5KyKPD-jbAxz5C9fYubV92-4K9yfV0iwYgsjFa6lT8sziDNbo151WXDYY3_lB2TCz4FOtB9uco6vAx0XSM2LBqhYCe4jWttHq0zxUXoOMDr-TSG38wyumbGAYnl6XXpNEPxsOEhLKuB1KM2XfcfIIgwvjP-gnh07p84X8VdjNNm7WvOSIZCxgC2plH3AH-nkfi5dH8r5fmLyeraHz8LE5FZa3uRGxzuFT6_0jSrdI_uWvshM-hSoKn-8DZh1xmv3DVBLjVPKo5byVXD6HIAoK8-MfabxMtSrubhF9nbUi9f50QBl_--yd-LpvXYqZZEF6UwO8MoTods",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-153-3edcd694e7edecd4&requestid=20261220081453408128288698&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/QqFKlq5joawKJaT_QkUiByXUmKb5sBNzGP6ZOP6LB0z04znpWw7TcXVmL51gOugFRU7302Ym1mhQ0rLWJTnHIH7f64EIgz18fFSwKSubnjkq0DDOLsF89tX7IJJqzDkWRH_l8Mj3fPtU5xYeYaMCjeSg73mXpbf-FL26g2iarbRaMzGTHvNDtxaxLMADwfAhEVcFtjdakOIFQ3st58_Utz3c5zwgh-zW6GWF0eDkEy6m3uwD6j677gJJUU98qB61JKPcNCuV2jn0qvVm9czvIPPlYDeoE4BDSAwLCL8ssXysGp9MjA83Mk2RJAyCecnBxRdtuMp9YnQ30fAIe_I3jTyTZuUDDIhrxijXgf9QtTz1fE2UBebornXeScHC96GfhZIrbzf1FZxScO9nu7uEZcHGKCscZ_HoJlyr5WI-C4JT92Og_ad3ne5Hut3PtPzhreDJQxit96vmcIILyeWYhpLMFDq5Q9gZH-Ir4XvK18LfsM8E0enAqA933LYrjMakcZ5JxvObGEux_eTVt-qhFzu6y8GIvQxk7abT",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-153-3edcd694e7edecd4&requestid=20261221081557630084339859&token=31850C%7CMIXED&pt=0&slot=1",
       "productId": "324788226",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "circulator",
@@ -620,10 +620,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/9QC3fQgZtR2xrwmW9Suam1mSKHjIVI-PO_Dt8-Yf4hQVRAmn-0t49Is99--rGv6sk3V_ahr3jTOF3EztcotzD-W3ZYyufD66jG7soE1X2oyz4sw29DiYMvfaCrmFRcKJ_r_BVMr2bj6cxbwI34GDYY-YYlfZMjkdtG29X-KE3jSClbkXz3YZyhcA8G7hklyAruthVzU7-bOvuWY5aB6z7_1QT3eDCPlT5Noc3yz_PYXv4ikjZEKLP1qwq_id3HZNDahrOBxQqJfIowL_-WZrbUrCF0FdSNG5u4TkOVZb3LbOpfqyruHwYSlj5Bdr0-sWJurPNZxvXerdU9alyi-trs4PHSJZEjKVPqJq5Vz89ssFXRXuOwRDZoqCCKjPM52PduBMqO35XW3zuF1ju67aPhLutG_qVnEcaM7ddayhRrbu2_JMYZwcFsecftrkqrC_WM1vdp7zCLrRppNnOmgQzCYzGlCRq640ht0i3AJICAJih5FyI9V1HEw6UchDLEb2PitTUZgSuwvo_l0FopSVzfQMVg==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=5346040112&itemId=15352534032&vendorItemId=82572762509&traceid=V0-153-7793dcc037732503&clickBeacon=007b49d0-fc02-11f1-9df3-55b56e5cd88c%7E3&requestid=20261220081455259056741617&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/C7Q06jMXRFGYf7xMC5obcWCeX6VCaMDIZiiRNdsOUyCljNqdb5tAhqw9g8lSx7KJkDulhpW_tG6cntGnAUqCjs5XKYhVBiw8pQpd9JPHuQrE5N79j77b_r01hzCkcT-_L3NY8yDVmr4G5MyLwXOTQcMkHD82BWjn-32QfDDR15IuG8wCENP_knl2tFiTP6lYh1zB5ywAN9Veei5XcoA8BTbEG34_RCQ6sFU--5ao9Chp_3GqZZz_Ilf4XOYmNSuBcitQ_xiHur6FPrSuokX9CeGR28MFegRQLXBe72bMudFkiuNbImnB2hRyhXrvQtiBzvLNMLK2Hwpl-DJh5fpORogKihEhdQUptdzcreQ7_6YRDFKROIZblIpUba6LTTPzMwccL0UtgZCcthaZK4n9QiLgCCtuCzCFbEFFcjkd41k0rzEhrsqSW5vmqjf6YXwUBk6VGMy89Gze9RJxloW1pxLF2U07qY04h8CU0cx_0tgM75dP77_V-beJjHlRP4BNytwI6gl9rLgohzN_wUEA8oJl",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=5346040112&itemId=15352534032&vendorItemId=82572762509&traceid=V0-153-7793dcc037732503&clickBeacon=51262110-fccb-11f1-aaa8-b3448ecbb448%7E3&requestid=20261221081559448204088513&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "5346040112",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "hand-vacuum",
@@ -638,10 +638,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/_EaiS4SLjwKfdlRg_CpGCs7FVEpTJRSYc4EKyIcssj6MhvOdykBYuyklzRwY3AVXc4w1x4IEjovf-guF5gmrsysg-Psyz6a07znRXoxCGgGCmD--a9IamDGat6Mn1OgKGqADor2BYQqRkTXrD3IxKqD12H5_wNwvbJdIYWArwSE4U8_WL2JG58RDLQ1k7alcV2McGJ4EpQrSe0HoU6Y2zYILdvFu2_n-J458iMNYZ5z8avGVbx_LGjwhItrvZB2-jEHDQYUC0-FECgLInsEjehDKbvPnWplL1jCujgJzsHHu8AUHyCN-Wpn8cMU5CmgsAZwPttLxBaYVNXjjDD9eGG8-2aFy8XRvF5F0pyyHv9eL8Fv8aYzVuk2AU0-gtuNiGZty_1hJs8Gk6NJg0EYGsbNXTI6ZlFQefcEL67ilj3YCOKOsSYCxQOR-bpVeygsBJU7gb_H4Gn1W4L0-fI6jeEUsYdfy4NIfy3zwgkD5O04DG2IufMO00R8FC7GA2o1FqIQh1_1SOMpTXok2bNxUPXY6yIIdB_VQURMZuzs9ndZ_mO-_FsWBKNWZ",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7580934094&itemId=20011872601&vendorItemId=88560568555&traceid=V0-153-ce7281f03eb35dbd&clickBeacon=019b86e0-fc02-11f1-b98a-c6a1873c8846%7E3&requestid=20261220081457162161264180&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/VDJ-tUM1mtZeWRxMVMLUNbAaibHxWput56UDN80WTLDSzAKN9d4LvW0hWMWQIHvla9HPghE5U8-Vhbu1_ltrms7od3LFsm-bPOtnJf-1w9lkgP4-Ak1QNd1_sbAguiLcK0Xqws5QCQ8LTtEHZ0LnKqxCOfiSgxP0MWLkTeSG1K53kaV8kMBe9StPadRx__hrfj32FrgVMKA2J5pA8o0KMB9uQjzXmv6MYJJX9-ICb-BE9QmF-L8JbdUJ1kvfS_iP-DX2mBqxeNUcNfX_fwt87xIJ2LtQ8LzHRyacS0mNq_AqYXY6hRxMy_KQzWSle9O7M__bvIx3Cb3cYqp4lC1xRbnB1yKfArW5o10qdh0YsGIl0hlcLMJlx0-fUlEnliykya_3qcrCMgYab9Jtw-S1-RI4C1xUHQaSd8VQK9VQ9d49krhrwnsNXXd1dT1HTCUM8j90s3Gw3fz0up0Q1n2TilSizuX526OTxIrCylyIw6fzBEij8kGrw_eJby3PWg1Ml73hnfBoxWqal1Y3NM1s0f7Apz9VwR13RXSN_NeQfxTTG0MUM-obNXg7Gg==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7580934094&itemId=20011872601&vendorItemId=88560568555&traceid=V0-153-ce7281f03eb35dbd&clickBeacon=524106f0-fccb-11f1-815a-4c747b474c33%7E3&requestid=20261221081601319219953956&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "7580934094",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "mini-rice-cooker",
@@ -649,17 +649,17 @@
       "label": "미니 밥솥",
       "note": "1~2인용",
       "keyword": "미니 밥솥",
-      "name": "쿠쿠 마시멜로 밥솥 2인용",
-      "price": 52040,
-      "prevPrice": 52040,
+      "name": "[27년형 신상품] 대웅모닝컴 1~3인용 취사 보온 미니 전기밥솥 2등급 저전력 미니밥솥 1인용 2~3인용, 실버(1인용), DW-MB290",
+      "price": 31900,
+      "prevPrice": 31900,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/umB0HiudI0q6ZBQQuk5aeSrEzmxe8bS_Gl7QsTZBSNfL5pnZckaQi9KEiXjORAmAgdvK8yLWFTWLmOXyCLx_6EbvKONLxyicukYZUyr5ijUBjNCwsha2vaIJUfrvjy0VQLTNO85aCCnvYufnlflOLcvfzFbeH3ydcaCy08ahMA32uoeZKQWMW_myBqDrJjQi7khIICYol_LJXNW-xoawWKX2yf7sBE1ZmAvZAUB1yN2GDbcBEMQ8AX-lQcT62ojnjgskrVklUyHbJigM-ZnZAHnQUkC7VTfBzAPv15GBxv9jKSY_GlbK-3QYU1dkaYLpujt1mXWG-yXSeB2NCzNS9qkwFb4q2bs7iFNIr7C05JORIi5fnAr58zAx9a8IdvxaoSO9gkMkYkSMyWO3S1FskpsYkWJaNWZtZKUn8a0GEsFFtOUhJfB-boK2tU31gkzuOcXciH6QRRznJRqSa1RCoBBJ83HGbJviiuRrYJdjpliNCMYko5JV8-95pVMaXGhl0JdKVVl8WkONsDlM09xBwQ__4BghpZARXTN4vVg=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8609406080&itemId=24969518833&vendorItemId=92134018847&traceid=V0-153-f44060a237eefb88&requestid=20261220081459024283199757&token=31850C%7CMIXED&pt=0&slot=1",
-      "productId": "8609406080",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/sz9mleLhIQTdIrn9s1t68RFrhs7XcyoEYssHRqqRIkoifAFlG99cwmjDrCvzTcbK6OJH6Zl7CKbBUl4Yt3lcB-Pe45ECbGqGqoPxSRmYlOSbdSq4fowub-5F5U7EBHXJWvy1T7RWiFiCv27hrjnd6WqM_4yAjTcbwq6E1FnUBmmKweMjR7sIgds7a6yRF9hovUe5QA9YRYcR5Bwbmq9-uSAsFglAPYUTDXqKHUL3D4Tq2OT3TYHKRJ2bwfyrfVRVFmr-kSP1lNgm0OpajIU19ZO1w9LuQ01HZnvRKf_vqQ9zSK31X_VluHuHIcE8lzyY1_TAyElORM7P3kYk97BR84lIQYD6HyVJAisVUhLsVqxdvi-NgVnjAog8VX1il2vXniXvRjR-Ql01pO_rvyGTNYoF2JWcLZvyLhYKxHBb_XEPuAE7V5uFwqE_Pxio6PMyZ3shNXc8OsYF5JON0a3NVBQj6WdfEWHLCSn_r6pvPBeE3Etjkn7akwVk8eyZlW6Ozsl_FSvotQP7BsZbGLzpMe8PIkl5Aa7ur6742BB_ZpMz",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9855895481&itemId=29526790517&vendorItemId=96396848992&traceid=V0-153-6aad703abebfdf0b&clickBeacon=53638df0-fccb-11f1-aec5-4841e35c0839%7E3&requestid=20261221081603193054992893&token=31850C%7CMIXED&pt=1&slot=1",
+      "productId": "9855895481",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "capsule-coffee",
@@ -674,10 +674,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/Oe8cKrJ0Rz0x391LOcVgMW-VFnAomdDMKo25LhFkNoDmH8Cx3IVA7xHSSnVulZTRTezlPKqIZOEEApIwoDy2x6PCFLjRC5ZC3ch2oI_Xhtlvezq8wx6kycpEseEPSQ-QQEtrTUeFGoiCwtOxwv2hsTerUrp8SfJq3WUtFaUKCh7Ia7F7Xs_ObaQZiSvNPmqY1r9qos5lPnDTAnATH6xIFeBBxOJwZFIAVTsqHWyxZTlR9AF_KrNvPf_WnnphoQwO0QgS_MJLllOleceitxU2FOXvr7rFaIHcf4brBrN19DEH8oN-uQmsz2nXOHFkSlqQ9TH9X8VeAxFUaw3Bju8ynpp4Q-MkyzDJASz1xvcZyqXsa8dH3VvpuAu-lWtIkWZY-kwIGEG3vYFAxkPWlj_mSVT1odMz-nCDhZ4VRXMdzirtkPJEr_tgwSHmix6MRFBSLcmDicb03SEmx7Tn6Ie8nuFotetIc_PifmklpVbHnzp_oxV8TvZgQ3kGbawTOYjEdbTVk-94lOA3P6BYeaido9TcHA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7496138686&itemId=26234478443&vendorItemId=86971288634&traceid=V0-153-6195fe7e8a98938b&clickBeacon=03d30050-fc02-11f1-80d1-38cdda72833f%7E3&requestid=20261220081500928101553098&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/lB3BWHz9h6_y7V6jlBcu-xPyNTrw8N5PfEjFAefqcylZc5c9wS7rxie6_-vFkh9oCTTU-1_DcX75gbUL8Vp0q5d9_flyRPTkeCtxb-uccTS1Fgu3c1J_fYnAHaCStre9yeN0bKoYgumZRpHiUUvKheTMqScGjfZBYdwV8I5BH_6Xatpv2a7pYfmC6PkhzF9oqtUTq6c1b1h91IqHdikp2Vd7sF5ab_py36MXGXbynkcSDtvkV08WsLEILKwatTlSgd1KlB87DfwsSxtW0GFpFfOh1Ir_6ySYA_D6rAXSt3WmEg2eAuSVtoUE8pagv9hRTqFtg3y7D6oSel3WwFrUIf1d77GiMp0ReXBOkWcw9EWmi63yx28pjbN3FGDx4yZOSGK0sfffMM7pDTGevzUSHCE2knoG9doGmu8E-IvFpaWdpbN9vdqURHhtZ9w7SqNbFcQ5Htz-9GUShSD5wLKQgrwKOKZhN266_oUBEPFlspmz-hh9yEGdlrLZacRU31dx8aMFE5UEQq7_W4iRcm5fXdYA",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7496138686&itemId=26234478443&vendorItemId=86971288634&traceid=V0-153-6195fe7e8a98938b&clickBeacon=547ee900-fccb-11f1-bef5-d537f9a09ad9%7E3&requestid=20261221081605099277705909&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "7496138686",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "microwave",
@@ -692,10 +692,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/EATiHVLQ3UkWNbxyEI_VpqAPRUatBXr_EB9uPdPT0Epffgwg_zZ8nxjHJDnQAHYP-1c7RvBITrh2Qnq1qKhGJhOR-ugUGDE8cm_3uBXWOfkYivQSIxMDhQLq0qFtdQn6H22dBYlVPITkM-xbHCZ32nKZ_7-2LKMEvBmJUwLbpMt7e0TJMoIfZE-eg7qhgyeZYG9LuQoTtHMVpPhBrL1ng2xh2Mr9xkJJU1HeW5FnsO9CiaZUZy87cnW5ulu9EGfNpnhf6M10Kt1d0us6I4ewICFPUJYE7Bx3dAijlgoCfJyKkmv7vv8hnqWIq8EaH5l_htDaZSZtpYcuYto9sOGxh-HweoR1umIPrxEYEcYCkIhrDXBi3yGkfqkcc7vk429gmXKhBbpaSKQ5fmw0s3uU5LAzIOxtMSxFL6S47SDeLc4u8reEUwKuUtnwIryRpIF_tO2lZucTeWPH1xtfE_foo3VE1DALMHvsaIeFQNinsBBMzp5grbd8hUX0_YzZe6_OJsjGY09d7UakBGRgFSRrrQuCZopMV1ULKZKTuQ==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=4882898698&itemId=8865360607&vendorItemId=76152061617&traceid=V0-153-aab4e1886b533601&requestid=20261220081502822002014265&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/anmKgm0RlfERAokBaoTFaZ7mNPadE9wlZBfpvDKZW6MeQV-220DP8deYP6N_WHe4E_zvigmp-yRWPe-BJ8krFd8ruJ1Q4u277ZXUClJKdHiPckNuxc7s6zWvM263cgauyp_Ekln6rKXtnm_B1XcyiBDToO7HS2jcYg1-3CVV7X3RrbPGn3CKwpYWlRPT0hHBTnrrRTDjS-uqrS2l_e-LNftjq_Of7XRAN8ER6SPtI9e9MYOiwuGi8oZcbLvDWNiOErGuIs0kHGPMm8f0r4uPWf4olZXs19GpugkUyDgGbzxR8-TJYUSVv_KK9H1LxoSuoyNFcYGrriJZI2brX9TYvacfV9vKQG3DbG0sNlHbwXNX5ZvmIzU75tB4-5gpjhxrTUyWDbaoCVhI1r6S2LymC0ASjN9-YJ0GOfO_rA_h6G7QbRQjG4SdqL76cGaI4MOnluuDu2wZKEvSxALPT85K5paC0YR54Kci8HdgsHaUe1Eg4k1S2m7AwPX-tlHHcyoPuT-ADS0L8CRYK5hLhjm4kQMd9FH_ZlESffONcw8=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=4882898698&itemId=8865360607&vendorItemId=76152061617&traceid=V0-153-aab4e1886b533601&requestid=20261221081606964104601356&token=31850C%7CMIXED&pt=0&slot=1",
       "productId": "4882898698",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "blender",
@@ -710,10 +710,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/pvl_zzflqs7CH__-phCB1QK-FGscthZQoI3KYV4A8ZWYZIvA_ikxQ0G4tzV4ueBan5Df_y_W3Xl2brwfEkE4L4auJzN3Ju9Wj1c6x6-EILE8rBSPTf7jCCKugdAite438E9fRJPmheDK6oYxHtqiY1S-wPcIQ0YD55_yM8kaFhrwsJgCOy-JpbcGRa6-4rU5DGnuaYfP7sMUml-dlKrcWykQ_B4HmD3EVaQ-3IRs_szdTXwldmEW6Gp0bdijhnbdxecyHSFyjSUljHS8-9kQ6EoeXnfT6e3fqEnVeYFO0hhkkZYBIpWQjYJ0ZfaiA7AgXo1YC8cudbFYsUb2mDOoXQLwGzCavEDELCQN5wTn_AfzgnsLuBVTk-JAEZVGd5vlYOiw6ARMQY0qRM88qc2XaLYMB0NQq2iLH8mpe7Xf-GYX7-9uwDclQsIcleQTz3HQApwvb8FynW4XeLywmhsh_qEuUxqI9j-5bCu0oCnPF_oqwGtHDYZxyWw2mNZBlYS988JRVqwVKUxkoNVOdq5py1My47lFIDB2Gs3YRBWVIN3jXg==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9705864944&itemId=29037045968&vendorItemId=95964427760&traceid=V0-153-5512942db0078cdc&clickBeacon=060e2340-fc02-11f1-b292-dcefe251db78%7E3&requestid=20261220081504667108261291&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/XVwWXBqzWh2ZFM-VXYm-X65VAi92VxFf_Zz07AMqAwWl3C_b-bECcDWNHepEEiTRjsH1md8SJbTNArkCISApmVWnK_FB7upfQZkk4wkDQEg5k90yuK4o-RUoyg1vNzJVNpvCIkLOkfA9YFVUPE_IZY5eiBRvCt-dNdD-Ni3vdAXJ1bCuwCjkIAXeYRcI7dMyQGm5V2qZpBnUWuTbAXJlxW0HrFqSAQFteQUjqsdF_Co-rdOKxDeTbGpMqxYO5phU9FCsROVy3Z2tGCbjUNFIDMXEhsY5dCPIZx0gzXFIvjLTVHEW3WxyiO_ZzisGweOhfayHhdVQPlWi8w6eX3LgFJMyT8VlOwvcOPYnI1Kohz8hNyMycvo6g-69h5bSgCP3LMQa_Mrkrphnn6uCWiVUqsLjeaPloCWkpXZFh2botyYy_yA-NIXbZKGhMhiZ-gAVzZ-DNtjm87Wl41db6R0VegquUKO3v7DfXxZ_kTDRiJ2OWJM1DhJXvgvdtsa1E_9COZaQAH7H73MdUJTB5mghTpyco6y4MRv7myX9oryNp_a_",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9705864944&itemId=29037045968&vendorItemId=95964427760&traceid=V0-153-5512942db0078cdc&clickBeacon=56ccf7b0-fccb-11f1-8156-92be2c029025%7E3&requestid=20261221081608971104602103&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "9705864944",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "electric-blanket",
@@ -728,10 +728,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/oEXvqMMZqPQsOX7FoPF3Iy8N74t2YV7_X5t0ZgERGYsmJ4sAGW6cDOQBwTcq1qKW7I2sl9n82oFUt0l9WjovtdOpWHtjTtirQBxgqVpB5SlCcErGPf8koQFVHDcJgXkmSLhcDVCv1cNgHUMXQO7FDlIt7zY9Wtv9nM5I4MGHAYHq6EGjEXJ8sZui7UUBSQkYFJJVbRgZGSG7wkvDxZhM8GLdykjHTl0hj3GXWP6yHbua1PA9Q18CgUKW3nHFFZK1kq_HfrkQi2EFLaWcls3UFggnmnz0ZJelTLeCrzPsX7yUcnQGfLr30aNiRr7wno99B5TrIO8MHXDoe4DilxR4mnI_OO4Ho_5Y_YzBPnEzEyiIrOSPxTM7X9AsDLOANo9CZPa0ahluG51tvENGMSQnfwIyxvjSpRNJ5kQMvet2A45X3vnO2oZVredgHXtgkDT4EGEKDpdneLrk-Xj1CMf31re3pZSzPIS54_use8a2vaJuQ7ujqnvRAkuwc1ZZeSLJv-2ckDSk3W5-8zwSgLqBxSteUVx1TxDBXkkIcZmL7DLDlMCR-slyUI9YkBiFNlWg-Sfp2YOS976u01b3oyUyitgJDWENBPZ0xw==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9150828084&itemId=23742803694&vendorItemId=70964612078&traceid=V0-153-f97adfce32a80899&requestid=20261220081506686175916349&token=31850C%7CMIXED&pt=0&slot=6",
+      "image": "https://ads-partners.coupang.com/image1/8_j4O0YlEF-QRH_X8zWad3RaQeChoNifKXnaxkq0jPzypAJbAtT0p2yrV40U5Hh03Fws2qPSFEfzd1wLM32R6QjWgkZf7NZ1riQR0mMPZRO5pR6TYaiONdCa9g6exKs7XWEv_F1GtTBcFLiEozpG9DKRBEN3UholosYS2k8CmDNSYQEkTUQfjCRukxNHAFdri9z4pLcdEM6HDTEh_kMZRAl0Sx654qJnuXjHrB6fWSySUSiOd-hgAkW6keWH5F-fJ3dEw7yTGBgD0x1OR3yH73g9wZzmiIKXytCFVP-aScXI7bfjETnGWisvEuCodFf9IGVFBOgbYiS7z0TiSdsTC4ikOonF1NMOWdke2sGFob7YL379CqpzeEKWFp8pnMqAEmw-5dR3UKXQm-sYa6fEdWffHH1WNvd1K44tfb90zfPcqPuOoH8hWfg36hQC0WMhaJ1JG04o6WZX8NFGR78akAcGvan9t3KfaHxRsjzstUKViyIWdm0O2PxV58POHcDfo6D8OvFuHeoiNbsAi1Fd4JnlKRYVn5HStApWYJ5R2Nb7jTzOIq7pOBFOyKZ01sJHKS6Pf69ptnvXO7ST0ml-bCCylExHzJdf",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9150828084&itemId=23742803694&vendorItemId=70964612078&traceid=V0-153-f97adfce32a80899&requestid=20261221081610919109311288&token=31850C%7CMIXED&pt=0&slot=6",
       "productId": "9150828084",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "dehumidifier",
@@ -746,10 +746,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/gEcP2KIJazla1c0sgMK-8ex69ljSymPr9NlnEPhdNRHuXBvS74gsrttKdbYxZ5xkFduBfk-YNKL1ymP-X3lVNGnvPlIpwrVvHmreYnAHBh1mLrvcpJ_PnVQ7FgD6_hJXrkeH5u4-Z5_cD1xXCibSkCAE9L9Oilp5A3UDhYfdCmjtU97ecO9L7Uj5Tovm7vVnQm-DMrDR6drXMqgaAx5k9LsmWpacQzhfH_is7qOtiTlfYxEXWk_aD4mD4FRGtObq4-ui61ITuJbbTNNniLNd0vR7ZPh5WUfj74-ifo1kgZG7Ol-VOoHHYVz2AJY1NZpyR6dFpQoFaikOlvBwadKSqZHaE_cWmihNP4Y_XTGfh0l5HoAoIPjqe7T-KNzQu5IhrmLL9BnJgOa96FJoQY7r9yGAxRYHqFMtkokzfCEkQJIa3NUvAftulUkqGuumEbz_FqbamKczEgX-7qdj090soGEYnoprlyLEl9FuU-TKQGwtDN9lligfkk_I1c9YDBTZGS5hsbVupwWxZtxL8IU7NRSSBsFeMnL57v0pKbCU4PPO9g==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9842824970&itemId=29483493548&vendorItemId=96391566894&traceid=V0-153-df4a4354b720889e&clickBeacon=085e2dc0-fc02-11f1-a0b3-b6592bb57a5e%7E3&requestid=20261220081508520134186784&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/9aQzSPMB-jVCESsN9SMfQy8UEHOZLoLSSIbrYcM4rfWwVrDaa437hFlv-C4Tu-nIKK8ixf3JBnNl-IciZhj79rlhs8l8sHFIlSU8hn2MyolwbaAa6K9i3S2OR1OscsqtR4DMACcHAlhZJY57l1t8ZxHxAneuFiiuag2_U0fvpaNSlHFfCPP5_LCn-I1zFP9lY3M2BWhC4BnJRcuktT4JX9DEAH6b4G4VHIpaF32mutaGoU_ATEC95LYZXsyE4sn_wYBMPWpzAmfA3BWZsXGjRZSAiam5E1ClzYVlXdl67CgZtwkn_QwQQmWATxFm2aS3aMXXLujROYn8R25jz8otUb8-OBDEJD_tj91cX27OF3_lEuxQ23pqUA4OFaW-jGaVXhionaNbEf23XrPcI7gr-PtWHpMPsDrVJsf2OA093Hk7JXyzhMQYZ9ZHwVXxFebH8mqIRup7pjdStd0dgzHpkMuo8ho4TMglYm39t3wWi4F6BW9LxNjRNBTUilFOy46KfmZFSVXqrdxhQb7DjlO4T48kRlOKVbrD9pW0y3lHdY8QUA==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9842824970&itemId=29483493548&vendorItemId=96391566894&traceid=V0-153-df4a4354b720889e&clickBeacon=593b1180-fccb-11f1-b4ef-623d6b05f3a4%7E3&requestid=20261221081613043164733085&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "9842824970",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "air-filter",
@@ -757,17 +757,17 @@
       "label": "공기청정기 필터",
       "note": "소모품 교체",
       "keyword": "공기청정기 필터",
-      "name": "상상그램 삼성 공기청정기 호환용 필터",
-      "price": 15500,
-      "prevPrice": 15500,
+      "name": "호환 LG 공기청정기 퓨리케어 360 필터 2개 세트 AS171DWFC AS280DWFC AS281DWFC AS180DWFC AS301DWF, 1세트, 온리헤파 2개",
+      "price": 29500,
+      "prevPrice": 29500,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/KGiLGY7FJ9KtiHgaKD_M7h6boSaVv_XdHSm7iEH1_IH_1Utu_SkzXITujkJ5G55vnlxkr90FUqnqeUFYjro6KzB-3Z5gdWA9mBqU-v1ui7K6z1oXS5XQGuqPr32gPCNeHa58848OXqPNRKRu40qnvHU1k65zhSi0uN5g8wqGco_bksJXXBcPJzfh9NaMU9g-DPmbndyoeGimUftxsoBYtuInWiimehfce_TepRlBRM5fxqzVRsLhAkoHdq61zhSgsoBCZMumQhnt4asfxptm1plcRtSLgcmWUAg16otL0psDBi2g0M6afSYLp3PQ7bmngD5q7CxWQym1ztx9yXwUKAHyC9mFL79fFckHYenbjir53nDOt5N7VQ-0j_7CIPARrKRCzUF5FS4L72Z7dNzMo4AG0XvkmddgElPayScAkqsyymuzj0rdxPSOTQY9hUV1QFDAAtM3tOdDJPb8XYrz05FKIYsqN0f28RmuxMtNPNXYCFoWcKs-parA31jsSrggPjiXNkkhaRFy6AyQloSQzG7-Elk8cxOIUdqULaRbyzHSor9GBqx3Sy_xbHAiLHLiq4NwHEq4RABxjj_FM0qPFW6RVww-3cM6bGbKMGUTIN6FWF3Iuwc83CU=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=5854955293&itemId=18123073475&vendorItemId=70559461726&traceid=V0-153-de5683fbbd36fff8&requestid=20261220081510444161268373&token=31850C%7CMIXED&pt=0&slot=1",
-      "productId": "5854955293",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/Wp92KgcCqfSajxZ8WuNSkvYwcY-63y0Gv7KSpOUdo9OXjp_TaXKg5j2SCqauHrj66OQpRrUZOj4qIfhSiNIl4YiN4-b0nwh6PWaeJbz3nCGKO5BZnvpEMiCQdjKKx1j6mgWFXPB2s-4aq4JQJLeDnlt2qOu3XMhvmze4SDAVIxzrh8-1Agqvxv7q1Dq6l4sM8O8gwEicjdfdaIdJ5sacwEfujfCei0BkqcRYsoDfy9G_WCi8IANNDVRs8_JYCguvUrQAmw6vb-fvjPr5msjp7yrYSSzyfRHi9SVpwS1cZN1oW7mh2-s_BYNfegTJd1hn_jcax5FIav1qLkypy81NgcyPGHbKbIj_GKPk0NKUZjXYf4h8gs_YqgrQIbJ-u5cZXmke1nd7nR6E0OZEWJWc-KtmTOTp-S6AxZkhF-j-DAxBsGSxdcIprk3xvgDHMt60HB5aQCk1i_CsUlumupRhMAuZCZ3I9pelHVcSUk43nukow1J0Aeo4dDctkw-gfJAaSzjAAZqt8lumxwJE8c1TRh38H4cQ-RJWz7GAO-1tmcEr6pw=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8663367753&itemId=25144250804&vendorItemId=92143125061&traceid=V0-153-1fcbc59a0802b68a&clickBeacon=5a564580-fccb-11f1-b64e-7837fd5ab4a4%7E3&requestid=20261221081614894030746631&token=31850C%7CMIXED&pt=1&slot=1",
+      "productId": "8663367753",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "air-fryer",
@@ -782,10 +782,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/zfnt6UjfSFzDz0YgzWs-yXJp2PsHFt-SJIUmnXoNd_9SAxoOPG3iXzTShc_5YjFoLKHsABenHPptzyE3BKbD3-4ZPULMj9arNr9ZOxkeVaIG-lijRY-RFeW_JJpnVtYx6Csw9n_Ls27WZw7yUtZeXnAKrzy7tmwyDqpdQHw-gZOQJN_Kr-a0uaXUUe5Rk_xPv1If1Q7810XbC1L8eFjD0PC0SIvBJZeP1k1_FLAxVa_Ml-yc6WYL2iNbwWPDSGL8xUcp6nfBZdZs_gy9Q-iRXzIxk79M5F5bPyibXbRSnnlBwXYFgxuepCsgTuFTgsU0u3RWd2y-JWZsuD_1l__pgDfgO2jcYdRCnleHgK5Dq-GobQDMqDxBqrDzErR2pJi49ykjOt2TrJQQ3kzSLEKTeC33m7zcAWtz87vIO-ACEg5-42nX1wV1VZ1Jx3_m58nkaUuMIf4Jg4h4qfKG__0_ooe4GfyDp_7VmGtnBZq6_0fqpe8MKRae44bTHrHRSTpw-y8_bCX1Jh5LWSX8xfyIHcGklU6kMSOX6UoLyjcLfz2DD8k=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8653399396&itemId=25121650346&vendorItemId=96065971511&traceid=V0-153-a0403b4b1a28219f&clickBeacon=0aa9f280-fc02-11f1-9725-5ff7f722507d%7E3&requestid=20261220081512373083811063&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/NVin_hgiPGRDdMfTNWZFSl-QEXzw31g-ztV9xzOa8EoFaosRev8vxM7zNZYhoej-vumYs3q_QTGODgT7WWU-MJhdk5bFz9RP-95mdvxfeHVFsfJRYjkUBJ8Zinzi6gWMBNbCq28U7RhfAKOzdhqeQP-lgvdeWicwyTmLipFn4MD9I6PqXAsrQgdN8oTFkf4pmbEEj8gkEVZaI689Bswy31OQuT-6OfC0nOOlhMWEZlN-ANJq9sP5qyBle5ZBdIYCkV9hiTDOarOPE5-yNqGlallBX01JDW_gSkW0hTfCgatkQx6XDHSBaK7AH59PwP1Y6Wv24pf7QYMYP3hVM0zd0d6-zETguLLQHaIpYLisgIJeCApf7KJJs0w-X941P5LY4Z1XQVpJfQL3U6Dg8kZh09zSHVUSSSe4YqZvBuKNKVaMdmIJYQgBNTf47bLhHJSeLIvDltbwY6yG_z7bfEp3lUGoEtrzObl72Oh0bpx2hJBXQlTr5ND4x5D2mHiRPzEtuBx3j9TmYhknLoBdOTWKVLQPzHCwjEA-Yff_eBvb8UWJ2Q==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8653399396&itemId=25121650346&vendorItemId=96065971511&traceid=V0-153-a0403b4b1a28219f&clickBeacon=5b8612f0-fccb-11f1-8d24-3e71a5a46304%7E3&requestid=20261221081616854140585294&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "8653399396",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "electric-toothbrush",
@@ -800,10 +800,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/RtKZNS5-C390gvDdRkEx0VtZmrqqfdLB1dHIz1mO-p8TFgRJ_rVuNnWfuKSL6vO0C6gnQrBjQ6_00YFPT4WZa1TU55LZpXiOId7IDy8QzEG2Y3p-53HolVHjPUZVgGRrMuk1cxDWWJfHOOmxHbjpIDQXYrXhHDRxUuACxhVc4VAFXy6Eh03ZVz3xjBkRnbmmIdS7AU0ONppuQsBHozoZAF1CkcT5PXbaNde2lhGQLvjPNPmsYP9c1NrEOlXvOT81hrjKQhV4kdxvX2vUFjM5Cwjkur9dsauEPbOaWtHRoU3xZQQgmfK8QVtwPmhrtFwLA90niRjIGISqOn6pxQtDaVOKOfGTNbOiShUCtlVSke-20F1WiDiWEDKGL6zKpcyptmcA8rw8pjeryxMPW5Cg1l9xbVBI0VqIvxeeKQtj-Hl7SvVsE5T8nSgZlK9I_FrTmopFdxjwhe04JGZ7j4FBsDeKEHMaRs_ZTO3UsnjQle2iE2jfHiRFSHQN4f78SwWB2XGQ1etZW_YLlK3AvLExKGgEGGBePCiOLmZT_w-Htp8VrKPs94-KhwADI_L0",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8549496709&itemId=17990327512&vendorItemId=85146911087&traceid=V0-153-1fe45ed52cdc2901&requestid=20261220081514221124109411&token=31850C%7CMIXED&pt=0&slot=6",
+      "image": "https://ads-partners.coupang.com/image1/_IrMx1FJk2g5v3KV_IkAi67M_0w2VpTF9dNBA2ZOCrj8oDqQmcgOISUqGZ1XkOWQ9KMgUg9-gioIK_RkZhfRQU4CGF6E3J--mMeGDOiERXDkZUIQc2s8R6n68AXZr4MY8H-atjvBKP2QEyTZJP1za9R_uASFOeVs_Ht6d_l0evy93a3WETNQJ0FIYL-ZYwXRObGsn8fjkspHnRsIwhgjerQPQ_n5cKh8uypni3Hk5TdP18bfnjOv2ZVpEMiAYTf_LjYHBXkEoi7Bf5R0dcUp9vm5EqCzQAfLTOcCYFcz_UZMomNs7Fi2x3bjH92HiVDx-cWEiyvNnrfUDg5Ins-H0iBLuIEuLJ6MhFgiCDfPpWhgJ--y8yhLB4Tn36usKP14xUJD7mkBPMRwityPbt9jWhaCUdPiShNlidqPAcbDq5UT8vgndYA5hPwMMJjZksHD-6woXNtyjuru5xVa4eV-Kp_KvMaOSYOYK2ydDLABWGTpTg8h4DJ96Z8QP3VRYt7QzTE3-Utgv-_2kBvxCTuGz7M_iG_NIkuos6HTYjdhtyjM1Vvaj9tF1qAoQcE=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8549496709&itemId=17990327512&vendorItemId=85146911087&traceid=V0-153-1fe45ed52cdc2901&requestid=20261221081618771104605449&token=31850C%7CMIXED&pt=0&slot=6",
       "productId": "8549496709",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "frying-pan",
@@ -818,10 +818,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/jhIZ7ZRQcDamXze_jvRlOU7r0X6y2G1N-mZPQifuCANAb8ZOuZVOi6wLtdrwN732i8gGymR2XfZ8NqrxFW7jpyQYCQFxl3Uo-5J-EI_fFxZcTZQdBcpl1MgG___rw-Dh_NXo-Hh5hBndDd0zB1i3AvsW2cN42_AJ3M5IBXXHPgNnpd53_486mjjKb2ODNe05xyR8evrnmJTzW5oe7yG_u4EdmBdeT6-WQt4FgmdRs_QCTRy87JBxQlkfnenVm4l9WvJZUlDFGq2wScaIn2U0MknzEKjpLtmyofvA5NyUyGHGMYTIm-u2AUeYY_dEKFDc5iMt5qPvuF3E5nsYXdNEiwSFNqk_YIu5UgL8pCG66027xL_GdAgkWx0LMgGB4NovOlgqHTOqRvccJuqG3bxCZLgOHNP3-I5x_Ug3RbpuYF4VXK5JTXQBcRjODYpFF6_zYWXWvgJXYk4FsaKJa9IVRcQjPuRbUdPdhhRIn9FsP363iSC_bNN7rHJySkaR0t-0l2LGhwbQIf2-t-8ovW2SoVamsXF02tEATtQ6-pHNt0DR",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9556066438&itemId=28514524029&vendorItemId=95463040246&traceid=V0-153-91c1a4f1ba9896b2&clickBeacon=0ce75f60-fc02-11f1-8815-d6d92710ca39%7E3&requestid=20261220081516093277706644&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/v5j6Vwm5Z0iw-VQ6vwCMo3SiWjxEjiEKjOHKiIiS_5D3MsJAb553NBedQ9QfqL74_n3WscvKoebXoA-S5Nh5jg_q9EZaBEuFynfVYVI9m7JwwBBtneUe_Ca9OxiCsx5wOZ8VQE7EjMbr9dVOAEaQLU_JC3HhWKNCG8PjRrQRKF7_fLLsdPEzU0VFmFeBnLuf91ChdgI26G861-aVs_si1aBB6-mu9eucDEfAz_xqIMgRv2BQH65uBXbvxJZ5mqq2oZPna4ZgM3oI_l_1FrBGyhF9ojzZAFC-s9N9_WH6trDE3TvS0mliHfyHoepr8T4dthSxBBe1Fg-ulowQWogTjg9mmw60nQ3kdHBl8vTxhVvQEwFXGinA3ni1gHj0q54sz7Ifkl8GyKfh5PsShej7TNJ8F5OcA6XsKY3PaAbjbW-ViAHHRgxqvEaYA3weyPcMWQWSuDQbWZbeQvyez-KWMsAUU2GyRKYdfYMUF60tn8mDIY9Te2sGXpBXJ2aW_foatzOaOCEws7ahDc7zSMEpbHwrCcH6PgdsZzboGhX4rjlN2Q==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9556066438&itemId=28514524029&vendorItemId=95463040246&traceid=V0-153-91c1a4f1ba9896b2&clickBeacon=5dc50670-fccb-11f1-8b14-668302114608%7E3&requestid=20261221081620650005144149&token=31850C%7CMIXED&pt=1&slot=2",
       "productId": "9556066438",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "pot",
@@ -836,10 +836,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/FnYgg8Wsj7gtsvEDFr_rfk8TqG7k9R4MlJoqs9tvLCW6gmP0yycpLPmIzAIEin3e8gfKUxTEUyo0dry8nHs566Mh0R1gTXpmZeo1wGMJfNvP5wrwmdUP-SPc9HTokvOMGc77poab7E_UMUFmnAg-Mj210yjl1ShSfR10XsR_yO7Evv1H2gb7EziMCm5ym_5eVEhvITMA36J0FNhOIihXKMnWDOqOOWbhricUhZbTBenjZyMmWicDNvtnny1BYhFr53w4S-IK1PPwQ1e5neE2H6T-GH3ngcrXq1yJha3vsVmd4hccVDdpkcCaVE0aczttdHqx_h8Lh4m0VWhtjyuOq04otvkIWXausZs2LNrHBFBFDn9zR83Ist9j45g6XQK0H3HRu1ibTyrkt16adZ1gI5HDLetPhD7EOKwfjEnLhphLNpC8rWycL8W64Rm_J_kMLgtQoGUzUbww_zqiHhXbWNp1rbojrPw7e94FXxyNf_H4_RDd1y7Oaa4ZTnb0p5bxltIJm-BPpVLzV3jtEUrgm2IDbCrmfUmA1rNa18IET_gknNg=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8202208763&itemId=23516653881&vendorItemId=94042794473&traceid=V0-153-85c5315a24af0c21&clickBeacon=0e04b640-fc02-11f1-af1a-555c122ccf12%7E3&requestid=20261220081518021240113118&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/gcRCqHSZt-92DLXsgVKjTuJgkWawgI54ZV8S5gvDfMw3gyElao6iUZk32WCGA8o10TzSr66727GTVcAej7r_IWu4Baut7tw9lNqNLd0QhEE0vRmC2A5CwU93_jb2exwBz_sVVo_Admdpu6uPocluMAxdDNw2f4J0gGE1INSWbFE9XEv42klHOgpWoi7Dq6mq60uk8EPZBgI3GaQrj8_GdFu9pzgbxEGP8H35w3LrtK_jK5F2_EhsF-m8VcNbaciB9TJOB95wbxcX_4sZsquGLLD-rTzZA1IooMUYhgIF8CBJ383MePm14PyS6cjJJ-YPB7J9ZwdPvBIRuPZUxDlScQZaMve3gvmJAS5O3ACqjj2rII2OklxYXOa31SwpJsspMIA9KLdo0KeZbbehiQeGpLmwCGH1yljgsXwA4TwB0yNhyAmvpIbt_xRTLDfEhD9-HWcUZGFxcUgtnAtUHGEHHyuE7IPuWhYaTloBSxBSuBsgX7qLjoTFsHQ7zo05dUbHsMjVbl2cXKbv_JUUeTTe0z4r9WU645cvy3kvyv68-IVM",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8202208763&itemId=23516653881&vendorItemId=94042794473&traceid=V0-153-85c5315a24af0c21&clickBeacon=5eea4c90-fccb-11f1-861d-4b25a811a9d3%7E3&requestid=20261221081622587119984803&token=31850C%7CMIXED&pt=1&slot=2",
       "productId": "8202208763",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "locknlock",
@@ -854,10 +854,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/VfDVi_4lKjLJ7lihVYW_hoBxeHpHugF3Csws4o1TPlgFH9roBAISz-Yx8H5StVQE9KTFh28AyQ6XTJsiN2LchWJBY0w1xtl0ltkMLixKl8VfHsKIV_a2hN33dHqusg1GdzHXJQS4ZB0Th0ouhXD9qzvQLbvaFUlkZNX_V7UtaE5AyNT8kqXVVvkgKr4-1vaeFyDRI2ChqPany-61Mm6kXWwdABcTs2IdB4c5gDZHfdnBuY2XleBnixJ7srrpipLt32OuKXjNtK8uxBX9410gAElBvw5k_rRQP9uTJVE4gfv0wxm2SpphK2FF0j80lXjUgQECp-XgS_hTHua_xxx9vVKo8J1OMdKsBcihwDCc9s31CS3NIqRg_0xGr_5IEvg8wuLn0eIf5-ZZfGL8f54kDFGoheaX1XDTB3XxNebmtMvN9-byPsE_L6kGkYe2E7J3n6Chj53CPHv7wCSiryd3jCOkF0LMuUTuXlRoIoTVMUJTangGNqNF7y8eDv1QKLG3KjJqVukicuBCPE132CTHvIv79im4_9tfxeGCgA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8631363798&itemId=22729563023&vendorItemId=4868491712&traceid=V0-153-720188b1908e023c&requestid=20261220081519861002010096&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/t-uIqdH1iQWCD_f3t8i_Xoel4O3ozZfT0SIlRfqdlkyvW-yd7b4pGxvA4EQbknzgbT5vdcvAx-Mes916bMt3s2a-pQnH---IdrhOOzUOxAfni3Imie7riskSSBisHkzq-t_Ep3zyYnf4run7QKlxV_ze_jawjGSTY0kbWjxhL4lJa6HE5mU73AhKEP9htcZ349EGHuKDSqVquT7zwvhzYIqf6fK0lbvfdIfeLkfQe6CxSM1nxGhOZ12WOmYRaJr4b1eAymC3XcvHXCUpARCwHUtjW6DyIrzAtwjpLJ6s8Qmpor_0Mlcp7FcU9by1CfKD3dp5lY3H2A6Hs5n949l_Grtc_Tbi1bVb6p9DiFB-8x8HuVN6DrYNkrunkiHpT4HMPZ2o2VMKNPq5_ttC6D2eTj60FxOlMgdJYSKz38X-XhTtVEkJpcD-8wCkRRP-JGR_JoqL9ss_xZIirG93C_oX2etooL7rhMaSJe1tuEGjd4JwIWiZdR3oRBP-M4gMYhxjJxUikRGPDBG_qt4wwvd9l1F5DiPBa1zw1Ya6cA==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8631363798&itemId=22729563023&vendorItemId=4868491712&traceid=V0-153-720188b1908e023c&requestid=20261221081624489084339455&token=31850C%7CMIXED&pt=0&slot=6",
       "productId": "8631363798",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "airfryer-paper",
@@ -872,10 +872,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/6SsNsxopkZIDHMfp6XYu2W8wp5IGeBr2lpfsj8fUxhpnCqwqmlbY1aKriaQ-zmmTT2zIInhh_RryKPuCwa8oKhvZ7jZTM3r2U9JFHAENoYoZPRyHcVRzqZsAFerpF7rY9LQUVwAwHADsnxtHoaM23kBEWEUAf4e7H4n-UP0-2gLAmJE9GMQzTwjy9xkIk14hMDncEqEwQQLTv79su5JHPmV_AZFMY64CDg-MOYBZeVhnjJoYcsd4GxbwdsF3qULzYB5Z_268Kjc3nTAbji41YF3SZhHTpl2nvHvp3Ss5utIxFQ9S8HKOQsyi3Z07iscf9x_ZM_iryKJhEQH5V42TKuGeuMVMpHd8EPFdhJl4seJnMaXuQxYJDTZo39eVATNDKedRM0zSbyRLdPn6xqPNN0-CoCKuM6KVtl23hR5ECMBmXfXro9fx1Jj04Vd9dzTpzb_-04LDbdi50wzqN7Lo7Ryg7SkiwtrWCgYKWvbndUWZ8nwvn9jAGkB4GNP0r6mXNTCXXMRlMc_v32hG4HIRZ84=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9472572477&itemId=29571974684&vendorItemId=95150240565&traceid=V0-153-751b67ae5e7c1fb5&clickBeacon=10400040-fc02-11f1-b8e7-58d3c75719f9%7E3&requestid=20261220081521733124102011&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/aBgwQqiSpg_IKZ-yaJfpDWdmmUpwE1V8rD0-lt5mpY8SnV8eOqklELbbVGskm7HIePeWgRC7b7td8d84JMkBmGdPmIKw4-N55EIdVgpsvMatm3a_tJ8CSd6p0c7dRasr7giIfC3-_xtElOr79b2RS_FH6Zb52XsR_L_ByeFIgZ0_lvGdC6SA8UZkOtUsh6jK8TqWN60WM_dxTkqQJhb4ZVt9rW72TdpRJT2qs77zUukixY__iFnoLPo_88k5T6XmJRwHYcpnQIPZa5Nm1xIXHnbs9xUgeXKEHtuVf9pXNXKznLcJESxlwb94lVd7W3vzjXCG80c5nDr0wN88p6z7cRgNO6VSFHFiI7xqJYguIZ-6_xIkBqSXDJXeG7LfHk9Jxt7bjxtUvfV5EEZ0rkHzfkMdWyUjIwCMmioyKJcYdrN8MTnp3arFpktCKl7s0vVomX2O10usq23LOC6KU0zc1Ty1npqegtP9LEnM9yVrDMfgf15v_5yJw7YVrKuE7RmAphGSmfequ5p1rxYjHN6VhdI=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9472572477&itemId=29571974684&vendorItemId=95150240565&traceid=V0-153-751b67ae5e7c1fb5&clickBeacon=613240c0-fccb-11f1-af1e-8d5b16531db2%7E3&requestid=20261221081626410156580881&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "9472572477",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "nitrile-gloves",
@@ -883,17 +883,17 @@
       "label": "니트릴 장갑",
       "note": "설거지·요리",
       "keyword": "니트릴 장갑",
-      "name": "브릭글로 스탠다드 니트릴장갑 100p, 화이트, M, 6개",
-      "price": 57300,
+      "name": "브릭글로 스탠다드 니트릴장갑 100p, 블랙, M, 20개",
+      "price": 178000,
       "prevPrice": 57300,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/M8JuQnVRyeHrs7k_M4bgaT4G-o6ebhtRUhhiHaSvz5IaH4HX1l4WG_61IONLreOh6qAMSBrpn9YnGDh2GzWz9PSjnGKAtn3dpCgIGiY8Zp2ESWIQs8yrv1q_UrJFY5ZWalE0wLYpdCL8M2jM8k957oZLu0H_JmoHXNp17Beu7i20aze1f8Y5gMLm_mYS8M6HM7g6UjL1OZP7U8mnC5Fyok8Hud_9RLpFvwianQiRBxRTd-X_eOfhQM3z7be3v5LL0rmSg07npcGe-ssyv4NSLs9J8wpt3w4liU2tiCnDO_mG5eqIjvZzqTfu4woVoYBplIsJJMEwR_7dJ_ekDeP443Bmv6wx0u8kOd3wlQhFzZrVtMJNqOzltdgRzmd5ZGYSLvQx0TF3-jlLMsh6-S9QT-_d2uSRcGHHKWF-32h8fV8j4sghEFWpgB6AODanzejNbO6qJ4BwmqYpKl3ZgaVw4pJwdGCbN7CxRwQv0Z_w3xupzzsWcAuVUZClmxeWtWX8VZaqrDc7DVvnOYMu43aEsDY=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8008544893&itemId=19850412609&vendorItemId=86951621821&traceid=V0-153-672747f772f197d0&clickBeacon=1159ada0-fc02-11f1-a437-04b95b31d5d4%7E3&requestid=20261220081523614108268035&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/X5h0c2Jmfp4UG7CYX3kz6INleNAb2TuiOrBkjsELwcGxNXKdMDcBcTU4gT7Dxa0Xf-7SMC8poIhtUBEvwltjTTX_TyGgUixbhfIkWdiYmzJWdCgacYyKpTufrkspPFkQXTmrfR5wr3kPTbKYYPoj1Voz9S2cvPMkXJtuE75mmeV1I7SKEA8MhOw4GlhZHuHDuwu_PEdlp6WlKUOIL00qAlW-uqc0XZTbDfdAitEKHvLoQQaPlfF0EtSZwLYwX_W7GrwXw8suERgsrKBB-Nx-LVu1RMHlFPFjts4CrwcCsFSKY2vOCJ7lO846nriTSob0rMBurb1b1PJk_2CPxChIsJ-N6FMvyG1ba_nd4NIBrjanhrUp0NmhIXwYSWG3WQuGPvvYGkKf1bkDpTj04FzRUVo7M9K8CNYLsjL7haqgd_UDsmQB4DOTorlrKmx1jsKaR8DEZeEVHmgsQ1FbwFrCs80img-tc5MC7dQXLsV3-yk6zu4V3b1TOnJ0XSNyTAzhBA8NopN5z5a4eQtHjw78a7psAxRI",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8008544893&itemId=29197341222&vendorItemId=96118380557&traceid=V0-153-672747f772f197d0&clickBeacon=625711b0-fccb-11f1-b442-604310c845af%7E3&requestid=20261221081628336119986920&token=31850C%7CMIXED&pt=1&slot=2",
       "productId": "8008544893",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "scrubber",
@@ -908,10 +908,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/aOP3Bw4MwbcznSRzaCHTtMgL-vcDoSCElLmy80HgemE8pkSfaLMVxa7BMFZQ9rNxF_ikJYRFytJHydTNegr9cTlg3d0aKxOpZzJACf4w6MUTIOISo9HKRYPjb-s_yvt6Emxv-KHDTdEOQ04zchyDP8gScW4jm71z-6ToREe70TnCg9Qml-j9rxwWGg-u7devPHgDfH-Jpm3y4sKqwgdFyfwqdCGQ4wp-XE1JhdLzKleaZPtqwVwobYOqscakmE1sHmPCkzqtqth3DU0RRxz9Ke3XfaG7e335teIggQkL4Q6CXDFM7FXMzKvO_n98QQwv764drfq0_xKP2UQXlIq66Tytykk7Emw49BggR8YPjTVXntwJUG1YhxtOSoUNf9Ncmr8B3KDwqEbfoPwMrce6E40Q12du08v_vkQXzFUqZbbuBc7SjXilDP9uTnevg0Mz2ta7QaBWFc9UzuvyGB9fb-RP1lE8AWPuvsdc2HAcohuYg-0CHTmkIoVYsEOfE5maSwbKKHHdWIdpSPptcKbYKyQPJK1RPVs3aONWwqSo8vxSDA==",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8904788219&itemId=26006357416&vendorItemId=92988384513&traceid=V0-153-b81b0bc3574f8925&clickBeacon=127eccb0-fc02-11f1-8054-ccc7af35f72d%7E3&requestid=20261220081525533134182511&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/HE0Vu-TWwPJvAEPoHLwA3ItEtSdb7RLIUZJ8ieoaWMwiH8Ls8_9lDNBVMj0oe8aPdFFBvbja5iDcfbVhXAkImzoRlHktyjE6qsNS-8_GHcBbgDWsZ95wTGxy1UE0KNesB_bEu0fArbP3lfeJzPBqUW_BFPZszkN3L8VifyMlr4Ip_iPlepDqI6FbmaD__T3dGdJ3T7j02GLmcK4614aY_s6nAJw6uZvC5xgYH_P1yE1VM03hiciQnXM4heBtydrfl3c8wA-TtXczIxtv6F1JnEvb1jfO5yrOjznRya4WZ93xvl_Ir1tcafaJ4BHkmp3ILCMqxWmi2MCOulHLnJ6JDTjQbZOg8Hrs16EJ-JnkKpIpxEj93QmrKvLFIIEwVaztZIYpmP2HbU4JEGx3LXFsgUMVjD3HAa-xEh4gxke2Dsh1SASt0JQPRLoUHtEZ-NSyFqz06dIjXKjVXS2srJgc4M0ikGJOSLMDbeiySxDeMaRpmTbCTirm5TfBLoBWRTO2hmrON6uvP0WV2DCLoF30ng1pkrRIT4e9md2OYXHHfZxPi_QjizdkxFuaczbBHBRXeAg0XMGyn4zRxA5CufWRVlK13GhYDcp0t8vp6tUk",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8904788219&itemId=26006357416&vendorItemId=92988384513&traceid=V0-153-b81b0bc3574f8925&clickBeacon=63844710-fccb-11f1-93f8-e003056cfa38%7E3&requestid=20261221081630297198306272&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "8904788219",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "dishcloth",
@@ -926,10 +926,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/CACSaQa5Mlq26lIwCJY2pTnq9aHLXOGX-5sTw_1sKp1pJOSSdlAt85U67T1C6w6_xMs3yV0olUNlzeqFgy0mDlqM6HsNcEZOEr2ONuWYYSD8RVdQDF86WRA8FPN-gMvltNowAYo5pSxVAXDqwOXN6CtDk7ixjoEzq_q9si5H2tDorFYui7Viptyf9FdWB372VLgNjeqUkjGWB3-YVORpAmJdJxVjCLxMiboE5qBKYe56XaAfkeNqhAIZpnGspQkuB0HveOhbAPzNaFCIfuBzi63P7zg_wIZ6lyypsg8CkXWQG2LaKYGqoiwvS-c6jF-XeJLyDu1_1ebtYdeLWqp8IR9MnlmA0Ht_aWgirJ8y678l0p_2J7MwglcMWQopOnpbkgma6roQzIFJr1_h3n7lhp46VOHX7fhWBquNe6FEKY5ZwLzoxqRiylmYbMHk5V-p7M5NCNnjNQRE3ZdpekMbIAJUNLq6cv3zrrHMnVJswZsc_hxmXIAGytpQdQ57aL4SmnlFZQC2yq2jCZLKXnqh-7we1M1VRrtFPim91tvKrtwLlmda02OCYyeZNdN-5DtzVVAAzqoVAUbkKnSpaT4=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6119998271&itemId=22022842398&vendorItemId=4443281606&traceid=V0-153-665da0e10f8f6acf&clickBeacon=13a09060-fc02-11f1-825b-1cda2b212d7f%7E3&requestid=20261220081527379134183179&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/g52VfUZB8EwMP418g0V7xsr5DRq9mDJbPX6Kkfiky4TXZ5KNjyEx6p4TevAW0_zsqIrZI593qUY8Ib8ZClWSLuoKZsPbnnY3gQUVwFWe-IFtvqFb2GofBgIFN8MTZpFlI2NIG727Hmw5E8CK4I90f7pC3HzbKhPPd8fDlixOdI7ajBumg4L4jvUgJ40jIr6dVuR33v7fNxITeVSf_Ppk3SZoODuzgMaLhgUqXLBmdYqrjz9COz0yOrd4Xzq6wwqqpM0itkC0v-mclCVa-x3HKA8wpIs3DTnEpmtvtC9ew1P7HWXgFM_T-VMv5hix2CQqFGTT4qjk4v8HqvaRvGILSqe3A3AKkILF013ymzcGZtsf2RmU9tM1BVxUulV5HoNv3zII3hBHar_FEBP7k3MC3qzs7v4RUo0zfJbfLtsB06i8yoBo-KUuZiYU5GRZBinl1UnPg5S7B1HukZQ25u5_wppWHKlpPDEErtp7Hfhlo6DjryxTryGS1qzOC8f-OOT-sYGg4yYLwwkLtbWoMYOVsdtiY8yMkbvBnLEy0-sbpj7vGNypsCJu9-fP0Ftn0XHa7k2QGedVQ0lpYaYPkA==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6119998271&itemId=22022842398&vendorItemId=4443281606&traceid=V0-153-665da0e10f8f6acf&clickBeacon=649da650-fccb-11f1-bad5-8b38aaa6015d%7E3&requestid=20261221081632148309034473&token=31850C%7CMIXED&pt=1&slot=5",
       "productId": "6119998271",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "silicone-spatula",
@@ -944,10 +944,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/OcAVbet95jcfpdjJOT0qr-DX0I9SCq1-P_LObYphRzfW-nDeDACQ1Yr6f7H7dOK-wZHQhpj3QCkJQ1qmwmjoCijA8fRCpjlok5SpKTx1kjgUojAUD5gmU3nKBCvgzBiHe6y-hsXjtzsG-Z1NKIHJUvMU6ZlXnpCgW568SWa4ceM47CPB3aJaZbi3aBVbcBDCr3XxsiM3sKDzthOiakT-anszBDWY2EOtnm8Io6QeuMzB6p3nIgmt9CGp3vWVy65Jhgbcx7e6AL7FGvXNBNJoRi24UbLhERF-Aa3ZMpldeObCCnJ4-pJSp9-Nhl7iqiu6uSn82LIWO-yAtFew9E5aImDKeyCo_Kexa4JWXqKkSocvSvHEVF1EV6LJ_p1QrVSU9WCgNrz9LgkoPWkyuxz_D4CVfAackmBER-bzltTA7qPAdlB2jK2wkUfYYIgBLDV7g4yFRnFpuz2-LPLuiZ3qvVVBY89GoziBxDMnvmbyBw_xmUIpQxfOLf1BXVW6MYkoOl6gcUjp7p1U5bBvbHKyPnoY",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7330541636&itemId=18819090956&vendorItemId=85949463633&traceid=V0-153-8ebbacf2be2b49d0&clickBeacon=14beaa90-fc02-11f1-89c6-1d707e29a211%7E3&requestid=20261220081529268179181620&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/iq18Lg-i1yP8WfbxiiGSUxsv6xNpo1tYWseJDyy_dNSTeQ4MXYIvlp074B1YMDFfW72BogIXrh_bWjV1cTUmvVLYprvxBsy1GUu0w9ZP_UHb0SEPYdICIeWA5r6GXkslBvyOK3RtTRBtlcKjJnwhCO0e3RcZ_NonadOuBodWvK0vIsgQ8a1P-er6GGoTjdyVmyOQUrvf4IFIm9tXm8-IrsVx4S9Zn89lqYu2R-hA9zbvmAVIDzTWK-ULANK8NRwbZCORCTatwSed2RmaG7raNVek9XLtMuAv5zcU9SXtrKQh2ntCpAo7rL5jELJFNvs_gCM8lXorrSZ2uRlDq04WdA0IPrGe5sFq4FjIjGze1cuZULXx1ZbohUhJKOAoaLQtQtmzG4KVJZVqDvMgVkgCXhrN3QfU5jvjqDhvz1RO4eBdYoOV5D6uKAibnnzpVbueDDBb6aOoHt4YEWZLhCj_J_KdakokoH_eHButSLZzGd8V_qVhsAUcmT15AmMf_5mYZ0cNIuI075kOaJVnGn4FkNXF",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7330541636&itemId=18819090956&vendorItemId=85949463633&traceid=V0-153-8ebbacf2be2b49d0&clickBeacon=65be7fa0-fccb-11f1-aa55-0a72168a23e5%7E3&requestid=20261221081634009108265865&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "7330541636",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "cutting-board",
@@ -955,17 +955,17 @@
       "label": "도마",
       "note": "위생 도마",
       "keyword": "도마",
-      "name": "엔젤쿡 다용도 양면 스텐도마, 혼합색상, 1개",
-      "price": 19900,
-      "prevPrice": 19900,
+      "name": "ONDO 양면 스텐304 원목 나무 도마, 1개, 혼합색상",
+      "price": 58000,
+      "prevPrice": 58000,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/NM7LAidaiQtuDXAsNNWCX2F2d2kJpchNwZvWctwTC4gatzMlnt5D5T7iZJKWEPlbdDUv7ZIBgTO_ubFRb1vy2zWcydNMpHybJLY34ZnFMIaEo5dhgU2F4ajgnslFDPYXjFk72l-OfrLYxRoNXKrfIalHt_0dPjqiNq7TJ4l7N22km65F99es84BlexCNwo1wIPaTfgQuUMAcQIKIJGpTio17FtKPgWu_zM2ahjYBu-xqfYKllA6Ra92yzVTGA_BsqakjJAmGNwATcTkGytkRgjgLeTGty8dMHEeW2_VUVNcB3V4ZMqpEcOVdHhHAcS4AD8wkssjLCLTBzhA1FOoNt-QzO7eKN_66Yk5Mm_M2TVwTImV-Q36Co0-xtrT8r120VtbsFk86Pr6jS0RulEHkZVKqcvR1LOATYXlY3RRsL88bYtx_kc_HKlEXIht-9Kv6pIINi2Qv8r0wopWIqU1qf0JKNUSQPJPP6qzgJYLsy1Z30g_qQokBZzADXfUNlT4cucYsik12I0comH39yYuV__a6HH9rTkZek6SDBTJlbysT",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8096854841&itemId=22892884868&vendorItemId=91768889497&traceid=V0-153-ef65977fc48d04b9&clickBeacon=15d794a0-fc02-11f1-a2e6-528ad250515d%7E3&requestid=20261220081531148108260316&token=31850C%7CMIXED&pt=1&slot=1",
-      "productId": "8096854841",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/toAu_7luEz341CAJtgOKJm3smMmsiOHittb2IfkiYG6k-sku1q6LjlfCNB8VJSJb5AHj8aK1lEuN5hugp9eEmfP_Bytkvtb4lYp7zkhKw8pl0Br53_MNnVeipWmg9kkVtnbmtCSJ6cEu3PqvmXOtlsjmO5_aEo4b3AqWiN1Ut9C9zw0mefNmjoS8PZOmiwyK94vsnLwwx2iXswxZCeJ20Sl4MIGvUg8qLa5_KvWVj4tnk63rQ_5lnr5cXTyZefUE4dpwN4a6eygmq11p2inWidYsRqcwTTzz4BcwYGjgwo0bIYLJqJVUvSoQcNa6lwUvnW-DK04J6mWD1eRUeck_Ewi2m3ydDJcrblE0cNO0BBimmGLQHhHdtHFJV03pLiaXbLDEcRg5QuevWyCzt2bbdDvw63l8SmohE_VnpCnqG7QDhQijTduJs_LuHBJ51HHiR_gf8HCk9tsKLn1OHPXn8_eXs8gqWGI5LN2k4urIXCfX2NwJ9K4KJR95nAbmufKwspriBCCbOUXg6xHSiYx690kbRPojCiX2s_WuDoz3ky3f9A==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9693499504&itemId=28992885918&vendorItemId=95921562961&traceid=V0-153-65b73dbe2e7a077b&clickBeacon=66f94990-fccb-11f1-b3f2-1e1af7edadff%7E3&requestid=20261221081636023156584676&token=31850C%7CMIXED&pt=1&slot=1",
+      "productId": "9693499504",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "wrap",
@@ -973,17 +973,17 @@
       "label": "주방 위생랩",
       "note": "슬라이드 커팅",
       "keyword": "주방용 랩",
-      "name": "크린랩 위생랩, 100m, 1개",
-      "price": 8230,
-      "prevPrice": 8230,
+      "name": "EZn이지엔 슬라이드커팅 위생랩, 200m, 1세트",
+      "price": 11870,
+      "prevPrice": 11870,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/-BoKv5rSoTddPgrj-KPHAlVO5w1FSkJS9hAJvWdSzBl4AIqrKaErFM-L32N3BTXegAJPfCiSQQWBWg7gQjhNpB4vqfsY0DjO_TXxvf79vTC0k4lwiOtCCMQOxG336d_3Vep8aSX3ctaCHBZikixUaQ4RMYNIp92wuODTYiLxecylqu_c58tkxlQqKzkesL9cooh1laoNJP0xV_r1GoWhm81fDEwBdP4eurg4NUgIoXjrlkGVRfKr5JCw6o-dDLck5VA0B7Z40uQTqNEjqgKQjVwxMIQG8TbGhImecNVithsolSG64z-CJTDhA-LD4g_FKtDt16b3L_rU9FNqM81-jZtw0yqogfxeFw_vjtidZ959qUOsjoUeZk3xebvHKRMCzNdgi8ravYw7MxGk2z0mjKgSiLU9Em5mZikr04KrcHq-ZSRVte-p36ANTXk6LnpmExb8mhFKewoN91-1IIxtK3ORXwsRjXyIdLDiYaOOEfJtpRHBVmUJaojUS19MIQQEMosFZW0UlxpAEv5fcJGey0LFjCYLhmHToDZ_oYC4SqUzTp4OhlsreULSY7aOJ8iWn_E7VuMFcBscv_TA0cDkKVgHPK8nri10vnR9iKB7qusPAsOXX4HC",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6122427900&itemId=19573479434&vendorItemId=86681217228&traceid=V0-153-b6c4d1741f7a425d&clickBeacon=1701bcc0-fc02-11f1-b18b-446e1409e30e%7E3&requestid=20261220081533074282012487&token=31850C%7CMIXED&pt=1&slot=1",
-      "productId": "6122427900",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/16Ps2847grNmXi1y16EbDCbAcAe4f6svKDXVscLZPfFcbzbZAkQMMU75comn22mVSzYhNsXwi5VVjYOkjdlvJVQRyrJ5XEqLqZYBlZp3tCuG9i7HgIGQFOrx7-1haweZbN9amkKxDfBgie5JAC-D3iF5_rM2lip9cc0q00zztgB5yn5nA0EWdDDsvnxsU03XBi5-1RnRrJYFd39fb0_wPZt34Van3UTam5biJT5RCltipiklrPBrey-g6gBsB0Mzv8V--j2WZLsQVjxsLDI2LVINxNhkzK6p2tppOB1MLE5hkWv0CVN6DnlpdILIf_goiy8JQT2I-K0AKUln5-ffJtrzhjXZD_0wUVS8LRARMbre4ov_VZFc7hgcKfIt-6_2GZcX4ZyaqS1JmIaVzP71dXCO6I7-dHan80c5jZO1oUo5rP-TAJTXGKX3yJfGO0TAJwg-4WTx7QOt9yPJ48NaajWUZYV0dnIRIipPoKJ0-khVDUjFV65cygoOZ4AaLF40ZXPJiZaTZ3Tdz--ay1SU-nxpsVr4gfFUNLO9stn6rPAp7hzbIPnqTGHtMpSAVaeC4I5qLboJ98pu8rld8O6e",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6514283875&itemId=14402635899&vendorItemId=81646743658&traceid=V0-153-325c504316fcaab0&clickBeacon=6820d9a0-fccb-11f1-b463-ea78ae7499db%7E3&requestid=20261221081638007044464813&token=31850C%7CMIXED&pt=1&slot=1",
+      "productId": "6514283875",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "tumbler",
@@ -998,10 +998,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/6LnnskaBOFDg2Rdq6Dyzuyo1cLBbPlIhbNb6soReP9xPkteWQ-_0XRcfMZ2K-rwSpbnyjRJBrkej24KLcLf9eVpXg1UMCq_feOmhiYtZUnDEIlgi7gOWTaWNSwSf3QamJuGv_pg_To6ps_Omg64Lz1Nn5UguWK8tj9oY-hdgM1PytEXIIMKvp7lBqglAfP8vPE-MctVyaFodJmv0LgvnHDVG7s-qxInF57cm-iYP2mSBAR9EnIjnDJiax83vGJd1uFVEbyG7Sl2_PoEyD_dcRmtS-dwJ248wmKiwAd5kvjAiLCXmrH4C7nYkeG5zy_52SNbFSQM5n8pMC3FBbgmHNsyWvY5qO-WOWL-qiQOiK6eU2qDmgSaHDmtt73_-XIZdpkxVaADnMeF1xXGoL1iTZGnfqjt1ysPd5akJ7YamKub6ou6cZDLYnvvJQYLifUNYzDR-47TI66jTyCNvJPIX_e7FV013V8e-4xccHEkoYr0gWk3zXyvE1WLrlyee9-OYoxkw329kUPlnt34=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7475655713&itemId=24402828336&vendorItemId=91417626333&traceid=V0-153-9499db9c7a8e6509&clickBeacon=1857afd0-fc02-11f1-82ce-55dc1a3253b7%7E3&requestid=20261220081535333108261777&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/VVYD1UMMwqiO-wkKVaGyVZwQxxM8AdulrA7_BleBT4cocJeAoc9kgENnmvn6j7Jxfl5C67ztUrH8TTLw9Lhpe5Agr7Ry8QsNst_afU3E1OZJ8ZO-ggD06gVFm-MwZr-NGLANypYxzAW8EWlOibDkggniqtw1WWdG2jkndLMcB6jhI-A2aSpvfzmdMYjPAJwcZKQCLGQyyyzy1Rzj88zDWsSh_bGr9jaledC2pht9hXdiUE300a8QYqZTf-RP3zxtepeSmJD7zAlFVXazGpogZFRFsf2TJWWH_lNrvQGWDGq4rVxr3DkekqM0jN1DmUQ7K5E-lzRZTjrDwqkJCEMt69MK76oSBdl4XjWKMQYd4bfc77-ETb9F7ws6Mj2MUkQ3WIH5kjaU0OPtJm0Iu9kks_tKneTMdRI1Tb8t3MCS1U8lKy9517D3iF61I1PphrBC4yRQjx5mkLoKbAdjdLQRQW470Rp9Cxpn5AlF2oa7zSaxEWImzwOR64D8v8iVm31dhbN_7uPzr1lSDg==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7475655713&itemId=24402828336&vendorItemId=91417626333&traceid=V0-153-9499db9c7a8e6509&clickBeacon=6950f530-fccb-11f1-b432-ab5b2f361c6c%7E3&requestid=20261221081640012156586160&token=31850C%7CMIXED&pt=1&slot=2",
       "productId": "7475655713",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "food-waste-bag",
@@ -1009,17 +1009,17 @@
       "label": "음식물쓰레기 봉투",
       "note": "주방 소모품",
       "keyword": "음식물쓰레기 봉투",
-      "name": "코멧 생분해 음식물쓰레기 봉투 50매",
-      "price": 6990,
-      "prevPrice": 6990,
+      "name": "[당일출고] 두꺼운 손잡이 끈 쓰레기봉투 다용도 120매 음식물 차량용 쓰레기 봉투 곰돌이, 120개, 10L",
+      "price": 10390,
+      "prevPrice": 10390,
       "priceDrop": 0,
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/sL5MKpEO40a7GgofsBXfDKt0BQhzrqAnC-1abEtrCE77JLAuO8tOsEdA_AXNnbzj7ocXcH7qbzM_rgs8u9umYQOuxHIiVxmPbGeEwZIGz8zN0wQTMjBbyqfS-9cubitOgIXpryc3KJSDtw_CX2W9GbEUa0woybgbgXQfqFv6FxsJIBZ37_0OdlcbXpjkvVbd8PRQKSMTJ1MoyQpiF1L-ZleET4NG_esY2JVUDRwz2CvbD8VYCxH8Buk7p8mw4KvHKOfn6tbIae1bPntuxCAUDtHxxevdoUvui32be9LxpcdY53lciz8H6ps80ZLmkpVMPyR_H4nJh2mwY_Srynn--ePhIenzc1HS2sgMDLZ9sT2wGQG3-jsOxUYo0Mhr-dDU3PXbPXj0i814GQ0QNngc3-N-9riqJ93Zza6JzqueLIUzMqzkqdn0BaGfvTUOnPI9xy3Z_FRQm2sI2JhX-bB4MxBtCMReyR4aUoCl5tIC9LQolzW-8ZueuRhSKTXyPMNX4rIjXK3OMIuLhSubcMbpZaPekeqqKJROF4sRqRNe",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6245060024&itemId=12628425155&vendorItemId=79896091873&traceid=V0-153-a5d0ecde60f5dd23&requestid=20261220081537243283192831&token=31850C%7CMIXED&pt=0&slot=6",
-      "productId": "6245060024",
-      "updatedAt": "2026-12-20"
+      "image": "https://ads-partners.coupang.com/image1/w8I4tT830j7iT94ew70KRYJ4qS40qIYyn1jKLXvEygk73oC1TELC238llzegQ36LZq94euKIojQ_61j98PhZStEuGNFnR6dqp9y_sybmopseWFkOiFg0clyM3iyxiuSu4WnKUoKFnGTxQ_evfzuVuvcgL3M_Nf7t49FhRLxm48nndN7nTsvp5H9gZpOOTgNeYu2ZXr33-FJuURv-8bFQeA3lVcF2cxS3tOZ2jwD8ObX0_oIHCOQ8qTd86O7Nlcq9rcaVjgSFl7fhr4P67134W-9u2hyrKBzsp3IM7T9qDv7RsyFnanAynmghyRAKkwS2Cj37bKVxBL-2spOuC9CGYjouBZ7M1_zkGUZNt0NLUmtmrdF7gNG4jbS56eDgDkyq-b19rXRIYo-bycVhKHbvUfJY_wd00DvIfL5_NO6howTfUhh275LS22qpp6B43XtcH1xyVlxoPH-VlSn86WMLjfHb_oFzGMHkTsH9dZ053-bOlGqgSHmSy4c1FqL8iUzgS31P0JYIXpx6KOGI89o1JMbN0kxhKU5bcl6RMA-y8aDbF62X5ejtHpE=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=9402466734&itemId=27930507413&vendorItemId=94924131866&traceid=V0-153-11faf2c9af1a061c&clickBeacon=6a779ae0-fccb-11f1-8a36-ebc0bf98da17%7E3&requestid=20261221081641892104603672&token=31850C%7CMIXED&pt=1&slot=5",
+      "productId": "9402466734",
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "sink-strainer",
@@ -1034,10 +1034,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/vr2n4WgJR8eRUrI6vqb_UZTqvpko-HABROzs3I131G-bA_Io44QOPpynsUL0A6llNWdY7VFgHGnrxsPLgsd5sDwzpbWpJ3cDpOjNvGfbdDtMD7p892Cg0tF75qJOkHUcSbXi_FiAHO-zRRJlpV99K41TEZ3ptdRkkPB51DohyvIw3jrTrBh3dgGGPk_rxuZbjtUmk_dDvsHr5C2Qr49uhRMBr_eQsCvimE8LGQY3bmUJWUIZXiHW4PLKO16ASYRAt2spr5apgV_0RuaFQUkeKQAx9T-cIuQ5YsyNurPdevRzIY4DEZVNI1ixhMGRpnB5LZHLblA-yfOau66v7bvV-sQe_m5eJik3oBjbbNmugj6AOQYfZocEchdEeR3rf8NpnB8THn3wEuqQNm_Csu0RIEWgnVXn7Sjx_l38Ow7fH0rDCD2yUfKn-dlEKvgTNNTfT4pSWyCsyDZOsVJAEUkMNbhzQ_8lf2btllyM8KMpo2Y571dMP5Mc2aTgTsEvTk4FiWQt2ItgASWqcoJV6Jyr-S9WEM8JpHhZbSw-mbw=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6403395461&itemId=13700241463&vendorItemId=80951667111&traceid=V0-153-9427547f572ad1a8&requestid=20261220081539335002016869&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/GhLlrtzblwSnuNDKGhnsMKISraWS0rnhTtiTZAnoABx3FT2pEW3RaTeEMYXsL_lFORZObRJ0ezDd08ql2q5QPHL6w2-3amrQP0yVb7FEjdREKDAcdKrPEO40zUJVaUnAUgAWZLqAf5hLrFfckHUNj2vIUdedrnlRWMldKlTHZfyJS-clKnGRET58j4Ze78x7ct6vc7tdv0aEpSZ7-2Uy0xblPDSlSXIWPruAVAA1aYlTfHX4ZCLea5robiiYHkBKSbn6JNHqRXyL-DRNgvztjTfLcLO1gJIWyCJHz8TyPY4CmcfgpXpcAbV-t82pE0LGZ5rsvZo8NZOXVDX7SEJgsYRlSnV9g-0L3I7-MEcGMH94sM21rRzLgCBnDKpkSavUILFVsHAWK-R5om-snmzakDT5avCJbf8RU17lNVy3Jh-2ga4A4abLlLoKpijCysoYUKXMctAmmgyvatfI0WbfcfycVwchGEOHDCPQ7Gk-ka_Phi_fYfoffAGmZT4lTwIpLhaBcp34iV4ILDuUsgvusNTYXN8uvCU3PAfwiyI=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=6403395461&itemId=13700241463&vendorItemId=80951667111&traceid=V0-153-9427547f572ad1a8&requestid=20261221081643811219958930&token=31850C%7CMIXED&pt=0&slot=1",
       "productId": "6403395461",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "zipper-bag",
@@ -1052,10 +1052,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/K2TbzHHVAA3iQKqKK0wNbvAEC8NAiJ7CgRC6frxGxwWnqXMCwgm4rSHy-rhTNr1if9VqWp-u_So9CRE0qTAktlt23Wxu3Dymx9kYpfM5f1GmJxd1k2xzsDUtiJgPlfG15IA58r4lSG536c7PVss6JbENisRgiWP1v3uBvt6iWJIwEmhv1IBRIecxoEN8RZMknVrkToVdkZAFNEpN5Vyl97NUYqv_Xx55cqH3maEgBQiwW4V-hAkfsNLr3s2WHjKXO936GnALAbkyxyCGencPdiGOtQMY8QftW8VxH_b1De28_zF9LeeSeXPDcEeQXmypmZarWwYu5V0FSPC2P7Ob83ZmJHkA41Q6nBLOwnFi-7GZsVtYdG92nz6iM2hSfw2iKssQgbdzxoZPfDJWW7ZEdGePmx1w2iZxDEcho7zmVEP5yVU_ewhZCAiD5W2CzPiVolc1DZ9Lsj1jWGoJCxyQHEon8l4IRetRZHsHuayfrCOvuYhX_CmvyDMx2yLppw1wCKKgHavIgQz7iIgHfWsOZXaY4eByCr3UVicleus3704HUKc6nrZ1zYONyk0GR9gmBXoy92YZ7fq5JdBTzeZN",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7987059630&itemId=21131618567&vendorItemId=88193340495&traceid=V0-153-767862c370c6a441&clickBeacon=1bf3e960-fc02-11f1-a7bc-a7e409b74c43%7E3&requestid=20261220081541399108263820&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/MYXykeIGpm5x7lyCMfWcLfbBC_KTZj7PORj2dNzujD3IlNRBoGn7GmdFuLzeQh2ZHPszy0Uw_OQkXq9TT6nl0p35bxWoApgkRhNDw0dkPUsIjT6-WD4ea-LZ3E_fV6SqkqQCH9i2KUu2anNvt6eNZi9g5NXSO_BtB_qjFqVXmUjGQ48XJjTCp7D-Lu7JcDT3j5XHQdfoIkltPogl725YKxk8vIH-KPs0MkuEJv33HOeIYU43icdfPdSKjEY7NEMt-kyeDwXlN8_jZAgaIsnJKPQEWuNrOtZHE0Pbv_YLOMdRMNAW90eCw8NU8kCi3voaJ2BWctBa5k0QSnMn0w7v52xvVbsl9-9mz87ek2bwOQLHyMy86MFse2i81sDApMiNWgILxlCfG8sBxWeRkrLNUzLxjLAx6H4ypofKiY_P6FLMkPwdbEr40_mBBfgHMUgDG2WDPpBvTUh9fdIxxmJx3zBFO3uHXAw0LfU3n-Q8TEnqkKDCCOq2oZwnLoEply7dCl1ltlMcHj7F4hci0s4wTs8ySOT3K_PjXvm41y0nXApzGcy8ZWuT9YrnqwIYOlt58t1bPkuRMx8PXaPdDII=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7987059630&itemId=21131618567&vendorItemId=88193340495&traceid=V0-153-767862c370c6a441&clickBeacon=6cb38120-fccb-11f1-9cb9-1692683d2326%7E3&requestid=20261221081645701109314147&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "7987059630",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "dish-rack",
@@ -1070,10 +1070,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/xG4l55cDWY0b-ChWxHEe3_Sgx2CV49XNJwnyZr93Fvj4ke0RcTE25WY9zzg_P_uTOlPoOIVmnpZCXuMmpQtB4VKPNimyaVOvoXkSCc0t0_Z6vQiMnzSkC1H65nHvyTj7gchEwI04Mowyc2ZhMNYCZvHuU60FF86UCs3MkdgVAWTm0jjbfs84njDs0TDiT9gcUN1bhLAgHHh_P4apbDVKWY6mc9vPyNrL4mzv7vtnR4rmCIbWHL2JMkPlG35U_i3a66r08ot_B8JpC6aMF3yuEXTslAa40iUEujOUlZZNHO9Vmm682qi8rWPz-c_RbeNQEYtD6_Hv7X1aNvqs_T0YGKMSVmFJlu8yPikoDzacy9vTNJh30w35CKUQvgtlx2tDGVlIKRA_r4597DaEU3AywUUCX_sLhwDLqbTYsOqpWKKgxLPJjyN5fiFbtsfTtaSPjbu1ujP6s57zzS1t-qv8MJcKnsUMQml_JyFukVpENEbaJPnH-uBPpHl7zF7ickPYWXPqtzm26fqWrkKPU6qTZA3iGslajrqI0yHLZjGF4ftN2R8dn4YWnl3pIkXP5eABfzz6h2c=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7539461134&itemId=19815835740&vendorItemId=86917887384&traceid=V0-153-a790b371143318de&requestid=20261220081543233185600590&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/LzCMF6BLlzH03iztL8YHBpa8077n__924UZ8-KePPMcaS4KDYn9Cy6iTZe0VZ_SbhWHExy_gmkJEJ4VOIJKop2aHS0WTsNzEXI-nhnhflV6-5_okXuR-D6w6L5IWylPdrbeZw6FNd720_0LRg1vMelTsBcJxOkwRTgy-ux5u3_n_cFpnpNNajbGgcd8HstMVsr4mqn6Tr0afgIQQMIJkHpGFdPPrCdhlNOBry3NJJc31YEf4yXZ84zDTzSU9vIFSWtraKhXDkCHO0CV9lkqYBXr9oN8045bNsATz6RLU0WAYEarXQRCn6sytB8W9q5g67FQCGZTkLk56Y26pssRdkKVElybtxR9Y3GIIh9uGfh_kI82ItKGJ5r6PJaBG4GMIrjHdaBwmZVlSklPRFVW53B3s3zr7_ETkFFw-SFw0gMOqSiv6VV2CytN-Wmsaa5bHoJijnf6ByOeYgqaTKrK8T5jS8E0R3k8BT7R4z5DwI07ff23sZJEFFyoWV8Ezx76ow5eDvZc2Xp_uBV4upJeSn4V89yCyG-lYhDa0vmXiPbTWyKYj0Qp1LubeMoi9HfM1eGsWumvLqA==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=7539461134&itemId=19815835740&vendorItemId=86917887384&traceid=V0-153-a790b371143318de&requestid=20261221081647640084337552&token=31850C%7CMIXED&pt=0&slot=1",
       "productId": "7539461134",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "measuring-cup",
@@ -1088,10 +1088,10 @@
       "dropPercent": 0,
       "isRocket": true,
       "isFreeShipping": false,
-      "image": "https://ads-partners.coupang.com/image1/rtTXO9W7LQh8Ar24rlXdpgbp1n49Bgbj9zDjdNUfw3oW6GjRi66ErW_eVNCk71sbXvzC7wRLIYYf_-ebqF5QCKpAHHwQLWLVriLXKeH5EF-lop5utxAHy4ukLmC9qicvOw2XNy9RSN2s-UKSe65mtVlRcQBuniDn_LMDAJ2fkHYZQj9eto8tRddD8OMGgfFPwntugRsOxfuaY3KMvwjHUOs0LwjQLDGTh61MBnMrUJzcSeoBZ36swmdNTi_QdZggZb7LDT2YEiYYHp1ZEWnrI7rXx73agcbCa1T6nh_DEaXehvXCcaSBQCqpL7f8LC-Rzi2JXogMQI5maTykmNsXbAaPDwc5L7wi7dUlU_LrU5qHn5uKEcXEHU99I7PcuUgVsIXsm8TAIyZI-rvMfsukoRJDEIRI7eNTVRx19lNiuKNaaUcdlbD3prMWrzLLcLOfbdNMHu_JetHsaAV_10y6ja0EL_bMIKBWA9X2K5CYquKPdvHvisvsghUaMgbRFweTMGyw8gKXEZa16o-9HJzt2Nk=",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8409398413&itemId=24313563912&vendorItemId=91329389990&traceid=V0-153-f4224f33c536f581&clickBeacon=1e2c2620-fc02-11f1-a01a-68f6de2551fb%7E3&requestid=20261220081545130302831416&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/V2TBZNO1RYzUDUL8Vw88S76pAFvCpu_YgFKQJTyDPMwZ-XRdRmy3-XGHdAuUOGgiB7yLAKlZBlkJjaZF73CMvaTsp-rcJv3PViHUC4SQzZt9ih7C_p_LkxJSiqp4Rqeuq-Q0Loq08UbRF1cnv2gnHhzs6CtBZuYJmmVFIybZKxn5yV60OA_e3ZftiD9BcW2ZmAeY2wDEwxpFGvhQJSfONZpwYng18dooeXaaHDzwTHhlmmMBBuI7UajMb1wLxbaf8npVmmWCAjeeSlbMuqF5oBkEpFJSVhDHWV6NLZsmc27nozmmNKAsbE2eRISonMt2ktBY8x1_ot_6voYca7ZKSfjW9rGk3hoxbB2y71R-uyDJcWDWr46yaxFeMdTIZxK3BuTAVjNiwRHwMq9FfLAyEeRskin_GXaP7DLEkoCDbxevPIDCLYmD4u1RCfRXzxE8W1sc4hqpUS2KESzmLHKVBSZ-C5klhivfK86_8Z4My2HuUq4YAF204AldsHRvlHjHAKkem2yA9QwdJunhViVrNprD",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&pageKey=8409398413&itemId=24313563912&vendorItemId=91329389990&traceid=V0-153-f4224f33c536f581&clickBeacon=6efc1190-fccb-11f1-a070-b1674623fc81%7E3&requestid=20261221081649546030749007&token=31850C%7CMIXED&pt=1&slot=1",
       "productId": "8409398413",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     }
   ]
 }
