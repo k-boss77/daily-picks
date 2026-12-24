@@ -5,7 +5,7 @@
 - GitHub Pages 미러(정적)는 같은 파일을 서빙하며, canonical·og:url·sitemap·robots 주소는 모두 Vercel 정본을 가리킵니다.
 
 - Vercel에서는 화면 안 **쿠팡 실시간 검색**(`/api/search`)까지 동작하고, 정적 GitHub Pages에서는 같은 검색을 누르면 쿠팡 검색으로 자동 폴백합니다.
-- 별표(⭐ 고정템)와 최근 검색어는 방문자의 브라우저 `localStorage`에만 저장됩니다.
+- 별표(⭐ 고정템)와 최근 검색어는 방문자의 브라우저 `localStorage`에만 저장됩니다. 실시간 검색 결과도 `⭐`로 고정하거나 카드를 눌러 자동 고정할 수 있으며, 고정한 실시간 상품 객체는 `daily-picks:pinnedItems:v1`에 저장돼 `⭐ 내 고정템만 보기`에서 그대로 보입니다.
 - 상품 데이터(`data/items.json`)는 쿠팡 파트너스 Search API로 조회한 실상품입니다.
 
 ## 파일 구성
@@ -18,7 +18,7 @@
 | `api/search.js` | Vercel Serverless Function — 쿠팡 파트너스 실시간 검색 (`GET /api/search?q=`) |
 | `api/img.js` | Vercel Serverless Function — 상품 이미지 프록시 (`GET /api/img?k=base64url`) |
 | `vercel.json` | 정적 파일 `Cache-Control` (index·app.js·styles.css·items.json·version.json 재검증) |
-| `version.json` | 현재 화면 버전(`{"version":"8"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
+| `version.json` | 현재 화면 버전(`{"version":"9"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
 | `data/items.json` | 수록 상품 데이터 (이 파일만 고치면 화면이 바뀝니다) |
 | `fetch_items.py` | 쿠팡 파트너스 Search API로 `data/items.json` 갱신 + 전일 대비 가격 하락 비교 |
 | `manifest.json` | PWA 매니페스트 (`데일리픽`, 홈 화면 앱 이름·테마 `#16a34a`) |
@@ -50,7 +50,8 @@
       "image": "https://ads-partners.coupang.com/image1/...",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&...",
       "productId": "9725928327",
-      "updatedAt": "2026-12-18"
+      "vendorItemId": "86478559145",
+      "updatedAt": "2026-12-24"
     }
   ]
 }
@@ -59,8 +60,12 @@
 - `id`: 고정템 저장에 쓰이는 고유 값(바꾸지 말 것). `category`는 `categories`에 있는 값 중 하나.
 - 카테고리별 수록: 생수·음료 2 · 휴지·물티슈 2 · 세제·생활 3 · 식품·간식 3 · 건강·기타 2 · 디지털 16 · 가전 16 · 주방 16 = **60종**.
 - `url`은 `link.coupang.com/...` 공식 제휴 링크여야 하며 `lptag=AF3372225`가 포함되어야 합니다.
+- `vendorItemId`: `url`의 `vendorItemId`(같은 `productId` 안의 옵션·수량·판매처 구분자).
 - 가격 하락 필드: `prevPrice`는 직전 조회 가격(없으면 현재 가격), `priceDrop`은 `prevPrice - price`(0보다 클 때만 양수, 아니면 0), `dropPercent`는 `prevPrice > price`일 때 `round((prevPrice - price) / prevPrice * 100)`(아니면 0).
-  - `fetch_items.py`가 새 가격을 조회하기 전에 기존 `data/items.json`의 `{id: price}` 맵을 읽어 비교해 채웁니다. 기존 데이터에 이 필드가 없어도 프론트는 0으로 처리합니다.
+  - `fetch_items.py`가 새 가격을 조회하기 전에 기존 `data/items.json`의 `{id: row}` 맵을 읽어 비교해 채웁니다. 기존 데이터에 이 필드가 없어도 프론트는 0으로 처리합니다.
+  - 같은 `productId`라도 `vendorItemId`(옵션)가 바뀌면 다른 상품으로 보고 비교하지 않습니다. 같은 상품의 다른 옵션만 검색되면 기존 행의 가격을 그대로 보존하고 하락 배지를 0으로 정리합니다(예: 제주삼다수 그린 ▼75% 가짜 배지).
+  - 같은 상품·옵션인데 직전 가격 대비 ±50% 이상 급락·급등하면 수량/옵션 오선택이나 API 이상값으로 보고 비교 기준을 현재 가격으로 리셋합니다.
+  - 상품 선택은 '핵심어 모두 포함 → 가격 이상값 제외(핵심어 일치 후보 가격 중앙값의 2배를 넘는 묶음·대용량 옵션) → 직전과 같은 productId+vendorItemId 옵션 우선 → 로켓배송 우선 → 응답 노출순'입니다.
   - 화면에서는 `priceDrop > 0`인 상품을 기본 목록·카테고리 필터에서 맨 앞(`dropPercent` 내림차순)에 보여주고, `dropPercent >= 1`은 `▼ n%`, 1% 미만 소액 변동은 `▼ n원` 배지 + 이전 가격 취소선으로 표시합니다. 필터 바의 `🔥 가격 하락` 칩으로 하락 상품만 볼 수 있습니다.
   - API 조회에 실패한 키워드는 기존 항목을 그대로 유지해 목록·가격 이력이 사라지지 않게 합니다.
 - 지인 리스트 등 항목을 추가·교체할 때는 `fetch_items.py`의 `TARGETS`를 고친 뒤 실행하거나,
@@ -86,6 +91,14 @@
 - 응답 캐시: `public, max-age=86400, s-maxage=604800` (Vercel 엣지에 7일).
 - 프론트(`app.js`)는 쿠팡 이미지 주소를 base64url 로 감싼 `/api/img?k=…` 를 `src` 로 쓰고, `<img referrerpolicy="no-referrer">` 를 유지합니다. 프록시가 없는 정적 미러(GitHub Pages)에서는 이미지 오류 시 원본 주소로 한 번 더 시도합니다.
 
+## 검색·내 고정템 (v9)
+
+- **← 홈으로**: 검색어나 실시간 검색 결과가 열려 있으면 검색창 아래 상태 줄(`🔎 “검색어” 검색 중`)에 `← 홈으로` 버튼을 보여주고, 누르면 검색어·실시간 검색 결과·필터를 비우고 기본 목록(전체 60종) 맨 위로 돌아갑니다. 상단 로고/제목(`#brandHome`)을 눌러도 같은 동작을 합니다.
+- **실시간 검색 카드의 ⭐ 고정템**: 실시간 검색 결과 카드에도 `☆ 고정템` 토글을 두고, 고정하면 상품 객체(`id`, `productId`, `vendorItemId`, `name`, `price`, `image`, `url`, `isRocket`, `isFreeShipping`, `live: true`)를 `localStorage` `daily-picks:pinnedItems:v1`에 저장합니다. id는 `live:<productId>:<vendorItemId>` 형태입니다.
+- **카드 클릭 시 자동 고정**: 실시간 검색 카드의 사진이나 `쿠팡에서 보기 →`를 누르면 그 상품이 자동으로 `⭐ 내 고정템`에 저장됩니다(이미 있으면 중복 추가 안 함). `⭐` 버튼으로 언제든 해제할 수 있습니다.
+- `⭐ 내 고정템만 보기`를 켜면 실시간 검색에서 고정한 상품도 함께 보이고, 검색을 닫거나 홈으로 가거나 새로고침해도 유지됩니다.
+- 모바일에서는 검색창과 `실시간 검색` 버튼을 한 줄에 컴팩트하게 두고 안내 문구를 한 줄로 줄였습니다.
+
 ## 업데이트·새로고침
 
 - 아이폰 홈 화면 웹앱에는 주소창·새로고침 버튼이 없어서, **헤더 오른쪽 위의 새로고침 버튼**(인라인 SVG 아이콘 + `새로고침` 글자)이 `data/items.json` 을 `?t=타임스탬프&no-store` 로 다시 받아 그리고, 진행 중인 실시간 검색 결과도 다시 띄웁니다. v7부터 첫 화면 바로 위쪽에 보이도록 요약 줄에서 헤더로 옮겼고, `↻` 글자 대신 글꼴에 상관없는 인라인 SVG를 씁니다.
@@ -105,7 +118,7 @@
 COUPANG_PARTNERS_ACCESS_KEY=... COUPANG_PARTNERS_SECRET_KEY=... python3 fetch_items.py
 ```
 
-키는 저장소에 넣지 않습니다. 키워드별 결과에서 '핵심어 모두 포함 → 로켓배송 우선 → 상위 노출순'으로 1개를 고릅니다.
+키는 저장소에 넣지 않습니다. 키워드별 결과에서 '핵심어 모두 포함 → 가격 이상값(후보 가격 중앙값의 2배를 넘는 묶음·대용량 옵션) 제외 → 직전과 같은 productId+vendorItemId 옵션 우선 → 로켓배송 우선 → 상위 노출순'으로 1개를 고릅니다.
 매일 아침 가격 체크를 돌리면 첫 실행일에는 `prevPrice = price`, `priceDrop = 0`, `dropPercent = 0`으로 시작하고, 다음 날부터 직전 가격과 비교한 하락률이 쌓입니다.
 
 ## 홈 화면 앱 아이콘 (PWA)

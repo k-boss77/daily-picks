@@ -41,7 +41,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* hero */
 .hero{background:linear-gradient(180deg,#e4f2e6 0%,#f3f7f1 100%);border-bottom:1px solid #e2ece0}
 .heroIn{display:flex;align-items:center;gap:10px;padding-top:calc(16px + env(safe-area-inset-top));padding-bottom:14px}
-.brand{display:flex;align-items:center;gap:11px;flex:1;min-width:0}
+.brand{display:flex;align-items:center;gap:11px;flex:1;min-width:0;text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+.brand:hover h1{text-decoration:underline;text-underline-offset:3px}
 .brandText{min-width:0}
 .logo{width:46px;height:46px;flex:none;display:grid;place-items:center;font-size:25px;background:var(--green);border-radius:14px;box-shadow:0 3px 8px rgba(47,143,91,.28)}
 .brand h1{margin:0;font-size:21px;line-height:1.25;letter-spacing:-.02em}
@@ -69,7 +70,16 @@ main{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
   box-shadow:var(--shadow);
   padding:12px;
 }
-.searchForm{display:flex;flex-wrap:wrap;gap:8px}
+.searchForm{display:flex;flex-wrap:nowrap;gap:8px}
+.searchCtx{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+.searchCtxText{min-width:0;font-size:13px;font-weight:700;color:var(--green-dark);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.homeBtn{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;gap:3px;
+  height:32px;padding:0 11px;border:1.5px solid #cfe0d0;border-radius:999px;
+  background:#fff;color:var(--green-dark);font-size:12.5px;font-weight:700;white-space:nowrap;
+  -webkit-tap-highlight-color:transparent;
+}
+.homeBtn:hover{border-color:var(--green);background:var(--green-soft)}
 #q{
   flex:1 1 190px;min-width:0;height:46px;
   padding:0 14px;
@@ -100,6 +110,15 @@ main{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
 }
 .hint{margin:9px 2px 0;font-size:13px;color:var(--muted);line-height:1.55}
 .hint b{color:#3e5245;font-weight:700}
+/* 모바일: 검색창과 버튼을 한 줄에 컴팩트하게 두고 안내 문구는 한 줄로 줄인다 */
+@media (max-width:719px){
+  .searchCard{padding:10px}
+  .searchForm{gap:6px}
+  #q{flex:1 1 0;height:44px;padding:0 12px;font-size:15px}
+  #q::placeholder{font-size:14px}
+  #searchBtn{flex:none;height:44px;padding:0 11px;font-size:14px}
+  .hint{margin:6px 2px 0;font-size:12.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
 .directRow{margin-top:8px}
 .directLink{
   display:inline-flex;align-items:center;gap:4px;
@@ -312,6 +331,13 @@ main{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
   text-decoration:underline;text-underline-offset:2px;
 }
 .liveAll:hover{color:var(--green)}
+.pinToast{
+  position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);
+  z-index:50;max-width:calc(100vw - 32px);
+  padding:9px 14px;border-radius:999px;
+  background:#17231c;color:#fff;font-size:13px;font-weight:700;white-space:nowrap;
+  box-shadow:0 4px 16px rgba(0,0,0,.22);pointer-events:none;
+}
 
 /* empty */
 .empty{

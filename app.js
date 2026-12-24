@@ -3,10 +3,12 @@
   'use strict';
 
   var LPTAG = 'AF3372225';
-  var APP_VERSION = '8';   // index.html ?v=·version.json 과 같이 올린다
+  var APP_VERSION = '9';   // index.html ?v=·version.json 과 같이 올린다
   var KEY_PIN = 'daily-picks:pinned:v1';
+  var KEY_PIN_ITEMS = 'daily-picks:pinnedItems:v1';  // 실시간 검색에서 고정한 상품 객체
   var KEY_RECENT = 'daily-picks:recent:v1';
   var RECENT_MAX = 6;
+  var LIVE_CAT = '실시간 검색';
 
   var state = {
     all: [],
@@ -17,7 +19,9 @@
     pinnedOnly: false,
     dropOnly: false,
     pinned: loadSet(KEY_PIN),
-    liveQuery: ''
+    pinnedItems: loadPinnedItems(),
+    liveQuery: '',
+    liveItems: []
   };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -37,6 +41,49 @@
   }
   function savePinned() {
     try { localStorage.setItem(KEY_PIN, JSON.stringify(Object.keys(state.pinned))); } catch (e) {}
+  }
+  function loadPinnedItems() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(KEY_PIN_ITEMS) || '{}');
+      if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {};
+      var out = {};
+      Object.keys(raw).forEach(function (id) {
+        var it = raw[id];
+        if (it && typeof it === 'object' && typeof it.url === 'string' &&
+            /^https:\/\/(www\.)?(link\.coupang\.com|www\.coupang\.com)\//.test(it.url)) {
+          out[id] = it;
+        }
+      });
+      return out;
+    } catch (e) { return {}; }
+  }
+  function savePinnedItems() {
+    try { localStorage.setItem(KEY_PIN_ITEMS, JSON.stringify(state.pinnedItems)); } catch (e) {}
+  }
+  function pinCount() { return Object.keys(state.pinned).length; }
+  // 저장된 고정템 중 지금 목록(60종)에도, 실시간 고정템 객체에도 없는 id는 정리한다
+  function reconcilePins() {
+    var allIds = {};
+    state.all.forEach(function (it) { allIds[it.id] = true; });
+    var changed = false, changedItems = false;
+    Object.keys(state.pinned).forEach(function (id) {
+      if (!allIds[id] && !state.pinnedItems[id]) { delete state.pinned[id]; changed = true; }
+    });
+    Object.keys(state.pinnedItems).forEach(function (id) {
+      if (!state.pinned[id]) { delete state.pinnedItems[id]; changedItems = true; }
+    });
+    if (changed) savePinned();
+    if (changedItems) savePinnedItems();
+  }
+  function unpinItem(id) {
+    delete state.pinned[id];
+    if (state.pinnedItems[id]) { delete state.pinnedItems[id]; savePinnedItems(); }
+    savePinned();
+  }
+  function pinnedLiveItems() {
+    var list = [];
+    Object.keys(state.pinned).forEach(function (id) { if (state.pinnedItems[id]) list.push(state.pinnedItems[id]); });
+    return list;
   }
   function loadRecent() {
     try {
@@ -102,7 +149,10 @@
   /* ---------- filter ---------- */
   function visibleItems() {
     var q = norm(state.q);
-    return state.all.filter(function (it) {
+    var pool = state.all.slice();
+    // ⭐ 내 고정템만 보기(전체 카테고리)에서는 실시간 검색에서 고정한 상품도 함께 보여 준다
+    if (state.pinnedOnly && state.cat === '전체' && !state.dropOnly) pool = pool.concat(pinnedLiveItems());
+    return pool.filter(function (it) {
       if (state.cat !== '전체' && it.category !== state.cat) return false;
       if (state.pinnedOnly && !state.pinned[it.id]) return false;
       if (state.dropOnly && !(it.priceDrop > 0)) return false;
@@ -152,7 +202,7 @@
 
   function renderPinFilter() {
     var btn = $('pinFilter');
-    var n = Object.keys(state.pinned).length;
+    var n = pinCount();
     btn.setAttribute('aria-pressed', String(state.pinnedOnly));
     $('pinFilterCount').textContent = String(n);
   }
@@ -188,8 +238,13 @@
     });
   }
 
+  function priceText(it) {
+    return (it.price === null || it.price === undefined) ? '가격 확인 필요' : won(it.price) + '원';
+  }
+
   function buildCard(it) {
     var isPinned = !!state.pinned[it.id];
+    var isLive = !!it.live;
     var img = el('img', {
       src: proxiedImage(it.image) || '',
       alt: it.label || it.name || '',
@@ -212,9 +267,9 @@
       dataset: { pin: it.id },
       on: {
         click: function () {
-          if (state.pinned[it.id]) delete state.pinned[it.id];
-          else state.pinned[it.id] = true;
-          savePinned();
+          if (state.pinned[it.id]) unpinItem(it.id);
+          else if (isLive) setLivePin(it, true);
+          else { state.pinned[it.id] = true; savePinned(); }
           renderPinFilter();
           renderGrid();
           var again = grid.querySelector('button[data-pin="' + cssEscape(it.id) + '"]');
@@ -225,12 +280,12 @@
     thumb.appendChild(pinBtn);
 
     var info = el('div', { class: 'info' }, [
-      el('p', { class: 'catTag', text: it.category || '' }),
+      el('p', { class: 'catTag', text: isLive ? '⭐ 실시간 검색 고정' : (it.category || '') }),
       el('h3', { class: 'label', text: it.label || it.name || '' }),
-      el('p', { class: 'pname', text: it.name || '' }),
-      it.note ? el('p', { class: 'note', text: it.note }) : null,
+      isLive ? null : el('p', { class: 'pname', text: it.name || '' }),
+      (!isLive && it.note) ? el('p', { class: 'note', text: it.note }) : null,
       el('div', { class: 'priceRow' }, [
-        el('span', { class: 'price', text: won(it.price) + '원' }),
+        el('span', { class: 'price', text: priceText(it) }),
         dropBadgeFor(it)
       ]),
       (it.priceDrop > 0 && it.prevPrice > it.price)
@@ -242,7 +297,7 @@
       })
     ]);
 
-    return el('article', { class: 'card' + (isPinned ? ' isPinned' : '') + (it.priceDrop > 0 ? ' isDrop' : ''), dataset: { id: it.id } }, [thumb, info]);
+    return el('article', { class: 'card' + (isPinned ? ' isPinned' : '') + (it.priceDrop > 0 ? ' isDrop' : '') + (isLive ? ' livePinnedCard' : ''), dataset: { id: it.id } }, [thumb, info]);
   }
 
   function dropBadgeFor(it) {
@@ -267,7 +322,7 @@
     list.forEach(function (it) { grid.appendChild(buildCard(it)); });
 
     var total = state.all.length;
-    var pinnedN = Object.keys(state.pinned).length;
+    var pinnedN = pinCount();
     var dropN = dropCount();
     var countMsg = hasActiveFilter()
       ? '조건에 맞는 상품 ' + list.length + '개 / 전체 ' + total + '종'
@@ -353,8 +408,100 @@
   var LIVE_API = '/api/search';
   var LPTAG_PATTERN = 'lptag=' + LPTAG;
   var liveAbort = null;
+  var toastTimer = null;
+
+  function showToast(msg) {
+    var t = $('pinToast');
+    if (!t) return;
+    t.textContent = msg;
+    t.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.hidden = true; }, 1800);
+  }
+
+  function vendorItemIdFromUrl(url) {
+    try { return new URL(url, location.href).searchParams.get('vendorItemId') || ''; } catch (e) { return ''; }
+  }
+  function hashString(s) {
+    var h = 0, str = String(s || '');
+    for (var i = 0; i < str.length; i++) h = ((h << 5) - h + str.charCodeAt(i)) | 0;
+    return Math.abs(h).toString(36);
+  }
+  // 실시간 검색 상품의 고정 id: 같은 상품·옵션(productId+vendorItemId)은 같은 id가 된다
+  function liveItemId(it) {
+    var pid = it.productId ? String(it.productId) : '';
+    var vid = it.vendorItemId || vendorItemIdFromUrl(it.url);
+    if (pid || vid) return 'live:' + (pid || 'x') + ':' + (vid || '0');
+    return 'live:u:' + hashString(it.url || it.name || '');
+  }
+  function normalizeLiveItem(it) {
+    var vid = it.vendorItemId || vendorItemIdFromUrl(it.url);
+    var name = it.name || it.title || it.label || '';
+    var price = (typeof it.price === 'number' && isFinite(it.price)) ? it.price : null;
+    var norm = {
+      id: liveItemId({ productId: it.productId, vendorItemId: vid, url: it.url, name: name }),
+      live: true,
+      category: LIVE_CAT,
+      productId: it.productId ? String(it.productId) : '',
+      vendorItemId: vid,
+      label: name,
+      name: name,
+      price: price,
+      image: it.image || '',
+      url: it.url || '',
+      isRocket: !!it.isRocket,
+      isFreeShipping: !!it.isFreeShipping
+    };
+    return norm;
+  }
+  // 실시간 검색 상품을 고정템으로 저장(이미 있으면 중복 추가 안 함)
+  function setLivePin(it, on) {
+    var n = normalizeLiveItem(it);
+    if (on) {
+      if (!state.pinned[n.id]) {
+        state.pinned[n.id] = true;
+        state.pinnedItems[n.id] = n;
+        savePinned();
+        savePinnedItems();
+      }
+    } else {
+      unpinItem(n.id);
+    }
+    return n.id;
+  }
+  function syncLivePinButton(id, on) {
+    var b = document.querySelector('#liveGrid button[data-pin="' + cssEscape(id) + '"]');
+    if (!b) return;
+    b.setAttribute('aria-pressed', String(on));
+    b.textContent = (on ? '⭐' : '☆') + ' 고정템';
+    var card = b.closest ? b.closest('.card') : null;
+    var name = card ? (card.querySelector('.label') || {}).textContent || '' : '';
+    b.setAttribute('aria-label', name + (on ? ' 고정템에서 빼기' : ' 고정템에 추가'));
+    if (card) card.classList.toggle('isPinned', on);
+  }
+  function toggleLivePin(it) {
+    var n = normalizeLiveItem(it);
+    var willPin = !state.pinned[n.id];
+    setLivePin(it, willPin);
+    renderPinFilter();
+    renderGrid();
+    syncLivePinButton(n.id, willPin);
+    showToast(willPin ? '⭐ 내 고정템에 담았어요' : '고정템에서 뺐어요');
+  }
+  // 실시간 검색 결과의 쿠팡 링크/카드를 누르면 자동으로 고정템에 저장(이미 있으면 그대로)
+  function autoPinLive(it) {
+    var n = normalizeLiveItem(it);
+    if (state.pinned[n.id]) return;
+    setLivePin(it, true);
+    renderPinFilter();
+    renderGrid();
+    syncLivePinButton(n.id, true);
+    showToast('⭐ 내 고정템에 담았어요');
+  }
 
   function liveCard(it) {
+    var norm = normalizeLiveItem(it);
+    var isPinned = !!state.pinned[norm.id];
     var img = el('img', {
       src: proxiedImage(it.image) || '', alt: it.name || '', referrerpolicy: 'no-referrer'
     });
@@ -365,31 +512,44 @@
     var thumb = el('div', { class: 'thumbWrap' }, [
       el('a', {
         href: it.url, target: '_blank', rel: 'noopener noreferrer sponsored',
-        'aria-label': (it.name || '') + ' 쿠팡에서 보기'
+        'aria-label': (it.name || '') + ' 쿠팡에서 보기',
+        on: { click: function () { autoPinLive(it); } }
       }, [img]),
       badge
     ]);
+    thumb.appendChild(el('button', {
+      type: 'button',
+      class: 'pinBtn',
+      'aria-pressed': String(isPinned),
+      'aria-label': (it.name || '') + (isPinned ? ' 고정템에서 빼기' : ' 고정템에 추가'),
+      text: (isPinned ? '⭐' : '☆') + ' 고정템',
+      dataset: { pin: norm.id },
+      on: { click: function () { toggleLivePin(it); } }
+    }));
     var info = el('div', { class: 'info' }, [
       el('p', { class: 'catTag', text: '실시간 검색' }),
       el('h3', { class: 'label', text: it.name || '' }),
       el('div', { class: 'priceRow' }, [
-        el('span', { class: 'price', text: (it.price === null || it.price === undefined) ? '가격 확인 필요' : won(it.price) + '원' })
+        el('span', { class: 'price', text: priceText(it) })
       ]),
       el('a', {
         class: 'buy', href: it.url, target: '_blank', rel: 'noopener noreferrer sponsored',
-        text: '쿠팡에서 보기 →'
+        text: '쿠팡에서 보기 →',
+        on: { click: function () { autoPinLive(it); } }
       })
     ]);
-    return el('article', { class: 'card liveCard' }, [thumb, info]);
+    return el('article', { class: 'card liveCard' + (isPinned ? ' isPinned' : ''), dataset: { liveId: norm.id } }, [thumb, info]);
   }
 
   function clearLive() {
     if (liveAbort) { try { liveAbort.abort(); } catch (e) {} liveAbort = null; }
     state.liveQuery = '';
+    state.liveItems = [];
     $('liveSection').hidden = true;
     $('liveGrid').textContent = '';
     $('liveGrid').hidden = true;
     $('liveFallback').hidden = true;
+    renderSearchCtx();
   }
 
   function liveFallbackMsg(error) {
@@ -430,18 +590,21 @@
         /^https:\/\/link\.coupang\.com\//.test(it.url) && it.url.indexOf(LPTAG_PATTERN) !== -1;
     });
     if (!valid.length) { showLiveFallback(q, 'empty'); return; }
+    state.liveItems = valid;
     $('liveFallback').hidden = true;
     valid.forEach(function (it) { gridEl.appendChild(liveCard(it)); });
     gridEl.hidden = false;
     $('liveStatus').textContent = '“' + q + '” · ' + valid.length + '건';
     $('liveAll').hidden = false;
     $('liveAll').href = coupangSearchUrl(q);
+    renderSearchCtx();
   }
 
   function liveSearch(q) {
     q = String(q || '').trim();
     if (!q) return;
     state.liveQuery = q;
+    state.liveItems = [];
     $('liveSection').hidden = false;
     $('liveFallback').hidden = true;
     $('liveGrid').textContent = '';
@@ -449,6 +612,7 @@
     $('liveStatus').textContent = '쿠팡에서 “' + q + '” 찾는 중…';
     $('liveAll').hidden = false;
     $('liveAll').href = coupangSearchUrl(q);
+    renderSearchCtx();
     if (liveAbort) { try { liveAbort.abort(); } catch (e) {} }
     liveAbort = (typeof AbortController !== 'undefined') ? new AbortController() : null;
     var myAbort = liveAbort;
@@ -500,7 +664,31 @@
     renderPinFilter();
     renderDropFilter();
     renderDirect();
+    renderSearchCtx();
     renderGrid();
+  }
+
+  // 검색어나 실시간 검색 결과가 열려 있으면 보여 주는 검색 상태 줄 + ← 홈으로 버튼
+  function renderSearchCtx() {
+    var row = $('searchCtx');
+    if (!row) return;
+    var q = state.q.trim();
+    var liveOpen = !$('liveSection').hidden;
+    var show = !!(q || liveOpen || state.liveQuery);
+    row.hidden = !show;
+    var hint = $('searchHint');
+    if (hint) hint.hidden = show;  // 검색 중에는 안내 문구를 접어 결과가 조금이라도 위에 오게 한다
+    if (show) {
+      var liveN = liveOpen && state.liveItems.length ? ' · ' + state.liveItems.length + '건' : '';
+      $('searchCtxText').textContent = q ? '🔎 “' + q + '” 검색 중' + liveN : '실시간 검색 결과' + liveN;
+    }
+  }
+
+  // 검색어·실시간 검색 결과·필터를 모두 비우고 기본 홈 화면(전체 60종)으로 돌아간다
+  function goHome() {
+    resetFilters();
+    if (input && input.blur) input.blur();
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { try { window.scrollTo(0, 0); } catch (e2) {} }
   }
 
   /* ---------- SEO JSON-LD ---------- */
@@ -539,9 +727,16 @@
       submitSearch();
     });
     $('liveClose').addEventListener('click', clearLive);
+    if ($('homeBtn')) $('homeBtn').addEventListener('click', goHome);
+    if ($('brandHome')) $('brandHome').addEventListener('click', function (e) {
+      // 이미 기본 홈이면 맨 위로만, 아니면 페이지 이동 없이 검색·필터를 비우고 홈으로
+      e.preventDefault();
+      goHome();
+    });
     input.addEventListener('input', function () {
       state.q = input.value;
       renderDirect();
+      renderSearchCtx();
       renderGrid();
     });
     $('directLink').addEventListener('click', function () {
@@ -608,6 +803,7 @@
     (data.categories || []).forEach(function (c) { if (cats.indexOf(c) === -1) cats.push(c); });
     state.all.forEach(function (it) { if (it.category && cats.indexOf(it.category) === -1) cats.push(it.category); });
     state.categories = cats;
+    reconcilePins();
 
     $('updatedAt').textContent = state.updatedAt || '-';
     $('totalCount').textContent = String(state.all.length);

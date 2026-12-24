@@ -3,12 +3,23 @@
 
 - 금고의 COUPANG_PARTNERS_ACCESS_KEY / COUPANG_PARTNERS_SECRET_KEY 로 CEA HMAC-SHA256 서명.
 - GET /v2/providers/affiliate_open_api/apis/openapi/v1/products/search?keyword=..&limit=10
-- 각 키워드 결과에서 '핵심어 포함 + 로켓배송 우선 + 상위 노출순'으로 1개를 고른다.
+- 각 키워드 결과에서 아래 순서로 1개를 고른다:
+    ① 핵심어 포함 ② 가격 이상값 제외(핵심어 일치 후보 가격 중앙값의 2배를 넘는
+    묶음·대용량 옵션은 오선택으로 보고 제외)
+    ③ 직전 데이터와 같은 productId+vendorItemId(옵션)가 있으면 그 옵션 유지
+    ④ 로켓배송 우선 ⑤ 응답 노출순.
+- 같은 productId인데 직전과 vendorItemId(옵션)가 다른 결과만 나오면, 다른 옵션
+    가격으로 덮지 않고 기존 행의 가격을 그대로 보존한다(하락 배지는 0으로 정리).
 - 새 가격을 조회하기 전에 기존 data/items.json의 {id: row} 맵을 읽어 두고 비교한다:
     prevPrice(이전 가격, 없으면 현재 가격), priceDrop(양수일 때만, 아니면 0),
     dropPercent(prevPrice > price일 때 round((prevPrice-price)/prevPrice*100), 아니면 0)
 - 단, productId가 이전과 다르면 다른 상품으로 교체된 것이므로 비교하지 않는다
     (prevPrice = price, priceDrop = 0, dropPercent = 0).
+- productId가 같아도 상품 주소(url)의 vendorItemId(옵션·판매처)가 이전과 다르면
+    다른 옵션으로 바뀐 것이므로 비교하지 않는다(같은 방어 처리).
+- 같은 상품·같은 vendorItemId인데 직전 가격 대비 ±MAX_SWING_PCT%(50%) 이상
+    급락·급등하면 수량/옵션 오선택이나 API 이상값으로 보고 비교 기준을 현재
+    가격으로 리셋한다(가짜 하락 배지 방지).
 - 분당 50회 호출 제한을 피하려고 요청 사이에 1.5초씩 쉰다(60건이면 약 90초).
 - 결과: data/items.json (키·서명 헤더는 저장/출력하지 않는다)
 
@@ -31,6 +42,8 @@ BASE = Path(__file__).resolve().parent
 OUT = BASE / "data" / "items.json"
 KST = timezone(timedelta(hours=9))
 SLEEP = 1.5  # 요청 간 최소 간격(초) — 분당 50회 제한 대비
+MAX_SWING_PCT = 50  # 같은 상품·옵션에서 이 이상(±%) 벌어지면 이상값으로 보고 리셋
+OUTLIER_FACTOR = 2  # 핵심어 일치 후보 가격 중앙값의 이 배를 넘는 묶음·대용량 옵션은 제외
 
 CATEGORIES = [
     "생수·음료", "휴지·물티슈", "세제·생활", "식품·간식", "건강·기타",
@@ -252,8 +265,17 @@ def get(keyword, limit, access_key, secret_key):
         return e.code, e.read().decode("utf-8", "replace")
 
 
-def pick(products, must, exclude):
-    """핵심어 모두 포함 → 로켓배송 우선 → 응답 노출 순."""
+def median_price(cands):
+    vals = sorted(p.get("productPrice") for p in cands
+                  if isinstance(p.get("productPrice"), (int, float)) and not isinstance(p.get("productPrice"), bool))
+    if not vals:
+        return None
+    n = len(vals)
+    return vals[n // 2] if n % 2 else (vals[n // 2 - 1] + vals[n // 2]) / 2
+
+
+def pick(products, must, exclude, old=None):
+    """핵심어 모두 포함 → 가격 이상값(묶음·대용량) 제외 → 직전 옵션 유지 → 로켓배송 우선 → 응답 노출 순."""
     def matches(p):
         name = (p.get("productName") or "").replace(" ", "")
         return all(m.replace(" ", "") in name for m in must) and \
@@ -261,6 +283,23 @@ def pick(products, must, exclude):
     cands = [p for p in products if matches(p)]
     if not cands:
         return None
+    # 묶음·대용량 등 수량 오선택 방지: 핵심어 일치 후보 가격 중앙값의 OUTLIER_FACTOR 배 초과는 제외
+    med = median_price(cands)
+    if med and med > 0:
+        normal = [p for p in cands
+                  if isinstance(p.get("productPrice"), (int, float)) and p.get("productPrice") <= med * OUTLIER_FACTOR]
+        if normal:
+            cands = normal
+    # 직전과 같은 상품·옵션(productId+vendorItemId)이 후보에 있으면 그 옵션을 우선 유지
+    if old:
+        old_pid = old.get("productId")
+        old_vid = old.get("vendorItemId") or vendor_item_id(old.get("url"))
+        if old_pid is not None and old_vid:
+            same = [p for p in cands
+                    if str(p.get("productId")) == str(old_pid) and vendor_item_id(p.get("productUrl")) == str(old_vid)]
+            if same:
+                rocket = [p for p in same if p.get("isRocket")]
+                return (rocket or same)[0]
     rocket = [p for p in cands if p.get("isRocket")]
     return (rocket or cands)[0]
 
@@ -274,13 +313,27 @@ def load_existing(path):
         return {}
 
 
-def price_fields(item_id, price, existing, product_id=None):
+def vendor_item_id(url):
+    """상품 주소의 vendorItemId 쿼리 값(옵션·판매처 구분자). 없으면 None."""
+    try:
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(url or "").query)
+        v = (q.get("vendorItemId") or [None])[0]
+        return str(v) if v else None
+    except Exception:
+        return None
+
+
+def price_fields(item_id, price, existing, product_id=None, vid=None):
     """전일 대비 가격 비교 필드 계산."""
     old = existing.get(item_id) or {}
     old_pid = old.get("productId")
     if product_id is not None and old_pid is not None and str(old_pid) != str(product_id):
         # 다른 상품으로 교체됨 → 전일 대비 비교하지 않는다
-        return {"prevPrice": price, "priceDrop": 0, "dropPercent": 0}
+        return {"prevPrice": price, "priceDrop": 0, "dropPercent": 0, "reset": "상품 교체"}
+    old_vid = old.get("vendorItemId") or vendor_item_id(old.get("url"))
+    if vid and old_vid and str(old_vid) != str(vid):
+        # 같은 productId 안에서 vendorItemId(옵션·판매처)만 바뀜 → 비교하지 않는다
+        return {"prevPrice": price, "priceDrop": 0, "dropPercent": 0, "reset": "옵션(vendorItemId) 변경"}
     old_price = old.get("price")
     if isinstance(old_price, bool) or not isinstance(old_price, (int, float)):
         prev_price = price
@@ -291,6 +344,12 @@ def price_fields(item_id, price, existing, product_id=None):
         return {"prevPrice": prev_price, "priceDrop": 0, "dropPercent": 0}
     if prev_price is None:
         prev_price = price
+    if prev_price > 0 and isinstance(price, (int, float)):
+        swing_pct = (price - prev_price) / prev_price * 100
+        if abs(swing_pct) >= MAX_SWING_PCT:
+            # 같은 상품·옵션인데 ±50% 이상 급변 → 수량/옵션 오선택·API 이상값으로 보고 기준 리셋
+            return {"prevPrice": price, "priceDrop": 0, "dropPercent": 0,
+                    "reset": f"급변 {swing_pct:+.1f}%"}
     diff = prev_price - price
     price_drop = diff if diff > 0 else 0
     drop_percent = round(diff / prev_price * 100) if prev_price > price and prev_price > 0 else 0
@@ -303,7 +362,7 @@ def main():
     today = datetime.now(KST).strftime("%Y-%m-%d")
     existing = load_existing(OUT)  # 새 가격 조회 전에 기존 가격 맵을 읽어 둔다
 
-    items, missing = [], []
+    items, missing, preserved = [], [], []
     for i, t in enumerate(TARGETS):
         if i:
             time.sleep(SLEEP)
@@ -322,7 +381,8 @@ def main():
             continue
         data = json.loads(text)
         prods = (data.get("data") or {}).get("productData") or []
-        p = pick(prods, t["must"], t["exclude"])
+        old = existing.get(t["id"])
+        p = pick(prods, t["must"], t["exclude"], old)
         if not p:
             print("    조건에 맞는 결과 없음")
             missing.append(t["id"])
@@ -331,7 +391,20 @@ def main():
                 print("    → 기존 데이터 유지")
             continue
         price = p.get("productPrice")
-        pf = price_fields(t["id"], price, existing, p.get("productId"))
+        vid = vendor_item_id(p.get("productUrl"))
+        if old:
+            old_pid = old.get("productId")
+            old_vid = old.get("vendorItemId") or vendor_item_id(old.get("url"))
+            if old_pid is not None and str(old_pid) == str(p.get("productId")) and old_vid and vid and str(old_vid) != str(vid):
+                # 같은 상품의 다른 옵션만 검색됨 → 다른 옵션 가격으로 덮지 않고 기존 가격 보존(배지 정리)
+                kept = dict(old)
+                if isinstance(kept.get("price"), (int, float)):
+                    kept.update(prevPrice=kept["price"], priceDrop=0, dropPercent=0)
+                items.append(kept)
+                preserved.append(t["id"])
+                print(f"   옵션 불일치(vendorItemId {old_vid}→{vid}) → 기존 가격 {kept.get('price')} 유지")
+                continue
+        pf = price_fields(t["id"], price, existing, p.get("productId"), vid)
         row = {
             "id": t["id"],
             "category": t["category"],
@@ -348,11 +421,13 @@ def main():
             "image": p.get("productImage"),
             "url": p.get("productUrl"),
             "productId": str(p.get("productId")),
+            "vendorItemId": vid,
             "updatedAt": today,
         }
         items.append(row)
         drop_txt = f"  ▼ {row['priceDrop']:,}원 ({row['dropPercent']}%)" if row["priceDrop"] else ""
-        print(f"   -> {row['price']:>8,}원  로켓={row['isRocket']}  {row['name'][:70]}{drop_txt}")
+        reset_txt = f"  [비교 리셋: {pf['reset']}]" if pf.get("reset") else ""
+        print(f"   -> {row['price']:>8,}원  로켓={row['isRocket']}  vid={vid}  {row['name'][:70]}{drop_txt}{reset_txt}")
 
     # 카테고리 순서대로 정렬 (기존 생필품 → 디지털 → 가전 → 주방)
     order = {c: n for n, c in enumerate(CATEGORIES)}
@@ -374,6 +449,8 @@ def main():
     print("카테고리별:", by_cat)
     if missing:
         print("실패 키워드:", missing)
+    if preserved:
+        print("옵션 불일치로 기존 가격 유지:", preserved)
 
 
 if __name__ == "__main__":
