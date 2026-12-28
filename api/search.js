@@ -8,7 +8,7 @@
  *  - API 키와 서명 헤더는 어떤 응답에도 담지 않는다.
  *  - CORS 는 자기 도메인(같은 출처)과 로컬 개발(localhost/127.0.0.1)만 허용한다.
  *  - 짧은 메모리 캐시(5분) + IP별/전역 분당 호출 제한으로 쿠팡 분당 50회 한도를 보호한다.
- *  - 실패 시 프론트가 `coupang.com/np/search?q=...&lptag=AF3372225` 폴백으로 안내할 수 있게 error 코드와 fallbackUrl 을 돌려준다.
+ *  - 실패 시 프론트가 `coupang.com/np/search?q=...&lptag=AF3372225&subid=dailypicks` 폴백으로 안내할 수 있게 error 코드와 fallbackUrl 을 돌려준다.
  */
 
 const crypto = require('crypto');
@@ -32,7 +32,7 @@ const ipHits = new Map(); // ip -> [timestamps]
 let globalHits = [];
 
 function fallbackUrl(q) {
-  return 'https://www.coupang.com/np/search?q=' + encodeURIComponent(q) + '&lptag=' + LPTAG;
+  return 'https://www.coupang.com/np/search?q=' + encodeURIComponent(q) + '&lptag=' + LPTAG + '&subid=' + SUB_ID;
 }
 
 function ceaAuth(method, path, query, accessKey, secretKey) {

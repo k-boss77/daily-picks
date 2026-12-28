@@ -3,6 +3,7 @@
   'use strict';
 
   var LPTAG = 'AF3372225';
+  var SUB_ID = 'dailypicks';   // 쿠팡 파트너스 채널 아이디 — 검색 폴백 URL 에 붙인다
   var APP_VERSION = '9';   // index.html ?v=·version.json 과 같이 올린다
   var KEY_PIN = 'daily-picks:pinned:v1';
   var KEY_PIN_ITEMS = 'daily-picks:pinnedItems:v1';  // 실시간 검색에서 고정한 상품 객체
@@ -97,7 +98,7 @@
 
   /* ---------- helpers ---------- */
   function coupangSearchUrl(q) {
-    return 'https://www.coupang.com/np/search?q=' + encodeURIComponent(q) + '&lptag=' + LPTAG;
+    return 'https://www.coupang.com/np/search?q=' + encodeURIComponent(q) + '&lptag=' + LPTAG + '&subid=' + SUB_ID;
   }
   function won(n) {
     var num = Number(n);

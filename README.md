@@ -48,7 +48,7 @@
       "isRocket": false,
       "isFreeShipping": true,
       "image": "https://ads-partners.coupang.com/image1/...",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&...",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3372225&subid=dailypicks&...",
       "productId": "9725928327",
       "vendorItemId": "86478559145",
       "updatedAt": "2026-12-24"
@@ -79,7 +79,7 @@
 - 서명: CEA `algorithm=HmacSHA256, access-key=…, signed-date=yyMMdd'T'HHmmss'Z', signature=HMAC-SHA256(secret, signedDate + method + path + query)`
 - 응답: `{ ok, q, count, items:[{productId, name, price, image, url, isRocket, isFreeShipping}], fallbackUrl }` — API 키와 서명 헤더는 응답에 담지 않습니다.
 - 보호: 5분 메모리 캐시, IP별 분당 20회·웜 인스턴스 분당 40회 제한(쿠팡 분당 50회 한도 아래), 검색어 40자 제한, CORS는 로컬(localhost/127.0.0.1)만 허용(같은 출처는 헤더 불필요).
-- 실패(429·시간 초과·키 미설정·정적 GitHub Pages의 404 등)하면 프론트가 자동으로 `https://www.coupang.com/np/search?q=…&lptag=AF3372225` 폴백 버튼을 띄웁니다.
+- 실패(429·시간 초과·키 미설정·정적 GitHub Pages의 404 등)하면 프론트가 자동으로 `https://www.coupang.com/np/search?q=…&lptag=AF3372225&subid=dailypicks` 폴백 버튼을 띄웁니다.
 
 ## 이미지 프록시 (`/api/img.js`)
 
