@@ -18,7 +18,7 @@
 | `api/search.js` | Vercel Serverless Function — 쿠팡 파트너스 실시간 검색 (`GET /api/search?q=`) |
 | `api/img.js` | Vercel Serverless Function — 상품 이미지 프록시 (`GET /api/img?k=base64url`) |
 | `vercel.json` | 정적 파일 `Cache-Control` (index·app.js·styles.css·items.json·version.json 재검증) |
-| `version.json` | 현재 화면 버전(`{"version":"10"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
+| `version.json` | 현재 화면 버전(`{"version":"11"}`) — 새로고침 버튼이 새 코드 반영 여부를 확인 |
 | `data/items.json` | 수록 상품 데이터 (이 파일만 고치면 화면이 바뀝니다) |
 | `fetch_items.py` | 쿠팡 파트너스 Search API로 `data/items.json` 갱신 + 전일 대비 가격 하락 비교 |
 | `manifest.json` | PWA 매니페스트 (`데일리픽`, 홈 화면 앱 이름·테마 `#16a34a`) |
@@ -99,12 +99,15 @@
 - `⭐ 내 고정템만 보기`를 켜면 실시간 검색에서 고정한 상품도 함께 보이고, 검색을 닫거나 홈으로 가거나 새로고침해도 유지됩니다.
 - 모바일에서는 검색창과 `실시간 검색` 버튼을 한 줄에 컴팩트하게 두고 안내 문구를 한 줄로 줄였습니다.
 
-## 상단 골드박스 배너 (v10)
+## 상단 골드박스 배너 (v10 · PC 링크 분기 v11)
 
-- 제휴 고지 바로 아래·검색 카드 위에 쿠팡 **골드박스** 진입 카드(`.goldBox` > `a#goldboxLink.goldCard`)를 둡니다. 클릭하면 쿠팡 파트너스 `링크 생성 > 카테고리 배너 > 골드박스`에서 채널 아이디 `dailypicks`로 발급받은 공식 단축 링크(`https://link.coupang.com/a/jQqY447x7Y`, 728×90 기준)가 새 탭(`target="_blank" rel="noopener noreferrer sponsored"`)으로 열립니다.
-- 단축 링크에는 `lptag=AF3372225`·`subid=dailypicks`·`ctag=GOLDBOX`가 들어가 있어 클릭이 `dailypicks` 채널로 집계됩니다.
-- 공식 배너 이미지·로고(BI) 대신 데일리픽 색상 토큰(앰버 계열)으로 만든 자체 카드이며, 문구는 `쿠팡 골드박스` / `매일 오전 7시, 오늘의 특가가 열려요` / `구경하기`입니다.
-- 쿠팡 파트너스에서 골드박스 배너를 다시 발급받으면 `index.html`의 `#goldboxLink` `href`만 바꾸면 됩니다.
+- 제휴 고지 바로 아래·검색 카드 위에 쿠팡 **골드박스** 진입 카드(`.goldBox` > `a#goldboxLink.goldCard`)를 둡니다. 새 탭(`target=\"_blank\" rel=\"noopener noreferrer sponsored\"`)으로 열립니다.
+- **링크는 기기에 따라 갈립니다(v11)** — 기본 `href`(모바일)는 쿠팡 파트너스 `링크 생성 > 카테고리 배너 > 골드박스`에서 채널 아이디 `dailypicks`로 발급받은 공식 단축 링크 `https://link.coupang.com/a/jQqY447x7Y`(728×90 기준, 모바일 목적지는 `www.coupang.com/vm/mlp/web/mlp-landing-page?landingId=1778`), PC(데스크톱 UA)에서는 `app.js`가 `https://link.coupang.com/a/jQr4gz0YJo`로 바꿉니다.
+- PC 링크 `jQr4gz0YJo`는 쿠팡 PC 홈 헤더 '골드박스'가 쓰는 `www.coupang.com/mlp/web/mlp-landing-page?landingId=3712&sourceType=gm_crm_goldbox&subSourceType=gm_crm_gwsrtcut`을 `간편 링크 만들기`(채널 아이디 `dailypicks`)로 만든 것입니다. `www.coupang.com/np/goldbox`(카테고리 배너 링크·간편 링크 모두)은 PC에서 `pages.coupang.com/p/121237`로 302 되고 그 페이지가 Akamai `Access Denied`(403)를 돌려주어 PC에서 열리지 않습니다(2026-12-28 확인).
+- 판별: `isDesktopBrowser()` — `navigator.userAgentData.mobile`이 참이거나 UA에 `Mobi|Android|iPhone|iPad|iPod`가 있으면 모바일(기존 링크), 아니면 PC(`jQr4gz0YJo`). 페이지 로드 뒤 `bind()`에서 한 번, `#goldboxLink` 클릭 때도 다시 확인해 `href`를 세팅합니다.
+- 두 링크 모두 `lptag=AF3372225`·`subid=dailypicks`가 들어가 있어 클릭이 `dailypicks` 채널로 집계됩니다(PC 링크는 `ctag=3712`·`pageType=CRMEVENT`·`pageValue=3712`).
+- 공식 배너 이미지·로고(BI) 대신 데일리픽 색상 토큰(앰버 계열)로 만든 자체 카드이며, 문구는 `쿠팡 골드박스` / `매일 오전 7시, 오늘의 특가가 열려요` / `구경하기`입니다.
+- 쿠팡 파트너스에서 링크를 다시 발급받으면 `index.html`의 `#goldboxLink` `href`(모바일 기본)와 `app.js`의 `GOLD_BOX_MOBILE_URL`·`GOLD_BOX_PC_URL`을 바꾸면 됩니다.
 
 ## 업데이트·새로고침
 

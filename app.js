@@ -4,7 +4,11 @@
 
   var LPTAG = 'AF3372225';
   var SUB_ID = 'dailypicks';   // 쿠팡 파트너스 채널 아이디 — 검색 폴백 URL 에 붙인다
-  var APP_VERSION = '10';   // index.html ?v=·version.json 과 같이 올린다
+  var APP_VERSION = '11';   // index.html ?v=·version.json 과 같이 올린다
+  // 상단 골드박스 배너 링크 — 모바일은 기존 카테고리 배너 링크, PC(데스크톱)는 PC 에서 열리는 간편 링크로 바꾼다.
+  // (www.coupang.com/np/goldbox 은 PC 에서 pages.coupang.com/p/121237 로 302 되며 Access Denied 403 — 두 링크 모두 subid=dailypicks)
+  var GOLD_BOX_MOBILE_URL = 'https://link.coupang.com/a/jQqY447x7Y';
+  var GOLD_BOX_PC_URL = 'https://link.coupang.com/a/jQr4gz0YJo';
   var KEY_PIN = 'daily-picks:pinned:v1';
   var KEY_PIN_ITEMS = 'daily-picks:pinnedItems:v1';  // 실시간 검색에서 고정한 상품 객체
   var KEY_RECENT = 'daily-picks:recent:v1';
@@ -721,8 +725,27 @@
     } catch (e) {}
   }
 
+  /* ---------- goldbox link ---------- */
+  // 모바일 UA(Mobi·Android·iPhone·iPad·iPod)가 아니면 PC(데스크톱)로 본다.
+  function isDesktopBrowser() {
+    var ua = navigator.userAgent || '';
+    if (navigator.userAgentData && navigator.userAgentData.mobile === true) return false;
+    return !/Mobi|Android|iPhone|iPad|iPod/i.test(ua);
+  }
+
+  function applyGoldBoxLink() {
+    var a = $('goldboxLink');
+    if (!a) return;
+    a.setAttribute('href', isDesktopBrowser() ? GOLD_BOX_PC_URL : GOLD_BOX_MOBILE_URL);
+  }
+
   /* ---------- boot ---------- */
   function bind() {
+    var gold = $('goldboxLink');
+    if (gold) {
+      applyGoldBoxLink();
+      gold.addEventListener('click', applyGoldBoxLink);   // 클릭 시에도 재확인
+    }
     $('searchForm').addEventListener('submit', function (e) {
       e.preventDefault();
       submitSearch();
